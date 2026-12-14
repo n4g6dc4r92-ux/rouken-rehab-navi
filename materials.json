@@ -1,0 +1,62 @@
+[
+  {
+    "id": "INS001",
+    "category": "insurance",
+    "title": "介護保険制度の基本",
+    "level": "基礎",
+    "body": "介護保険制度は2000年4月に開始された社会保険制度です。\n\n【制度の目的】\n介護を社会全体で支え、利用者の自立した生活を支援することです。\n\n【保険者】\n市町村および特別区です。\n\n【覚えるポイント】\n介護保険は高齢者の生活を支える制度であり、リハビリ職にも制度の理解が求められます。",
+    "keywords": "介護保険 保険者 自立支援",
+    "source": "厚生労働省 介護保険とは",
+    "sourceUrl": "https://www.kaigokensaku.mhlw.go.jp/commentary/about.html",
+    "checkedAt": "2026-12-15",
+    "status": "current"
+  },
+  {
+    "id": "INS002",
+    "category": "insurance",
+    "title": "第1号・第2号被保険者",
+    "level": "基礎",
+    "body": "【第1号被保険者】\n65歳以上の人。介護が必要となった原因を問わず、要介護・要支援認定を受けることで介護給付・予防給付を利用できます。\n\n【第2号被保険者】\n40歳以上65歳未満の医療保険加入者。16種類の特定疾病に起因する要介護・要支援状態が対象です。\n\n【重要】\n年齢だけでなく、介護が必要になった原因にも注意しましょう。",
+    "keywords": "被保険者 年齢 特定疾病",
+    "source": "厚生労働省 介護保険とは",
+    "sourceUrl": "https://www.kaigokensaku.mhlw.go.jp/commentary/about.html",
+    "checkedAt": "2026-12-15",
+    "status": "current"
+  },
+  {
+    "id": "FAC001",
+    "category": "facility",
+    "title": "介護老人保健施設とは",
+    "level": "基礎",
+    "body": "介護老人保健施設（老健）は、在宅復帰を支援する介護保険施設です。\n\n【主な役割】\n・リハビリテーション\n・医学的管理\n・看護および介護\n・日常生活の支援\n・在宅復帰への支援\n\n【入所対象】\n要介護1〜5の認定を受け、施設でのサービスを必要とする人です。要支援1・2は入所対象外です。",
+    "keywords": "老健 在宅復帰 入所対象",
+    "source": "厚生労働省 介護老人保健施設",
+    "sourceUrl": "https://www.kaigokensaku.mhlw.go.jp/publish/group15.html",
+    "checkedAt": "2026-12-15",
+    "status": "current"
+  },
+  {
+    "id": "REH001",
+    "category": "rehab",
+    "title": "老健におけるリハビリの目的",
+    "level": "基礎",
+    "body": "老健では、利用者が可能な限り自立した生活を送れるよう支援します。\n\n【実務への応用】\n・身体機能の維持や改善\n・日常生活動作の練習\n・退所後の生活を想定した支援\n・多職種との情報共有\n\n筋力や歩行能力だけでなく、食事、排泄、更衣など、実際の生活につながるリハビリを考えることが重要です。",
+    "keywords": "入所リハビリ ADL 在宅復帰",
+    "source": "厚生労働省 介護老人保健施設の解説を基にした学習用整理",
+    "sourceUrl": "https://www.kaigokensaku.mhlw.go.jp/care_services_guide/care_services_guide_service18.html",
+    "checkedAt": "2026-12-15",
+    "status": "current"
+  },
+  {
+    "id": "FAC002",
+    "category": "facility",
+    "title": "老健の利用者負担",
+    "level": "基礎",
+    "body": "老健の利用にかかる費用は、施設サービス費だけではありません。\n\n【主な費用】\n・施設サービス費の自己負担分\n・居住費\n・食費\n・日常生活費など\n\n施設サービス費は施設の形態、居室の種類、職員配置などによって異なります。\n\n実際の費用については施設の相談窓口に確認しましょう。",
+    "keywords": "利用料金 食費 居住費 自己負担",
+    "source": "厚生労働省 介護老人保健施設",
+    "sourceUrl": "https://www.kaigokensaku.mhlw.go.jp/publish/group15.html",
+    "checkedAt": "2026-12-15",
+    "status": "current"
+  }
+]
