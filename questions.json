@@ -1,0 +1,57 @@
+[
+  {
+    "id": "Q001",
+    "category": "insurance",
+    "question": "介護保険制度が開始されたのはいつですか？",
+    "choices": ["1995年4月", "2000年4月", "2005年4月", "2010年4月"],
+    "answer": 1,
+    "explanation": "介護保険制度は2000年4月に開始されました。",
+    "source": "登録済み教材：介護保険制度の基本",
+    "checkedAt": "2026-12-15",
+    "status": "current"
+  },
+  {
+    "id": "Q002",
+    "category": "insurance",
+    "question": "介護保険の保険者はどこですか？",
+    "choices": ["国", "都道府県", "市町村および特別区", "医療機関"],
+    "answer": 2,
+    "explanation": "介護保険の保険者は市町村および特別区です。",
+    "source": "登録済み教材：介護保険制度の基本",
+    "checkedAt": "2026-12-15",
+    "status": "current"
+  },
+  {
+    "id": "Q003",
+    "category": "insurance",
+    "question": "介護保険制度の目的として適切なのはどれですか？",
+    "choices": ["自立した生活の支援", "入院期間の延長", "家族だけで介護すること", "医療費の全額無料化"],
+    "answer": 0,
+    "explanation": "介護を社会全体で支え、利用者の自立した生活を支援する制度です。",
+    "source": "登録済み教材：介護保険制度の基本",
+    "checkedAt": "2026-12-15",
+    "status": "current"
+  },
+  {
+    "id": "Q004",
+    "category": "insurance",
+    "question": "介護保険制度はどのような制度ですか？",
+    "choices": ["民間保険制度", "教育制度", "雇用制度", "社会保険制度"],
+    "answer": 3,
+    "explanation": "介護保険制度は社会保険制度の一つです。",
+    "source": "登録済み教材：介護保険制度の基本",
+    "checkedAt": "2026-12-15",
+    "status": "current"
+  },
+  {
+    "id": "Q005",
+    "category": "insurance",
+    "question": "介護保険制度では介護を誰が支えるという考え方を重視していますか？",
+    "choices": ["本人のみ", "社会全体", "家族のみ", "リハビリ職のみ"],
+    "answer": 1,
+    "explanation": "介護を社会全体で支えることが基本的な考え方です。",
+    "source": "登録済み教材：介護保険制度の基本",
+    "checkedAt": "2026-12-15",
+    "status": "current"
+  }
+]
