@@ -59,4 +59,76 @@
     "checkedAt": "2026-12-15",
     "status": "current"
   }
-]
+,
+{
+  "id": "INS003",
+  "category": "insurance",
+  "title": "介護保険の自己負担割合",
+  "level": "基礎",
+  "body": "介護保険サービスの利用者負担は原則1割です。一定以上の所得がある場合は2割または3割となります。\n\n【実務ポイント】\n介護保険負担割合証で確認します。食費や居住費などは別途負担が生じます。",
+  "keywords": "自己負担 負担割合証",
+  "source": "参考：厚生労働省",
+  "sourceUrl": "https://www.mhlw.go.jp/",
+  "checkedAt": "未確認",
+  "status": "current"
+},
+{
+  "id": "FAC003",
+  "category": "facility",
+  "title": "老健と特養の違い",
+  "level": "基礎",
+  "body": "老健は在宅復帰や在宅生活の支援を重視する施設です。特養は常時介護が必要な人の生活を支える施設です。\n\n【実務ポイント】\n老健では入所時から退所後の生活を想定し、多職種で支援します。",
+  "keywords": "老健 特養 在宅復帰",
+  "source": "参考：厚生労働省",
+  "sourceUrl": "https://www.mhlw.go.jp/",
+  "checkedAt": "未確認",
+  "status": "current"
+},
+{
+  "id": "REH002",
+  "category": "rehab",
+  "title": "ADLとIADLの違い",
+  "level": "基礎",
+  "body": "ADLは食事、排泄、更衣、入浴、移動などの基本的な日常生活動作です。\n\nIADLは買い物、調理、服薬管理、金銭管理など、より複雑な生活動作です。\n\n【実務ポイント】\n在宅復帰に向けて両方を評価することが重要です。",
+  "keywords": "ADL IADL 日常生活動作",
+  "source": "リハビリテーション基礎知識",
+  "sourceUrl": "",
+  "checkedAt": "未確認",
+  "status": "current"
+},
+{
+  "id": "REH003",
+  "category": "rehab",
+  "title": "ICFの考え方",
+  "level": "基礎",
+  "body": "ICFは国際生活機能分類です。心身機能・身体構造、活動、参加、環境因子、個人因子などの視点から生活機能を捉えます。\n\n【実務ポイント】\n歩行能力だけでなく、本人がどのような生活を送りたいかを考えます。",
+  "keywords": "ICF 活動 参加 環境因子",
+  "source": "参考：WHO 国際生活機能分類",
+  "sourceUrl": "https://www.who.int/",
+  "checkedAt": "未確認",
+  "status": "current"
+},
+{
+  "id": "REH004",
+  "category": "rehab",
+  "title": "入所時のリハビリ評価",
+  "level": "実務",
+  "body": "入所時には既往歴、身体機能、認知機能、ADL、生活歴、本人や家族の希望などを確認します。\n\n【実務ポイント】\n転倒リスクや禁忌事項を確認し、退所後の生活を想定した目標を設定します。",
+  "keywords": "初期評価 入所 リスク管理",
+  "source": "リハビリテーション実務の学習用整理",
+  "sourceUrl": "",
+  "checkedAt": "未確認",
+  "status": "current"
+},
+{
+  "id": "REH005",
+  "category": "rehab",
+  "title": "多職種連携と情報共有",
+  "level": "実務",
+  "body": "老健では医師、看護師、介護職、リハビリ職、介護支援専門員、支援相談員、管理栄養士などが連携します。\n\n【実務ポイント】\n訓練時にできる動作と普段の生活で行っている動作の違いを共有し、生活場面での自立につなげます。",
+  "keywords": "多職種連携 カンファレンス ADL",
+  "source": "リハビリテーション実務の学習用整理",
+  "sourceUrl": "",
+  "checkedAt": "未確認",
+  "status": "current"
+}]
