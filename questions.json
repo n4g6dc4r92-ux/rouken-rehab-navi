@@ -54,4 +54,60 @@
     "checkedAt": "2026-12-15",
     "status": "current"
   }
+,
+  {
+    "id": "Q006",
+    "category": "facility",
+    "question": "老健が重視する役割はどれですか？",
+    "choices": ["急性期治療", "在宅復帰・在宅療養支援", "手術", "健康診断"],
+    "answer": 1,
+    "explanation": "老健はリハビリテーションや介護を通じて在宅復帰や在宅療養を支援します。",
+    "source": "老健の基本的役割",
+    "checkedAt": "未確認",
+    "status": "current"
+  },
+  {
+    "id": "Q007",
+    "category": "rehab",
+    "question": "ADLとは何を意味しますか？",
+    "choices": ["日常生活動作", "介護報酬", "認知機能", "生活歴"],
+    "answer": 0,
+    "explanation": "ADLとは食事、排泄、更衣、入浴などの日常生活動作のことです。",
+    "source": "リハビリテーション基礎知識",
+    "checkedAt": "未確認",
+    "status": "current"
+  },
+  {
+    "id": "Q008",
+    "category": "rehab",
+    "question": "入所リハビリで重要な目標設定はどれですか？",
+    "choices": ["全員同じ目標", "筋力向上のみ", "本人の生活に合わせた目標", "訓練時間の延長のみ"],
+    "answer": 2,
+    "explanation": "本人の希望や身体機能、生活環境を踏まえて個別に目標を設定することが重要です。",
+    "source": "リハビリテーション実務",
+    "checkedAt": "未確認",
+    "status": "current"
+  },
+  {
+    "id": "Q009",
+    "category": "rehab",
+    "question": "多職種連携で重要なことはどれですか？",
+    "choices": ["情報を共有しない", "各職種が独自に目標を決める", "リハビリ職だけで判断する", "目標や利用者の状態を共有する"],
+    "answer": 3,
+    "explanation": "多職種で利用者の状態や目標を共有し、統一した支援につなげることが重要です。",
+    "source": "リハビリテーション実務",
+    "checkedAt": "未確認",
+    "status": "current"
+  },
+  {
+    "id": "Q010",
+    "category": "rehab",
+    "question": "在宅復帰に向けて確認すべきことはどれですか？",
+    "choices": ["身体機能だけ", "住環境や家族の介護力も含めた生活状況", "年齢だけ", "訓練回数だけ"],
+    "answer": 1,
+    "explanation": "在宅復帰には身体機能だけでなく住環境、介護力、利用可能なサービスなどの確認も必要です。",
+    "source": "在宅復帰支援の実務",
+    "checkedAt": "未確認",
+    "status": "current"
+  }
 ]
