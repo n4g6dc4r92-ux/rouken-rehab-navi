@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#174c50">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>老健リハビリナビ</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f3f6f7;
+  --card: #ffffff;
+  --text: #24383d;
+  --accent: #174c50;
+  --muted: #637579;
+  --line: #dce5e7;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #101b20;
+    --card: #1c2b31;
+    --text: #e7eeee;
+    --accent: #174c50;
+    --muted: #a8babc;
+    --line: #34474d;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.7;
+}
+header {
+  background: var(--accent);
+  color: white;
+  padding: 24px 20px;
+  padding-top: calc(24px + env(safe-area-inset-top));
+}
+header h1 { margin: 4px 0; font-size: 26px; }
+header p { margin: 0; font-size: 13px; }
+main {
+  max-width: 720px;
+  margin: auto;
+  padding: 16px 16px 110px;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 14px;
+}
+.hero {
+  background: var(--accent);
+  color: white;
+  border-radius: 18px;
+  padding: 22px;
+  margin: 16px 0;
+}
+.hero h2 { margin: 4px 0; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.tile {
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 16px 12px;
+  text-align: left;
+  min-height: 116px;
+}
+.tile span { display: block; font-size: 25px; }
+.tile strong { display: block; font-size: 15px; }
+small { color: var(--muted); }
+button, input {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+  min-height: 44px;
+}
+input {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--text);
+  padding: 12px;
+  font-size: 16px;
+}
+.primary {
+  background: #237b77;
+  color: white;
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 18px;
+}
+nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  background: var(--card);
+  border-top: 1px solid var(--line);
+  padding: 6px 0 calc(6px + env(safe-area-inset-bottom));
+}
+nav button {
+  flex: 1;
+  background: none;
+  border: 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+nav button span {
+  display: block;
+  font-size: 21px;
+}
+nav button.active {
+  color: #299b91;
+  font-weight: bold;
+}
+h2 { font-size: 20px; }
+h3 { font-size: 17px; }
+a { color: #299b91; }
+</style>
+</head>
+<body>
+<header>
+<p>介護保険・リハビリテーション専門学習</p>
+<h1>老健リハビリナビ</h1>
+<p>開発版 v0.1</p>
+</header>
+
+<main id="app"></main>
+
+<nav id="nav"></nav>
+
+<script>
+const categories = [
+  ["insurance","📘","介護保険制度"],
+  ["certification","📋","要介護認定・認定調査"],
+  ["services","🏠","介護サービスの比較"],
+  ["caremanager","🤝","ケアマネジメント"],
+  ["facility","🏥","老健の施設基準・施設類型"],
+  ["rehab","🚶","入所リハビリの実務"],
+  ["addition","🧮","老健の加算・減算"],
+  ["visit","🏡","訪問リハビリの制度・実務"],
+  ["visitfee","📊","訪問リハビリの報酬・加算"],
+  ["life","💻","LIFE・栄養・口腔"],
+  ["equipment","🦽","福祉用具・住宅改修"],
+  ["clinical","🩺","臨床評価・疾患別リハビリ"],
+  ["safety","🛡️","リスク管理・感染対策・倫理"],
+  ["record","📝","計画書・記録・多職種連携"],
+  ["cases","👥","実務事例・総合問題"]
+];
+
+const tabs = [
+  ["home","🏠","ホーム"],
+  ["text","📖","テキスト"],
+  ["quiz","✏️","問題集"],
+  ["review","🔖","復習"],
+  ["stats","📊","学習記録"]
+];
+
+const app = document.getElementById("app");
+let materials = [];
+let questions = [];
+let currentTab = "home";
+let dataStatus = "教材未登録";
+
+function escapeHTML(value) {
+  return String(value ?? "").replace(/[&<>"']/g,
+    c => ({
+      "&":"&amp;",
+      "<":"&lt;",
+      ">":"&gt;",
+      '"':"&quot;",
+      "'":"&#39;"
+    })[c]);
+}
+
+function renderNav() {
+  document.getElementById("nav").innerHTML =
+    tabs.map(([id,icon,label]) =>
+      `<button class="${currentTab===id?"active":""}"
+      onclick="show('${id}')">
+      <span>${icon}</span>${label}</button>`
+    ).join("");
+}
+
+function categoryGrid(list = categories) {
+  return `<div class="grid">${list.map(
+    ([id,icon,label]) =>
+    `<button class="tile" onclick="openCategory('${id}')">
+    <span>${icon}</span>
+    <strong>${label}</strong>
+    <small>学習する</small>
+    </button>`
+  ).join("")}</div>`;
+}
+
+function show(tab) {
+  currentTab = tab;
+  renderNav();
+
+  if (tab === "home") {
+    app.innerHTML = `
+      <input id="search" type="search"
+        placeholder="加算名・制度・用語を検索"
+        oninput="searchContent(this.value)">
+      <div id="results"></div>
+      <section class="hero">
+        <small style="color:#d0e6e4">DAILY STUDY</small>
+        <h2>今日の勉強を始める</h2>
+        <p>毎日少しずつ専門知識を身につけよう。</p>
+        <button class="primary" onclick="show('quiz')">
+          学習スタート
+        </button>
+      </section>
+      <div class="card">
+        <strong>入職準備コース</strong>
+        <p>介護保険・老健・入所リハビリを優先して学習。</p>
+        <button class="primary"
+          onclick="openCategory('insurance')">
+          基礎から学ぶ
+        </button>
+      </div>
+      <h2>専門分野から学ぶ</h2>
+      ${categoryGrid()}
+      <div class="card" style="margin-top:16px">
+        <h3>制度・教材の更新情報</h3>
+        <p>${escapeHTML(dataStatus)}</p>
+        <small>公式資料との照合が済んだ教材から掲載します。</small>
+      </div>`;
+  } else if (tab === "text") {
+    app.innerHTML = `<h2>専門テキスト</h2>${categoryGrid()}`;
+  } else if (tab === "quiz") {
+    app.innerHTML = `
+      <h2>専門問題集</h2>
+      <div class="card">
+        <p>登録問題数：${questions.length}問</p>
+        <p>問題集機能は次の開発段階で追加します。</p>
+      </div>`;
+  } else if (tab === "review") {
+    app.innerHTML = `
+      <h2>復習・暗記カード</h2>
+      <div class="card">
+        苦手問題・理解度別の復習機能は準備中です。
+      </div>`;
+  } else if (tab === "stats") {
+    app.innerHTML = `
+      <h2>学習記録</h2>
+      <div class="card">
+        <p>登録教材：${materials.length}件</p>
+        <p>登録問題：${questions.length}問</p>
+        <small>学習履歴・バックアップ機能は準備中です。</small>
+      </div>`;
+  }
+  window.scrollTo(0,0);
+}
+
+function openCategory(id) {
+  currentTab = "text";
+  renderNav();
+  const category = categories.find(c => c[0] === id);
+  if (!category) return;
+
+  const items = materials.filter(m => m.category === id);
+  app.innerHTML = `
+    <button class="primary" onclick="show('text')">← 分野一覧</button>
+    <h2>${category[1]} ${category[2]}</h2>
+    ${items.length ? items.map(m =>
+      `<article class="card">
+        <h3>${escapeHTML(m.title)}</h3>
+        <p style="white-space:pre-wrap">${escapeHTML(m.body)}</p>
+        <small>根拠：${escapeHTML(m.source)}</small>
+      </article>`
+    ).join("") :
+    `<div class="card">
+      <strong>教材準備中</strong>
+      <p>最新の公式資料を確認した教材を順次追加します。</p>
+    </div>`}
+  `;
+  window.scrollTo(0,0);
+}
+
+function searchContent(value) {
+  const q = value.trim().toLowerCase();
+  const results = document.getElementById("results");
+  if (!results) return;
+  if (!q) {
+    results.innerHTML = "";
+    return;
+  }
+  const matches = categories.filter(c =>
+    c[2].toLowerCase().includes(q)
+  );
+  const found = materials.filter(m =>
+    `${m.title} ${m.body}`.toLowerCase().includes(q)
+  );
+  results.innerHTML = `
+    <div class="card">
+      <h3>検索結果</h3>
+      ${matches.map(c =>
+        `<p><button class="primary"
+        onclick="openCategory('${c[0]}')">
+        ${c[2]}</button></p>`
+      ).join("")}
+      ${found.map(m =>
+        `<p>${escapeHTML(m.title)}</p>
+         <p>${escapeHTML(m.body)}</p>`
+      ).join("")}
+      ${!matches.length && !found.length ?
+        "<p>該当する教材はありません。</p>" : ""}
+    </div>`;
+}
+
+async function loadData() {
+  const files = ["materials.json","questions.json"];
+  const loaded = await Promise.all(files.map(async file => {
+    try {
+      const response = await fetch(file);
+      if (!response.ok) return null;
+      const data = await response.json();
+      return Array.isArray(data) ? data : null;
+    } catch {
+      return null;
+    }
+  }));
+  materials = loaded[0] || [];
+  questions = loaded[1] || [];
+  dataStatus = loaded.every(Boolean)
+    ? "教材データ読み込み済み・制度確認状況は各教材を参照"
+    : "教材準備中・開発版";
+  show(currentTab);
+}
+
+show("home");
+loadData();
+</script>
+</body>
+</html>
