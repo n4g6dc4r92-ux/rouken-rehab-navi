@@ -94,13 +94,34 @@ a{color:#299b91;overflow-wrap:anywhere}
 .bar{height:9px;background:var(--line);border-radius:9px;overflow:hidden}
 .bar div{height:100%;background:#299b91}
 .pre{white-space:pre-wrap;overflow-wrap:anywhere}
+
+main{padding-bottom:calc(110px + env(safe-area-inset-bottom));overflow-wrap:anywhere}
+html{scroll-padding-bottom:calc(100px + env(safe-area-inset-bottom))}
+button,summary{touch-action:manipulation}
+summary{cursor:pointer;padding:10px 0;min-height:48px}
+nav{z-index:2}
+nav button{font-size:12px}
+.tile strong{font-size:.94em}
+.card button{min-height:48px;margin-block:4px}
+.card small{display:block}
+a,nav button.active{color:#086861}
+a{display:inline-block;padding:9px 0}
+.notice{border-left:4px solid #cb9026;padding:8px 12px;font-size:.9em}
+@media(prefers-color-scheme:dark){a,nav button.active{color:#76ded4}}
+@media(max-width:430px){
+ main{padding-inline:12px}
+ header{padding:calc(12px + env(safe-area-inset-top)) 16px 12px}
+ .card{padding:14px}
+ .card button{width:100%}
+ .choice{padding:13px}
+}
 </style>
 </head>
 <body>
 <header>
 <p>介護保険・リハビリテーション専門学習</p>
 <h1>老健リハビリナビ</h1>
-<p>開発版 v0.2</p>
+<p>開発版 v0.3</p>
 </header>
 <main id="app"></main>
 <nav id="nav"></nav>
@@ -193,11 +214,17 @@ function safeURL(v){
  }catch{return ""}
 }
 
+function verification(m){
+ if(m.verification==="law")return "e-Gov条文照合・条例や経過措置は別途確認";
+ if(m.verification==="r6")return "令和6年度改定資料・現行の算定可否は未確認";
+ return "既存の学習資料・原典の再確認は未実施";
+}
+
 function source(m){
  const url=safeURL(m.sourceUrl);
- return `<small>根拠：${esc(m.source||"未記載")}<br>
- 確認日：${esc(m.checkedAt||"未記載")}</small>
- ${url?`<p><a href="${esc(url)}" target="_blank" rel="noopener noreferrer">公式資料を確認</a></p>`:""}`;
+ return `<p class="notice">${verification(m)}</p><small>根拠：${esc(m.source||"未記載")}<br>
+ ${m.verification==="legacy"?"登録済みの確認日":"資料確認日"}：${esc(m.checkedAt||"未記載")}</small>
+ ${url?`<p><a href="${esc(url)}" target="_blank" rel="noopener noreferrer">出典を開く</a></p>`:""}`;
 }
 
 function current(m){
@@ -233,12 +260,16 @@ function categoryGrid(){
  </button>`).join("")}</div>`;
 }
 
+function searchBox(){
+ return `<input type="search" aria-label="教材と問題を検索" placeholder="教材・問題を検索（例：初期 加算）" oninput="searchContent(this.value)">
+ <div id="results" aria-live="polite"></div>`;
+}
+
 function show(t){
  tab=t;renderNav();
  if(t==="home"){
  app.innerHTML=`
- <input type="search" placeholder="加算・制度・用語を検索" oninput="searchContent(this.value)">
- <div id="results"></div>
+ ${searchBox()}
  <section class="hero">
  <small style="color:#d0e6e4">DAILY STUDY</small>
  <h2>今日の勉強を始める</h2>
@@ -259,17 +290,18 @@ function show(t){
  <h2>専門学習15分野</h2>${categoryGrid()}
  <div class="card" style="margin-top:16px">
  <h3>教材の登録状況</h3>
- <p>現行教材 ${activeMaterials().length}件<br>
- 現行問題 ${activeQuestions().length}問</p>
- <small>開発版。公式根拠を確認した教材から掲載します。算定の最終判断は勤務先・指定権者に確認してください。</small>
+ <p>掲載教材 ${activeMaterials().length}件<br>
+ 掲載問題 ${activeQuestions().length}問</p>
+ <small>令和6年度の報酬通知は改定時点の資料です。既存分には原典未再確認の資料があります。算定の最終判断は勤務先・指定権者に確認してください。</small>
  </div>`;
  }else if(t==="text"){
- app.innerHTML=`<h2>専門テキスト</h2>${categoryGrid()}`;
+ app.innerHTML=`<h2>専門テキスト</h2>${searchBox()}<p><button onclick="openBookmarks()">★ お気に入り</button></p>${categoryGrid()}`;
  }else if(t==="quiz"){
- app.innerHTML=`<h2>専門問題集</h2>
+ app.innerHTML=`<h2>専門問題集</h2>${searchBox()}
  <div class="card">
  <p>登録問題：${activeQuestions().length}問</p>
  <button class="primary" onclick="startQuiz('all')">ランダム出題</button>
+ <button onclick="startQuiz('new')">未解答から出題（${unseen().length}問）</button>
  </div>
  ${categories.map(([id,icon,label])=>
  `<button class="choice" onclick="startQuiz('${id}')">${icon} ${label}（${activeQuestions().filter(q=>q.category===id).length}問）</button>`).join("")}`;
@@ -279,6 +311,7 @@ function show(t){
  <div class="card">
  <p>復習対象：${items.length}問</p>
  <button class="primary" onclick="startQuiz('review')">復習を始める</button>
+ ${items.length?`<details><summary>復習する問題を選ぶ</summary>${items.map(questionLink).join("")}</details>`:"<p>今は復習対象がありません。</p>"}
  </div>
  <div class="card"><small>不正解または自信がない問題を復習できます。</small></div>
  <button onclick="openBookmarks()">お気に入り教材</button>`;
@@ -289,6 +322,8 @@ function show(t){
  const read=activeMaterials().filter(m=>state.read.includes(m.id)).length;
  app.innerHTML=`<h2>学習記録</h2>
  <div class="card">
+ <h3>今日の解答　${state.history.filter(h=>new Date(h.date).toDateString()===new Date().toDateString()).length}問</h3>
+ <p>未解答 ${unseen().length}問 ／ 復習 ${reviewItems().length}問</p>
  <h3>累計解答数</h3><h2>${total}問</h2>
  <p>正解数：${correct}問</p>
  <p>正答率：${rate}%</p>
@@ -298,6 +333,13 @@ function show(t){
  <h3>テキスト進捗</h3>
  <p>${read} / ${activeMaterials().length}教材</p>
  </div>
+ <details class="card"><summary>分野別の学習状況</summary>
+ ${categories.map(([id,icon,label])=>{
+ const list=activeQuestions().filter(q=>q.category===id);
+ const ids=new Set(list.map(q=>q.id));
+ const attempts=state.history.filter(h=>ids.has(h.id));
+ return `<p>${icon} ${label}<small>解答済み ${new Set(attempts.map(h=>h.id)).size} / ${list.length}問 ・ 正解 ${attempts.filter(h=>h.correct).length} / ${attempts.length}回</small></p>`;
+ }).join("")}</details>
  <button onclick="settings()">設定・バックアップ</button>`;
  }
  window.scrollTo(0,0);
@@ -305,15 +347,16 @@ function show(t){
 
 function materialCard(m){
  const i=materials.indexOf(m);
- return `<article class="card">
+ return `<article class="card" id="material${i}">
  <small>${esc(m.level||"基礎")}</small>
  <h3>${esc(m.title)}</h3>
  <div class="pre">${esc(m.body)}</div>
+ ${m.provision?`<details><summary>条文を読む（当該項・整形済み）</summary>${esc(m.provision)}</details>`:""}
  ${source(m)}
- <button onclick="toggleBookmark(${i})">
+ <button onclick="toggleBookmark(${i},this)">
  ${state.bookmarks.includes(m.id)?"★ 保存済み":"☆ お気に入り"}
  </button>
- <button onclick="markRead(${i})">
+ <button onclick="markRead(${i},this)">
  ${state.read.includes(m.id)?"✓ 学習済み":"学習完了"}
  </button></article>`;
 }
@@ -329,43 +372,69 @@ function openCategory(id){
  window.scrollTo(0,0);
 }
 
-function toggleBookmark(i){
- const m=materials[i];if(!m)return;
- if(state.bookmarks.includes(m.id)){
- state.bookmarks=state.bookmarks.filter(x=>x!==m.id);
- }else state.bookmarks.push(m.id);
+function toggleBookmark(i,button){
+ const id=materials[i].id;
+ const saved=state.bookmarks.includes(id);
+ state.bookmarks=saved?state.bookmarks.filter(x=>x!==id):[...state.bookmarks,id];
  save();
- if(category==="bookmarks")openBookmarks();
- else openCategory(m.category);
+ button.textContent=saved?"☆ お気に入り":"★ 保存済み";
+ if(category==="bookmarks"&&saved){
+ button.closest("article").remove();
+ updateBookmarks();
+ }
 }
 
-function markRead(i){
- const m=materials[i];if(!m)return;
- if(!state.read.includes(m.id))state.read.push(m.id);
- save();
- if(category==="bookmarks")openBookmarks();
- else openCategory(m.category);
+function updateBookmarks(){
+ const count=app.querySelectorAll("article").length;
+ if(!count)openBookmarks(onlyUnread);
+ else app.querySelector("h2").textContent="お気に入り（"+count+"件）";
 }
 
-function openBookmarks(){
+function markRead(i,button){
+ const id=materials[i].id;
+ const read=state.read.includes(id);
+ state.read=read?state.read.filter(x=>x!==id):[...state.read,id];
+ save();
+ button.textContent=read?"学習完了":"✓ 学習済み";
+ if(category==="bookmarks"&&onlyUnread&&!read){button.closest("article").remove();updateBookmarks();}
+}
+
+let onlyUnread=false;
+function openBookmarks(unread=false){
+ onlyUnread=unread;
  tab="text";category="bookmarks";renderNav();
- const items=activeMaterials().filter(m=>state.bookmarks.includes(m.id));
- app.innerHTML=`<h2>お気に入り</h2>
- ${items.length?items.map(materialCard).join(""):"<div class='card'>保存した教材はありません。</div>"}`;
+ const items=activeMaterials().filter(m=>state.bookmarks.includes(m.id)
+ && (!unread||!state.read.includes(m.id))).reverse();
+ app.innerHTML=`<h2>お気に入り（${items.length}件）</h2>
+ <p><button onclick="openBookmarks(${!unread})">${unread?"すべて表示":"未学習だけ表示"}</button></p>
+ ${items.map(materialCard).join("")||"該当する教材はありません。"}`;
  window.scrollTo(0,0);
 }
 
+function questionLink(q){
+ return `<button class="choice" onclick="startQuiz('single',${questions.indexOf(q)})">${esc(q.question)}</button>`;
+}
+
 function searchContent(value){
- const q=value.trim().toLowerCase();
- const r=document.getElementById("results");
- if(!q){r.innerHTML="";return}
- const found=activeMaterials().filter(m=>
- [m.title,m.body,m.keywords].join(" ").toLowerCase().includes(q));
- const cats=categories.filter(c=>c[2].toLowerCase().includes(q));
- r.innerHTML=`<div class="card"><h3>検索結果</h3>
+ const normalize=v=>v.normalize("NFKC").toLowerCase();
+ const terms=normalize(value).trim().split(/\s+/);
+ const results=document.getElementById("results");
+ if(!terms[0]){results.innerHTML="";return}
+ const match=(...parts)=>terms.every(t=>normalize(parts.join(" ")).includes(t));
+ const found=activeMaterials().filter(m=>match(m.title,m.body,m.keywords,m.source));
+ const qs=activeQuestions().filter(q=>match(q.question,q.explanation,q.source));
+ const cats=categories.filter(c=>match(c[2]));
+ results.innerHTML=`<div class="card">
  ${cats.map(c=>`<button class="choice" onclick="openCategory('${c[0]}')">${esc(c[2])}</button>`).join("")}
- ${found.map(m=>`<button class="choice" onclick="openCategory('${m.category}')">${esc(m.title)}</button>`).join("")}
- ${!found.length&&!cats.length?"該当する教材はありません。":""}</div>`;
+ <details open><summary>教材 ${found.length}件</summary>
+ ${found.map(m=>`<button class="choice" onclick="openCategory('${m.category}');document.getElementById('material${materials.indexOf(m)}').scrollIntoView()">${esc(m.title)}</button>`).join("")}</details>
+ <details ${found.length?"":"open"}><summary>問題 ${qs.length}問</summary>${qs.map(questionLink).join("")}</details>
+ ${!found.length&&!qs.length&&!cats.length?"該当なし。語句を減らして検索してください。":""}</div>`;
+}
+
+function unseen(){
+ const seen=new Set(state.history.map(h=>h.id));
+ return activeQuestions().filter(q=>!seen.has(q.id));
 }
 
 function reviewItems(){
@@ -381,9 +450,9 @@ function shuffle(items){
  return a;
 }
 
-function startQuiz(id){
+function startQuiz(id,index){
  tab="quiz";renderNav();
- const items=id==="review"?reviewItems():
+ const items=id==="single"?[questions[index]]:id==="new"?unseen():id==="review"?reviewItems():
  activeQuestions().filter(q=>id==="all"||q.category===id);
  queue=shuffle(items).slice(0,10);
  position=0;renderQuestion();
@@ -408,11 +477,16 @@ function renderQuestion(){
  app.innerHTML=`<small>第${position+1}問 / ${queue.length}問</small>
  <div class="bar"><div style="width:${position/queue.length*100}%"></div></div>
  <div class="card">
- <h3>${esc(q.question)}</h3>
+ <small>${verification(q)}</small><h3>${esc(q.question)}</h3>
  ${q.choices.map((c,i)=>`<button id="choice${i}" class="choice" onclick="answerQuestion(${i})">${esc(c)}</button>`).join("")}
  <div id="feedback"></div></div>
  <button onclick="show('quiz')">学習を終了</button>`;
  window.scrollTo(0,0);
+}
+
+function related(q){
+ const m=activeMaterials().find(m=>m.id===q.materialId);
+ return m?`<details><summary>関連教材を読む</summary><div class="pre">${esc(m.body)}</div>${esc(m.provision)}</details>`:"";
 }
 
 function answerQuestion(i){
@@ -433,16 +507,18 @@ function answerQuestion(i){
  <h2>${correct?"⭕ 正解":"❌ 不正解"}</h2>
  <div class="pre">${esc(q.explanation)}</div>
  ${source(q)}
+ ${related(q)}
  <p>理解度を選んで次へ進む</p>
  <button class="choice" onclick="nextQuestion(false)">自信がない・復習する</button>
  <button class="choice primary" onclick="nextQuestion(true)">理解できた</button>`;
 }
 
 function nextQuestion(confident){
+ if(!answered)return;
  const q=queue[position];
  const last=state.history[state.history.length-1];
  state.review[q.id]=!confident||!last.correct;
- save();position++;renderQuestion();
+ save();position++;renderQuestion();window.scrollTo(0,0);
 }
 
 function settings(){
@@ -465,7 +541,7 @@ function settings(){
  <p>利用者の氏名などの個人情報は入力しないでください。</p>
  <p>学習記録は端末内に保存します。ブラウザのデータ削除などで消失する可能性があります。</p>
  <p>保存状態：${storageOK?"利用可能":"要確認"}</p>
- <small>開発版 v0.2・オフライン対応は未実装</small>
+ <small>開発版 v0.3・オフライン対応は未実装</small>
  </div>
  <button onclick="show('home')">ホームへ戻る</button>`;
  window.scrollTo(0,0);
@@ -517,7 +593,10 @@ async function loadData(){
  [materials,questions]=await Promise.all([
  get("materials.json"),get("questions.json")
  ]);
- show("home");
+ show(tab);
+ if(!materials.length||!questions.length){
+ app.insertAdjacentHTML("afterbegin",'<p class="notice">一部のデータを読み込めません。<button onclick="location.reload()">再読み込み</button></p>');
+ }
 }
 
 document.body.style.fontSize=state.font+"px";
