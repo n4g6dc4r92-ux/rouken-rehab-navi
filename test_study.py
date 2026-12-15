@@ -6,12 +6,12 @@ from playwright.sync_api import sync_playwright
 
 materials, questions = [json.loads(Path(f+'.json').read_text())
                         for f in ('materials', 'questions')]
-for items, count, field in [(materials, 150, 'title'), (questions, 300, 'question')]:
+for items, count, field in [(materials, 164, 'title'), (questions, 314, 'question')]:
     assert len(items) == len({x['id'] for x in items}) == count
     assert len({x[field] for x in items}) == count
     for x in items:
         assert x['source'] and x['checkedAt']
-        if x['verification'] != 'legacy':
+        if x['verification'] not in ('legacy','icf'):
             assert x['sourceUrl'].startswith(('https://laws.e-gov.go.jp/', 'https://www.mhlw.go.jp/'))
 assert len({q["category"] for q in questions}) == 15
 for q in questions:
@@ -29,15 +29,15 @@ with sync_playwright() as pw:
         errors = []
         page.on('pageerror', lambda e: errors.append(str(e)))
         page.on('dialog', lambda d: d.accept())
-        page.route('https://study.test/**', lambda r: r.fulfill(path=Path(r.request.url.split('/')[-1])))
+        page.route('https://study.test/**', lambda r: r.fulfill(path=Path(r.request.url.split('?')[0].split('/')[-1])))
         ev = page.evaluate
         def fits():
             assert ev('document.documentElement.scrollWidth <= innerWidth')
         page.goto('https://study.test/index.html')
-        page.wait_for_function('activeQuestions().length===300 && activeMaterials().length===150')
+        page.wait_for_function('activeQuestions().length===314 && activeMaterials().length===164')
         ev('data=>localStorage.setItem(KEY,JSON.stringify(data))', old)
         page.reload()
-        page.wait_for_function('questions.length===300')
+        page.wait_for_function('questions.length===314')
         assert ev('state') == old
         fits()
         page.fill('input', '初期　加算')
