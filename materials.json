@@ -10,20 +10,24 @@
     "sourceUrl": "https://www.kaigokensaku.mhlw.go.jp/commentary/about.html",
     "checkedAt": "2026-12-15",
     "status": "current",
-    "verification": "legacy"
+    "verification": "legacy",
+    "relatedSource": "介護保険法 第3条第1項",
+    "relatedUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_3"
   },
   {
     "id": "INS002",
     "category": "insurance",
     "title": "第1号・第2号被保険者",
     "level": "基礎",
-    "body": "【第1号被保険者】\n65歳以上の人。介護が必要となった原因を問わず、要介護・要支援認定を受けることで介護給付・予防給付を利用できます。\n\n【第2号被保険者】\n40歳以上65歳未満の医療保険加入者。16種類の特定疾病に起因する要介護・要支援状態が対象です。\n\n【重要】\n年齢だけでなく、介護が必要になった原因にも注意しましょう。",
+    "body": "市町村の区域内に住所を有する人について、原則として次のように分けます。\n第1号は65歳以上、第2号は40歳以上65歳未満の医療保険加入者です。第2号の要介護・要支援認定では特定疾病との関係も確認します。",
     "keywords": "被保険者 年齢 特定疾病",
     "source": "厚生労働省 介護保険とは",
     "sourceUrl": "https://www.kaigokensaku.mhlw.go.jp/commentary/about.html",
     "checkedAt": "2026-12-15",
     "status": "current",
-    "verification": "legacy"
+    "verification": "legacy",
+    "relatedSource": "介護保険法 第9条第1項",
+    "relatedUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_9"
   },
   {
     "id": "FAC001",
@@ -36,7 +40,9 @@
     "sourceUrl": "https://www.kaigokensaku.mhlw.go.jp/publish/group15.html",
     "checkedAt": "2026-12-15",
     "status": "current",
-    "verification": "legacy"
+    "verification": "legacy",
+    "relatedSource": "介護保険法 第8条第28項",
+    "relatedUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8"
   },
   {
     "id": "REH001",
@@ -49,7 +55,9 @@
     "sourceUrl": "https://www.kaigokensaku.mhlw.go.jp/care_services_guide/care_services_guide_service18.html",
     "checkedAt": "2026-12-15",
     "status": "current",
-    "verification": "legacy"
+    "verification": "legacy",
+    "relatedSource": "老健の人員・施設設備・運営基準省令 第17条第1項",
+    "relatedUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_17"
   },
   {
     "id": "FAC002",
@@ -62,20 +70,24 @@
     "sourceUrl": "https://www.kaigokensaku.mhlw.go.jp/publish/group15.html",
     "checkedAt": "2026-12-15",
     "status": "current",
-    "verification": "legacy"
+    "verification": "legacy",
+    "relatedSource": "介護保険法 第48条第1項",
+    "relatedUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_48"
   },
   {
     "id": "INS003",
     "category": "insurance",
     "title": "介護保険の自己負担割合",
     "level": "基礎",
-    "body": "介護保険サービスの利用者負担は原則1割です。一定以上の所得がある場合は2割または3割となります。\n\n【実務ポイント】\n介護保険負担割合証で確認します。食費や居住費などは別途負担が生じます。",
+    "body": "介護保険サービスの利用者負担は原則1割です。第1号被保険者で一定以上の所得がある場合は2割または3割となります。\n\n【実務ポイント】\n介護保険負担割合証で確認します。食費や居住費などは別途負担が生じます。",
     "keywords": "自己負担 負担割合証",
     "source": "参考：厚生労働省",
     "sourceUrl": "https://www.mhlw.go.jp/",
     "checkedAt": "未確認",
     "status": "current",
-    "verification": "legacy"
+    "verification": "legacy",
+    "relatedSource": "介護保険法 第49条の2第1項",
+    "relatedUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_49_2"
   },
   {
     "id": "FAC003",
@@ -88,7 +100,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/",
     "checkedAt": "未確認",
     "status": "current",
-    "verification": "legacy"
+    "verification": "legacy",
+    "relatedSource": "介護保険法 第8条第28項",
+    "relatedUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8"
   },
   {
     "id": "REH002",
@@ -110,11 +124,11 @@
     "level": "基礎",
     "body": "ICFは国際生活機能分類です。心身機能・身体構造、活動、参加、環境因子、個人因子などの視点から生活機能を捉えます。\n\n【実務ポイント】\n歩行能力だけでなく、本人がどのような生活を送りたいかを考えます。",
     "keywords": "ICF 活動 参加 環境因子",
-    "source": "参考：WHO 国際生活機能分類",
-    "sourceUrl": "https://www.who.int/",
+    "source": "WHO 国際生活機能分類（ICF）",
+    "sourceUrl": "https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health",
     "checkedAt": "未確認",
     "status": "current",
-    "verification": "legacy"
+    "verification": "icf"
   },
   {
     "id": "REH004",
@@ -127,7 +141,9 @@
     "sourceUrl": "",
     "checkedAt": "未確認",
     "status": "current",
-    "verification": "legacy"
+    "verification": "legacy",
+    "relatedSource": "老健の人員・施設設備・運営基準省令 第8条第3項",
+    "relatedUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_8"
   },
   {
     "id": "REH005",
@@ -140,7 +156,9 @@
     "sourceUrl": "",
     "checkedAt": "未確認",
     "status": "current",
-    "verification": "legacy"
+    "verification": "legacy",
+    "relatedSource": "老健の人員・施設設備・運営基準省令 第8条第5項",
+    "relatedUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_8"
   },
   {
     "id": "CER001",
@@ -153,7 +171,9 @@
     "sourceUrl": "",
     "checkedAt": "未確認",
     "status": "current",
-    "verification": "legacy"
+    "verification": "legacy",
+    "relatedSource": "介護保険法 第27条第2項",
+    "relatedUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_27"
   },
   {
     "id": "SER001",
@@ -166,7 +186,9 @@
     "sourceUrl": "",
     "checkedAt": "未確認",
     "status": "current",
-    "verification": "legacy"
+    "verification": "legacy",
+    "relatedSource": "介護保険法 第8条第8項",
+    "relatedUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8"
   },
   {
     "id": "CM001",
@@ -179,7 +201,9 @@
     "sourceUrl": "",
     "checkedAt": "未確認",
     "status": "current",
-    "verification": "legacy"
+    "verification": "legacy",
+    "relatedSource": "老健の人員・施設設備・運営基準省令 第14条第3項",
+    "relatedUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_14"
   },
   {
     "id": "ADD001",
@@ -192,7 +216,9 @@
     "sourceUrl": "",
     "checkedAt": "未確認",
     "status": "current",
-    "verification": "legacy"
+    "verification": "legacy",
+    "relatedSource": "厚労省 令和8年6月の算定構造",
+    "relatedUrl": "https://www.mhlw.go.jp/content/001675193.pdf"
   },
   {
     "id": "VIS001",
@@ -205,7 +231,9 @@
     "sourceUrl": "",
     "checkedAt": "未確認",
     "status": "current",
-    "verification": "legacy"
+    "verification": "legacy",
+    "relatedSource": "介護保険法 第8条第5項",
+    "relatedUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8"
   },
   {
     "id": "VF001",
@@ -218,7 +246,9 @@
     "sourceUrl": "",
     "checkedAt": "未確認",
     "status": "current",
-    "verification": "legacy"
+    "verification": "legacy",
+    "relatedSource": "厚労省 令和8年6月の算定構造",
+    "relatedUrl": "https://www.mhlw.go.jp/content/001675193.pdf"
   },
   {
     "id": "LIF001",
@@ -231,7 +261,9 @@
     "sourceUrl": "",
     "checkedAt": "未確認",
     "status": "current",
-    "verification": "legacy"
+    "verification": "legacy",
+    "relatedSource": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（14）⑥",
+    "relatedUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf"
   },
   {
     "id": "EQ001",
@@ -244,7 +276,9 @@
     "sourceUrl": "",
     "checkedAt": "未確認",
     "status": "current",
-    "verification": "legacy"
+    "verification": "legacy",
+    "relatedSource": "介護保険法 第8条第12項",
+    "relatedUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8"
   },
   {
     "id": "CLI001",
@@ -257,7 +291,9 @@
     "sourceUrl": "",
     "checkedAt": "未確認",
     "status": "current",
-    "verification": "legacy"
+    "verification": "legacy",
+    "relatedSource": "老健の人員・施設設備・運営基準省令 第14条第3項",
+    "relatedUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_14"
   },
   {
     "id": "SAF001",
@@ -270,7 +306,9 @@
     "sourceUrl": "",
     "checkedAt": "未確認",
     "status": "current",
-    "verification": "legacy"
+    "verification": "legacy",
+    "relatedSource": "老健の人員・施設設備・運営基準省令 第36条第2項",
+    "relatedUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_36"
   },
   {
     "id": "REC001",
@@ -283,7 +321,9 @@
     "sourceUrl": "",
     "checkedAt": "未確認",
     "status": "current",
-    "verification": "legacy"
+    "verification": "legacy",
+    "relatedSource": "老健の人員・施設設備・運営基準省令 第9条第2項",
+    "relatedUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_9"
   },
   {
     "id": "CAS001",
@@ -296,7 +336,9 @@
     "sourceUrl": "",
     "checkedAt": "未確認",
     "status": "current",
-    "verification": "legacy"
+    "verification": "legacy",
+    "relatedSource": "老健の人員・施設設備・運営基準省令 第8条第4項",
+    "relatedUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_8"
   },
   {
     "category": "insurance",
@@ -2051,5 +2093,199 @@
     "level": "実務",
     "body": "一体運営する介護予防訪問リハの利用者も人数に含める。\n\n【学習用の例】\n同一敷地内建物等を除く建物で予防サービス利用者を含めるか判断する。",
     "keywords": "同一建物20人基準と予防"
+  },
+  {
+    "category": "facility",
+    "status": "current",
+    "checkedAt": "2026-12-15",
+    "verification": "r6",
+    "source": "厚労省 令和6年度改定事項 p.93–94",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001230633.pdf",
+    "id": "P01",
+    "title": "老健の5類型と評価指標",
+    "body": "令和6年度の比較図では、超強化型・在宅強化型・加算型・基本型・その他型を区別します。超強化型は在宅強化型に在宅復帰・在宅療養支援機能加算Ⅱ、加算型は基本型に同加算Ⅰを組み合わせた区分です。\n指標は在宅復帰率、ベッド回転率、入所前後と退所前後の訪問指導割合、居宅サービス実施数、リハ専門職と支援相談員の配置、要介護4・5の割合、喀痰吸引と経管栄養の実施割合の10項目、最高90点。施設の判定には各要件も確認します。",
+    "level": "実践",
+    "keywords": "老健の5類型と評価指標"
+  },
+  {
+    "category": "facility",
+    "status": "current",
+    "checkedAt": "2026-12-15",
+    "verification": "r6",
+    "source": "厚労省 令和6年度改定事項 p.93–94",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001230633.pdf",
+    "id": "P02",
+    "title": "在宅復帰率の境界と計算",
+    "body": "指標の対象退所者のうち、在宅復帰の要件を満たす人数の割合を見ます。例として、対象者を確定した後に20人中10人なら50％。令和6年度の配点は50％超が20点、30％超50％以下が10点、30％以下が0点です。\n対象期間、除外者、退所先や在宅生活の継続要件はこの例では判定しません。全退所者をそのまま分母にしないでください。",
+    "level": "実践",
+    "keywords": "在宅復帰率の境界と計算"
+  },
+  {
+    "category": "addition",
+    "status": "current",
+    "checkedAt": "2026-12-15",
+    "verification": "r8",
+    "source": "厚労省 令和8年6月 算定構造 老健 p.19",
+    "sourceUrl": "https://www.mhlw.go.jp/content/001675193.pdf",
+    "relatedSource": "条件の参考・厚労省 令和6年度改定資料",
+    "relatedUrl": "https://www.mhlw.go.jp/content/12300000/001230633.pdf",
+    "id": "P03",
+    "title": "短期集中リハ実施加算の比較",
+    "body": "Ⅰは258単位、Ⅱは200単位（各1日）。令和6年度資料p.79では入所日から起算して3月以内に医師等が集中的に実施。Ⅰは原則入所時と月1回以上のADL等の評価、情報提出、必要な計画見直しも確認します。",
+    "level": "実践",
+    "keywords": "短期集中リハ実施加算の比較"
+  },
+  {
+    "category": "addition",
+    "status": "current",
+    "checkedAt": "2026-12-15",
+    "verification": "r8",
+    "source": "厚労省 令和8年6月 算定構造 老健 p.19",
+    "sourceUrl": "https://www.mhlw.go.jp/content/001675193.pdf",
+    "relatedSource": "条件の参考・厚労省 令和6年度改定資料",
+    "relatedUrl": "https://www.mhlw.go.jp/content/12300000/001230633.pdf",
+    "id": "P04",
+    "title": "認知症短期集中リハの単位と訪問",
+    "body": "認知症短期集中リハビリテーション実施加算Ⅰは240単位、Ⅱは120単位（各1日、週3日限度）。令和6年度資料では専門職の配置等に加え、Ⅰは退所先の訪問で把握した環境を計画に反映します。",
+    "level": "実践",
+    "keywords": "認知症短期集中リハの単位と訪問"
+  },
+  {
+    "category": "addition",
+    "status": "current",
+    "checkedAt": "2026-12-15",
+    "verification": "r8",
+    "source": "厚労省 令和8年6月 算定構造 老健 p.20",
+    "sourceUrl": "https://www.mhlw.go.jp/content/001675193.pdf",
+    "relatedSource": "条件の参考・厚労省 令和6年度改定資料",
+    "relatedUrl": "https://www.mhlw.go.jp/content/12300000/001230633.pdf",
+    "id": "P05",
+    "title": "初期加算と外泊の計算",
+    "body": "Ⅰは1日60単位、Ⅱは30単位。令和6年度通知では入所日から30日間が対象で外泊中は対象外。Ⅰでは急性期病院の一般病棟からの受入時期と空床情報共有も点検します。",
+    "level": "実践",
+    "keywords": "初期加算と外泊の計算"
+  },
+  {
+    "category": "addition",
+    "status": "current",
+    "checkedAt": "2026-12-15",
+    "verification": "r8",
+    "source": "厚労省 令和8年6月 算定構造 老健 p.20",
+    "sourceUrl": "https://www.mhlw.go.jp/content/001675193.pdf",
+    "relatedSource": "条件の参考・厚労省 令和6年度改定資料",
+    "relatedUrl": "https://www.mhlw.go.jp/content/12300000/001230633.pdf",
+    "id": "P06",
+    "title": "退所時情報提供と退所先",
+    "body": "退所時情報提供加算Ⅰは居宅等への退所で主治医等へ情報提供する場合に500単位。Ⅱは退所後の入院先へ情報提供する場合に250単位。交付先、様式、写しの保存を確認します。",
+    "level": "実践",
+    "keywords": "退所時情報提供と退所先"
+  },
+  {
+    "category": "visitfee",
+    "status": "current",
+    "checkedAt": "2026-12-15",
+    "verification": "r8",
+    "source": "厚労省 令和8年6月 算定構造 訪問リハ 4",
+    "sourceUrl": "https://www.mhlw.go.jp/content/001675193.pdf",
+    "relatedSource": "条件の参考・厚労省 令和6年度改定資料",
+    "relatedUrl": "https://www.mhlw.go.jp/content/12300000/001230633.pdf",
+    "id": "P07",
+    "title": "老健からの訪問リハの基本報酬",
+    "body": "老健の訪問リハビリテーション費は1回308単位。計画と診療の根拠を確認し、加算・減算を分けて扱います。単位と円は異なり、実際の金額には地域区分等が関わります。",
+    "level": "実践",
+    "keywords": "老健からの訪問リハの基本報酬"
+  },
+  {
+    "category": "record",
+    "status": "current",
+    "checkedAt": "2026-12-15",
+    "verification": "practice",
+    "source": "架空事例・関連規定のみ参照　老健の人員・施設設備・運営基準省令 第14条第5項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_14",
+    "id": "P08",
+    "title": "リハビリ計画書の記載例",
+    "body": "架空例・大腿骨近位部骨折後。本人の希望は「夜も自宅のトイレに行きたい」。現状は歩行器で寝室から便所まで8m、方向転換で軽介助。\n短期目標例は2週後に日中、同じ8mを見守りで往復し便座へ移れること。医師の荷重指示を確認し、PTは方向転換、OTは衣服操作、介護職は生活場面の介助量を記録。2週間後に疼痛・介助量と夜間照明の課題を再評価します。",
+    "level": "実践",
+    "keywords": "リハビリ計画書の記載例"
+  },
+  {
+    "category": "record",
+    "status": "current",
+    "checkedAt": "2026-12-15",
+    "verification": "practice",
+    "source": "架空事例・関連規定のみ参照　老健の人員・施設設備・運営基準省令 第9条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_9",
+    "id": "P09",
+    "title": "SOAP記載例と申し送り",
+    "body": "架空例・脳卒中後の更衣。\nS「朝は自分で着たい」\nO 座位で上衣を着用。左袖に腕を通す場面で声かけ2回。身体介助なし。\nA 手順の想起が更衣の妨げとなっている可能性。疲労の影響も確認が必要。\nP 翌朝、介護職と同じ手順で観察し、声かけ回数と所要時間を比較する。",
+    "level": "実践",
+    "keywords": "SOAP記載例と申し送り"
+  },
+  {
+    "category": "clinical",
+    "status": "current",
+    "checkedAt": "2026-12-15",
+    "verification": "practice",
+    "source": "架空事例・関連規定のみ参照　老健の人員・施設設備・運営基準省令 第14条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_14",
+    "id": "P10",
+    "title": "パーキンソン病の生活場面",
+    "body": "午後だけ食堂入口で足が止まりやすい。\n検討例　時間帯・場所・服薬時刻との関係を記録して共有。場面の違いを把握し、薬の調整が必要かは医師に相談します。",
+    "level": "実践",
+    "keywords": "パーキンソン病の生活場面"
+  },
+  {
+    "category": "cases",
+    "status": "current",
+    "checkedAt": "2026-12-15",
+    "verification": "practice",
+    "source": "架空事例・関連規定のみ参照　老健の人員・施設設備・運営基準省令 第13条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_13",
+    "id": "P11",
+    "title": "認知症の生活場面",
+    "body": "訓練室では歩けるが自室から食堂へ向かうと迷う。\n検討例　分岐点や目印と声かけへの反応を生活場面で確認。歩行能力と道順の把握を分け、本人が利用できる手がかりを探します。",
+    "level": "実践",
+    "keywords": "認知症の生活場面"
+  },
+  {
+    "category": "clinical",
+    "status": "current",
+    "checkedAt": "2026-12-15",
+    "verification": "practice",
+    "source": "架空事例・関連規定のみ参照　老健の人員・施設設備・運営基準省令 第14条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_14",
+    "id": "P12",
+    "title": "変形性膝関節症の生活場面",
+    "body": "高い椅子から立てても自宅の低い便座からの立ち上がりに不安がある。\n検討例　便座の高さと支持物、痛みが出る動作を確認。高さの違いから必要な介助や環境調整を再検討します。",
+    "level": "実践",
+    "keywords": "変形性膝関節症の生活場面"
+  },
+  {
+    "category": "cases",
+    "status": "current",
+    "checkedAt": "2026-12-15",
+    "verification": "practice",
+    "source": "架空事例・関連規定のみ参照　老健の人員・施設設備・運営基準省令 第8条第4項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_8",
+    "id": "P13",
+    "title": "脳卒中の生活場面",
+    "body": "昼は見守りで歩けるが夜間のトイレで介助が増える。\n検討例　夜間照明と動線、疲労、実際の介助量を比較。昼間の訓練成績と夜間の生活動作を分けて検討します。",
+    "level": "実践",
+    "keywords": "脳卒中の生活場面"
+  },
+  {
+    "category": "visitfee",
+    "source": "厚労省 令和8年度改正告示 新欄 4ホ p.6",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12404000/001675895.pdf",
+    "relatedSource": "厚労省 令和8年度留意事項 5（18）",
+    "relatedUrl": "https://www.mhlw.go.jp/content/12404000/001682729.pdf",
+    "status": "current",
+    "verification": "notice8",
+    "checkedAt": "2026-12-15",
+    "id": "P14",
+    "title": "訪問リハの介護職員等処遇改善加算",
+    "body": "令和8年度の改正で指定訪問リハビリテーションに新設。賃金改善等について所定の基準に適合し、都道府県知事への届出を行った事業所が対象です。\n訪問リハビリテーション費のイからニで算定した単位数の1,000分の15を加算します。対象が10,000単位なら150単位。基本報酬の単位数だけを使っていないか確認しましょう。",
+    "level": "実践",
+    "keywords": "処遇改善 1.5% 令和8年度"
   }
 ]

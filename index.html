@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#174c50">
+<meta name="theme-color" content="#104941">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>老健リハビリナビ</title>
 <style>
@@ -115,13 +115,49 @@ a{display:inline-block;padding:9px 0}
  .card button{width:100%}
  .choice{padding:13px}
 }
+:root{--accent:#104941;--bg:#f4f6f0;--text:#162f30;--muted:#526765;--line:#d8e3da;--link:#09665a}
+header{background:var(--bg);color:var(--text);max-width:760px;margin:auto;padding:calc(24px + env(safe-area-inset-top)) 18px 0}
+header p:first-child{letter-spacing:.1em;color:var(--link);font-weight:bold}
+header h1{font-size:clamp(21px,6vw,30px);letter-spacing:.035em}
+#connection{color:var(--muted)}
+h2,h3{line-height:1.45;margin:1em 0 .6em}
+.card h3:first-child{margin-top:0}
+.card,.tile,.hero,.choice,input{border-radius:18px}
+.card,.tile,.choice{box-shadow:0 3px 10px #14372806}
+input[type=search]{margin-bottom:14px;border-radius:30px;padding-left:20px}
+.hero{background:radial-gradient(circle at 95% 112%,#2e7767 0 22%,transparent 22.5%),linear-gradient(120deg,#104941,#17655b);padding:20px;color:white}
+.hero h2{margin:20px 0;font-size:1.3em}
+.hero button{color:#104941;background:#e0f5c4;border:0;padding-inline:16px;font-weight:600}
+.hero .row button+button{background:transparent;color:white;border:1px solid #ffffff77}
+.hero .bar{background:#ffffff40;height:6px;margin-top:14px}
+.hero .bar div{background:#cbef9d}
+.row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.metrics strong{display:block;font-size:1.45em;color:var(--link)}
+.metrics button{font-size:.9em;border-radius:16px}
+.primary{background:#116857;color:white;font-weight:bold}
+.choice{padding:14px 16px;margin-block:10px}
+.choice small,.metrics small{display:block}
+nav{box-shadow:0 -6px 24px #183f380b}
+nav button.active{color:var(--link);background:var(--bg);border-radius:12px}
+a,summary{color:var(--link)}
+.month{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;margin:12px 0;text-align:center;font-size:.85em}
+.month span{border-radius:9px;min-height:44px}
+.month .studied{background:#d6f1df;color:#124c39}
+.studied small{color:#175842;font-weight:bold;font-size:.73em}
+.today{outline:2px solid var(--link)}
+#calendar .row button{width:44px}
+@media(prefers-color-scheme:dark){
+ :root{--bg:#101e20;--card:#192c2d;--text:#edf6f2;--muted:#b6cac5;--line:#364b4b;--link:#92e4c4}
+}
 </style>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icon-180.png">
 </head>
 <body>
 <header>
 <p>介護保険・リハビリテーション専門学習</p>
 <h1>老健リハビリナビ</h1>
-<p>開発版 v0.3</p>
+<p id="connection" role="status">v1.0</p>
 </header>
 <main id="app"></main>
 <nav id="nav"></nav>
@@ -215,6 +251,10 @@ function safeURL(v){
 }
 
 function verification(m){
+ if(m.verification==="notice8")return "令和8年度改正告示・届出や最新の詳細要件は別途確認";
+ if(m.verification==="icf")return "WHOの分類概要を参照・応用例は学習用";
+ if(m.verification==="practice")return "架空の実務例・専門職未監修。確認日は関連規定の参照日";
+ if(m.verification==="r8")return "単位は令和8年6月表・条件は参考抜粋。最新の算定可否は要確認";
  if(m.verification==="law")return "e-Gov条文照合・条例や経過措置は別途確認";
  if(m.verification==="r6")return "令和6年度改定資料・現行の算定可否は未確認";
  return "既存の学習資料・原典の再確認は未実施";
@@ -224,6 +264,7 @@ function source(m){
  const url=safeURL(m.sourceUrl);
  return `<p class="notice">${verification(m)}</p><small>根拠：${esc(m.source||"未記載")}<br>
  ${m.verification==="legacy"?"登録済みの確認日":"資料確認日"}：${esc(m.checkedAt||"未記載")}</small>
+ ${safeURL(m.relatedUrl)?`<a href="${esc(m.relatedUrl)}" target="_blank" rel="noopener noreferrer">関連資料　${esc(m.relatedSource)}</a>`:""}
  ${url?`<p><a href="${esc(url)}" target="_blank" rel="noopener noreferrer">出典を開く</a></p>`:""}`;
 }
 
@@ -265,22 +306,119 @@ function searchBox(){
  <div id="results" aria-live="polite"></div>`;
 }
 
+const days=[
+ ["制度の目的",1,2,3,4],["被保険者と給付",5,7,8,9],["認定の申請",13,14,15,16],["認定後の手続",17,18,20,21],["通いと訪問",23,25,26,32],
+ ["入所先の違い",27,30,31],["負担の仕組み",40,44,45,47],["老健の類型","P01","P02"],["配置の考え方",48,49,50,51],["入所相談",52,54,55,56],
+ ["入所時の評価",62,80,81],["目標の立て方",69,82,"P08"],["担当者会議",83,84,85],["記録と再評価",86,88,"P09"],["排泄と身支度",71,72,74],
+ ["栄養と食事",75,76,77,78],["安全と尊厳",92,93,94,103],["急変・事故",99,102,91],["災害への備え",95,96,97],["初期加算",112,113,114,"P05"],
+ ["短期集中リハ",104,105,106,"P03"],["認知症リハ",108,109,110,"P04"],["動きの変化","P10","P12"],["生活場面の観察","P11","P13"],["退所の判断",63,64,65],
+ ["自宅の環境",33,34,36],["訪問リハ",124,125,"P07","P14"],["退所時の連携",118,120,"P06"],["薬剤と情報共有",122,123,89],["支援を振り返る",66,68,107]
+];
+function lesson(i){
+ const ids=days[i].slice(1).map(v=>typeof v==="number"?"S"+String(v).padStart(3,"0"):v);
+ return activeMaterials().filter(m=>ids.includes(m.id));
+}
+function finished(i){
+ return lesson(i).length===days[i].length-1 && lesson(i).every(m=>state.read.includes(m.id));
+}
+function course(i){
+ tab="text";renderNav();
+ if(i===undefined){
+ app.innerHTML='<h2>入職からの30日</h2><p>各日の教材をすべて学習済みにすると完了です。順番は自由です。</p>'+
+ days.map(([name],d)=>`<button class="choice" onclick="course(${d})">${finished(d)?"✓":"○"}　${d+1}日目　${name}</button>`).join("");
+ }else{
+ category="course";
+ app.innerHTML=`<button onclick="course()">← 30日一覧</button>
+ <h2>${i+1}日目　${days[i][0]}</h2>${lesson(i).map(materialCard).join("")}
+ <button class="choice primary" onclick="startQuiz('lesson',${i})">今日の確認問題</button>
+ <button class="choice" onclick="course(${i<29?i+1:""})">${i<29?"次の日へ":"コース一覧へ"}</button>`;
+ }
+ window.scrollTo(0,0);
+}
+
+function dayKey(d){
+ return [d.getFullYear(),d.getMonth()+1,d.getDate()].join("-");
+}
+function activity(){
+ const result=new Map();
+ for(const h of state.history){
+  if(!h.date)continue;
+  const date=new Date(h.date);
+  if(!Number.isFinite(+date))continue;
+  const key=dayKey(date);
+  result.set(key,(result.get(key)||0)+1);
+ }
+ return result;
+}
+function streak(){
+ const counts=activity(), d=new Date();
+ let n=0;
+ if(!counts.has(dayKey(d)))d.setDate(d.getDate()-1);
+ while(counts.has(dayKey(d))){n++;d.setDate(d.getDate()-1)}
+ return n;
+}
+function calendar(offset=0){
+ const now=new Date(), first=new Date(now.getFullYear(),now.getMonth()+offset,1);
+ const y=first.getFullYear(),m=first.getMonth(), counts=activity();
+ let cells="<span></span>".repeat(first.getDay());
+ for(let i=1;i<=new Date(y,m+1,0).getDate();i++){
+  const key=dayKey(new Date(y,m,i)),count=counts.get(key);
+  cells+=`<span class="${count?"studied":""} ${key===dayKey(now)?"today":""}">${i}<small>${count||" "}</small></span>`;
+ }
+ return `<div class="row"><button aria-label="前月" onclick="this.closest('#calendar').innerHTML=calendar(${offset-1})">‹</button>
+ <b>${y}年${m+1}月</b><button aria-label="翌月" ${offset>=0?"disabled":""} onclick="this.closest('#calendar').innerHTML=calendar(${offset+1})">›</button></div>
+ <div class="month">${[..."日月火水木金土"].map(w=>`<b>${w}</b>`).join("")}${cells}</div>
+ <small>下段は解答数。連続日数は今日または昨日までに解答した日を集計します。</small>`;
+}
+function weaknesses(){
+ const latest=new Map(state.history.map(h=>[h.id,h.correct]));
+ const rows=categories.map(([id,icon,label])=>{
+  const seen=activeQuestions().filter(q=>q.category===id&&latest.has(q.id));
+  const wrong=seen.filter(q=>!latest.get(q.id)).length;
+  return {id,label,wrong,n:seen.length};
+ }).filter(r=>r.wrong).sort((a,b)=>b.wrong/b.n-a.wrong/a.n).slice(0,3);
+ return `<section class="card"><h3>重点復習</h3><small>各問の直近の解答で、誤答率が高い順</small>
+ ${rows.map(r=>`<button class="choice" onclick="startQuiz('weak','${r.id}')">${r.label}<small>誤答 ${r.wrong} / 解答済み ${r.n}問　→</small></button>`).join("")||"<p>現在、直近の誤答はありません。</p>"}</section>`;
+}
+let exam=false, responses=[];
+function examResults(){
+ const score=responses.filter((a,i)=>a===queue[i].answer).length;
+ app.innerHTML=`<h2>模擬試験の結果</h2><section class="hero"><h2>${score} / ${queue.length}問 正解</h2>
+ <p>間違えた問題は復習に登録しました。</p><button onclick="show('review')">復習へ</button></section>
+ ${queue.map((q,i)=>`<details class="card"><summary>${responses[i]===q.answer?"○":"×"}　${i+1}. ${esc(q.question)}</summary>
+ <p>選択　${esc(q.choices[responses[i]])}<br>正解　${esc(q.choices[q.answer])}</p>
+ <div class="pre">${esc(q.explanation)}</div>${source(q)}${related(q)}</details>`).join("")}`;
+ window.scrollTo(0,0);
+}
+function examButton(){
+ return `<button class="choice" onclick="startQuiz('exam')"><b>模擬試験　30問</b><small>各分野から2問ずつ。採点と解説は最後に表示。途中で離れると解答履歴のみ残ります。</small></button>`;
+}
+function dashboard(){
+ const next=days.findIndex((_,i)=>!finished(i)), done=days.filter((_,i)=>finished(i)).length;
+ return `<section class="hero"><div class="row"><b>入職からの30日</b><span>${done} / 30日</span></div>
+ <div class="bar"><div style="width:${done/30*100}%"></div></div>
+ <h2>${next<0?"全日程を修了しました":(next+1)+"日目　"+days[next][0]}</h2>
+ <div class="row"><button onclick="course(${next<0?0:next})">${next<0?"もう一度":"教材を開く"} →</button><button onclick="course()">全日程</button></div></section>
+ <div class="grid metrics"><button onclick="show('stats')"><strong>${streak()}日</strong>連続解答</button>
+ <button onclick="show('review')"><strong>${reviewItems().length}問</strong>復習待ち</button></div>
+ <button class="choice primary" onclick="startQuiz('all')">ランダムに10問解く　→</button>
+ ${examButton()}
+ <button class="choice" onclick="openPractice()">実践演習　加算計算・記録・疾患別事例 →</button>`;
+}
+function openPractice(){
+ tab="text";category="practice";renderNav();
+ app.innerHTML=`<h2>実践演習</h2><p>事例は架空です。単位と要件の資料時点をご確認ください。</p>
+ <button class="choice primary" onclick="startQuiz('practice')">実践問題を解く</button>
+ ${activeMaterials().filter(m=>m.id.startsWith("P")).map(materialCard).join("")}`;
+ window.scrollTo(0,0);
+}
+
 function show(t){
  tab=t;renderNav();
  if(t==="home"){
  app.innerHTML=`
  ${searchBox()}
- <section class="hero">
- <small style="color:#d0e6e4">DAILY STUDY</small>
- <h2>今日の勉強を始める</h2>
- <p>毎日少しずつ専門知識を身につけよう。</p>
- <button class="primary" onclick="startQuiz('all')">学習スタート</button>
- </section>
- <div class="card">
- <h3>入職準備コース</h3>
- <p>介護保険・老健・入所リハビリを優先して学習。</p>
- <button onclick="openCategory('insurance')">基礎から学ぶ</button>
- </div>
+ ${dashboard()}
  <div class="grid">
  <button onclick="openCategory('addition')">🧮 加算・減算辞典</button>
  <button onclick="openBookmarks()">⭐ お気に入り</button>
@@ -292,12 +430,12 @@ function show(t){
  <h3>教材の登録状況</h3>
  <p>掲載教材 ${activeMaterials().length}件<br>
  掲載問題 ${activeQuestions().length}問</p>
- <small>令和6年度の報酬通知は改定時点の資料です。既存分には原典未再確認の資料があります。算定の最終判断は勤務先・指定権者に確認してください。</small>
+ <small>介護報酬は令和6・8年度の資料を使用しています。各教材の対象時点をご確認ください。既存分には原典未再確認の資料があります。算定の最終判断は勤務先・指定権者に確認してください。</small>
  </div>`;
  }else if(t==="text"){
- app.innerHTML=`<h2>専門テキスト</h2>${searchBox()}<p><button onclick="openBookmarks()">★ お気に入り</button></p>${categoryGrid()}`;
+ app.innerHTML=`<h2>専門テキスト</h2><button class="choice" onclick="course()">入職からの30日 →</button>${searchBox()}<p><button onclick="openBookmarks()">★ お気に入り</button></p>${categoryGrid()}`;
  }else if(t==="quiz"){
- app.innerHTML=`<h2>専門問題集</h2>${searchBox()}
+ app.innerHTML=`<h2>専門問題集</h2>${searchBox()}${examButton()}
  <div class="card">
  <p>登録問題：${activeQuestions().length}問</p>
  <button class="primary" onclick="startQuiz('all')">ランダム出題</button>
@@ -307,7 +445,7 @@ function show(t){
  `<button class="choice" onclick="startQuiz('${id}')">${icon} ${label}（${activeQuestions().filter(q=>q.category===id).length}問）</button>`).join("")}`;
  }else if(t==="review"){
  const items=reviewItems();
- app.innerHTML=`<h2>復習・苦手問題</h2>
+ app.innerHTML=`<h2>復習・苦手問題</h2>${weaknesses()}
  <div class="card">
  <p>復習対象：${items.length}問</p>
  <button class="primary" onclick="startQuiz('review')">復習を始める</button>
@@ -320,7 +458,7 @@ function show(t){
  const correct=state.history.filter(h=>h.correct).length;
  const rate=total?Math.round(correct/total*100):0;
  const read=activeMaterials().filter(m=>state.read.includes(m.id)).length;
- app.innerHTML=`<h2>学習記録</h2>
+ app.innerHTML=`<h2>学習記録</h2><h3>連続解答 ${streak()}日</h3><section class="card" id="calendar">${calendar()}</section>${weaknesses()}
  <div class="card">
  <h3>今日の解答　${state.history.filter(h=>new Date(h.date).toDateString()===new Date().toDateString()).length}問</h3>
  <p>未解答 ${unseen().length}問 ／ 復習 ${reviewItems().length}問</p>
@@ -452,9 +590,16 @@ function shuffle(items){
 
 function startQuiz(id,index){
  tab="quiz";renderNav();
- const items=id==="single"?[questions[index]]:id==="new"?unseen():id==="review"?reviewItems():
+ exam=id==="exam";responses=[];
+ const pool=activeQuestions();
+ const latest=new Map(state.history.map(h=>[h.id,h.correct]));
+ const items=exam?categories.flatMap(([c])=>shuffle(pool.filter(q=>q.category===c)).slice(0,2)):
+ id==="lesson"?pool.filter(q=>lesson(index).some(m=>m.id===q.materialId)):
+ id==="weak"?pool.filter(q=>q.category===index&&latest.get(q.id)===false):
+ id==="practice"?pool.filter(q=>q.id.startsWith("EX")):
+ id==="single"?[questions[index]]:id==="new"?unseen():id==="review"?reviewItems():
  activeQuestions().filter(q=>id==="all"||q.category===id);
- queue=shuffle(items).slice(0,10);
+ queue=shuffle(items).slice(0,exam||id==="practice"?items.length:10);
  position=0;renderQuestion();
 }
 
@@ -467,6 +612,7 @@ function renderQuestion(){
  return;
  }
  if(position>=queue.length){
+ if(exam)return examResults();
  app.innerHTML=`<h2>学習完了！</h2>
  <div class="card">今回の${queue.length}問が終了しました。</div>
  <button onclick="show('stats')">学習記録を見る</button>
@@ -497,6 +643,12 @@ function answerQuestion(i){
  state.history.push({id:q.id,correct,date:new Date().toISOString()});
  state.review[q.id]=!correct;
  save();
+ if(exam){
+ responses.push(i);
+ position++;
+ renderQuestion();
+ return;
+ }
  q.choices.forEach((c,j)=>{
  const b=document.getElementById("choice"+j);
  b.disabled=true;
@@ -505,6 +657,8 @@ function answerQuestion(i){
  });
  document.getElementById("feedback").innerHTML=`
  <h2>${correct?"⭕ 正解":"❌ 不正解"}</h2>
+ <p>正解　${esc(q.choices[q.answer])}</p>
+ ${!correct&&q.hints?`<p class="notice">選んだ項目の対応先　${esc(q.hints[i])}</p>`:""}
  <div class="pre">${esc(q.explanation)}</div>
  ${source(q)}
  ${related(q)}
@@ -523,6 +677,9 @@ function nextQuestion(confident){
 
 function settings(){
  app.innerHTML=`<h2>設定</h2>
+ <section class="card"><h3>iPhoneでアプリとして使う</h3>
+ Safariの共有ボタンから「ホーム画面に追加」を選択します。初回は通信できる場所で起動し、上部の「オフライン対応済み」を確認してください。出典の外部リンクには通信が必要です。
+ <p>ホーム画面版とSafariで保存領域が分かれることがあります。先にバックアップを作り、必要に応じてホーム画面版で復元してください。</p></section>
  <div class="card">
  <h3>文字サイズ</h3>
  <select onchange="setFont(Number(this.value))">
@@ -541,7 +698,7 @@ function settings(){
  <p>利用者の氏名などの個人情報は入力しないでください。</p>
  <p>学習記録は端末内に保存します。ブラウザのデータ削除などで消失する可能性があります。</p>
  <p>保存状態：${storageOK?"利用可能":"要確認"}</p>
- <small>開発版 v0.3・オフライン対応は未実装</small>
+ <small>v1.0</small>
  </div>
  <button onclick="show('home')">ホームへ戻る</button>`;
  window.scrollTo(0,0);
@@ -582,7 +739,7 @@ async function loadData(){
  const ids=categories.map(c=>c[0]);
  async function get(file){
  try{
- const r=await fetch(file,{cache:"no-cache"});
+ const r=await fetch(file+"?v=1.0.0",{cache:"no-cache"});
  if(!r.ok)return [];
  const d=await r.json();
  return Array.isArray(d)?d.filter(x=>x
@@ -600,8 +757,15 @@ async function loadData(){
 }
 
 document.body.style.fontSize=state.font+"px";
-show("home");
+app.innerHTML="<p>教材を読み込んでいます…</p>";
 loadData();
+const statusText=document.getElementById("connection");
+if("serviceWorker" in navigator){
+ navigator.serviceWorker.register("./sw.js").then(()=>navigator.serviceWorker.ready).then(()=>{
+  function update(){statusText.textContent=navigator.onLine?"v1.0 · オフライン対応済み":"v1.0 · オフライン学習中"}
+  update();addEventListener("online",update);addEventListener("offline",update);
+ }).catch(()=>{statusText.textContent="v1.0 · オフライン保存を確認できません"});
+}
 </script>
 </body>
 </html>
