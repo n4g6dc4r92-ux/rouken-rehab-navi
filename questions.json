@@ -3,111 +3,5612 @@
     "id": "Q001",
     "category": "insurance",
     "question": "介護保険制度が開始されたのはいつですか？",
-    "choices": ["1995年4月", "2000年4月", "2005年4月", "2010年4月"],
+    "choices": [
+      "1995年4月",
+      "2000年4月",
+      "2005年4月",
+      "2010年4月"
+    ],
     "answer": 1,
     "explanation": "介護保険制度は2000年4月に開始されました。",
     "source": "登録済み教材：介護保険制度の基本",
     "checkedAt": "2026-12-15",
-    "status": "current"
+    "status": "current",
+    "verification": "legacy"
   },
   {
     "id": "Q002",
     "category": "insurance",
     "question": "介護保険の保険者はどこですか？",
-    "choices": ["国", "都道府県", "市町村および特別区", "医療機関"],
+    "choices": [
+      "国",
+      "都道府県",
+      "市町村および特別区",
+      "医療機関"
+    ],
     "answer": 2,
     "explanation": "介護保険の保険者は市町村および特別区です。",
     "source": "登録済み教材：介護保険制度の基本",
     "checkedAt": "2026-12-15",
-    "status": "current"
+    "status": "current",
+    "verification": "legacy"
   },
   {
     "id": "Q003",
     "category": "insurance",
     "question": "介護保険制度の目的として適切なのはどれですか？",
-    "choices": ["自立した生活の支援", "入院期間の延長", "家族だけで介護すること", "医療費の全額無料化"],
+    "choices": [
+      "自立した生活の支援",
+      "入院期間の延長",
+      "家族だけで介護すること",
+      "医療費の全額無料化"
+    ],
     "answer": 0,
     "explanation": "介護を社会全体で支え、利用者の自立した生活を支援する制度です。",
     "source": "登録済み教材：介護保険制度の基本",
     "checkedAt": "2026-12-15",
-    "status": "current"
+    "status": "current",
+    "verification": "legacy"
   },
   {
     "id": "Q004",
     "category": "insurance",
     "question": "介護保険制度はどのような制度ですか？",
-    "choices": ["民間保険制度", "教育制度", "雇用制度", "社会保険制度"],
+    "choices": [
+      "民間保険制度",
+      "教育制度",
+      "雇用制度",
+      "社会保険制度"
+    ],
     "answer": 3,
     "explanation": "介護保険制度は社会保険制度の一つです。",
     "source": "登録済み教材：介護保険制度の基本",
     "checkedAt": "2026-12-15",
-    "status": "current"
+    "status": "current",
+    "verification": "legacy"
   },
   {
     "id": "Q005",
     "category": "insurance",
     "question": "介護保険制度では介護を誰が支えるという考え方を重視していますか？",
-    "choices": ["本人のみ", "社会全体", "家族のみ", "リハビリ職のみ"],
+    "choices": [
+      "本人のみ",
+      "社会全体",
+      "家族のみ",
+      "リハビリ職のみ"
+    ],
     "answer": 1,
     "explanation": "介護を社会全体で支えることが基本的な考え方です。",
     "source": "登録済み教材：介護保険制度の基本",
     "checkedAt": "2026-12-15",
-    "status": "current"
-  }
-,
+    "status": "current",
+    "verification": "legacy"
+  },
   {
     "id": "Q006",
     "category": "facility",
     "question": "老健が重視する役割はどれですか？",
-    "choices": ["急性期治療", "在宅復帰・在宅療養支援", "手術", "健康診断"],
+    "choices": [
+      "急性期治療",
+      "在宅復帰・在宅療養支援",
+      "手術",
+      "健康診断"
+    ],
     "answer": 1,
     "explanation": "老健はリハビリテーションや介護を通じて在宅復帰や在宅療養を支援します。",
     "source": "老健の基本的役割",
     "checkedAt": "未確認",
-    "status": "current"
+    "status": "current",
+    "verification": "legacy"
   },
   {
     "id": "Q007",
     "category": "rehab",
     "question": "ADLとは何を意味しますか？",
-    "choices": ["日常生活動作", "介護報酬", "認知機能", "生活歴"],
+    "choices": [
+      "日常生活動作",
+      "介護報酬",
+      "認知機能",
+      "生活歴"
+    ],
     "answer": 0,
     "explanation": "ADLとは食事、排泄、更衣、入浴などの日常生活動作のことです。",
     "source": "リハビリテーション基礎知識",
     "checkedAt": "未確認",
-    "status": "current"
+    "status": "current",
+    "verification": "legacy"
   },
   {
     "id": "Q008",
     "category": "rehab",
     "question": "入所リハビリで重要な目標設定はどれですか？",
-    "choices": ["全員同じ目標", "筋力向上のみ", "本人の生活に合わせた目標", "訓練時間の延長のみ"],
+    "choices": [
+      "全員同じ目標",
+      "筋力向上のみ",
+      "本人の生活に合わせた目標",
+      "訓練時間の延長のみ"
+    ],
     "answer": 2,
     "explanation": "本人の希望や身体機能、生活環境を踏まえて個別に目標を設定することが重要です。",
     "source": "リハビリテーション実務",
     "checkedAt": "未確認",
-    "status": "current"
+    "status": "current",
+    "verification": "legacy"
   },
   {
     "id": "Q009",
     "category": "rehab",
     "question": "多職種連携で重要なことはどれですか？",
-    "choices": ["情報を共有しない", "各職種が独自に目標を決める", "リハビリ職だけで判断する", "目標や利用者の状態を共有する"],
+    "choices": [
+      "情報を共有しない",
+      "各職種が独自に目標を決める",
+      "リハビリ職だけで判断する",
+      "目標や利用者の状態を共有する"
+    ],
     "answer": 3,
     "explanation": "多職種で利用者の状態や目標を共有し、統一した支援につなげることが重要です。",
     "source": "リハビリテーション実務",
     "checkedAt": "未確認",
-    "status": "current"
+    "status": "current",
+    "verification": "legacy"
   },
   {
     "id": "Q010",
     "category": "rehab",
     "question": "在宅復帰に向けて確認すべきことはどれですか？",
-    "choices": ["身体機能だけ", "住環境や家族の介護力も含めた生活状況", "年齢だけ", "訓練回数だけ"],
+    "choices": [
+      "身体機能だけ",
+      "住環境や家族の介護力も含めた生活状況",
+      "年齢だけ",
+      "訓練回数だけ"
+    ],
     "answer": 1,
     "explanation": "在宅復帰には身体機能だけでなく住環境、介護力、利用可能なサービスなどの確認も必要です。",
     "source": "在宅復帰支援の実務",
     "checkedAt": "未確認",
-    "status": "current"
+    "status": "current",
+    "verification": "legacy"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第1条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_1",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q011",
+    "materialId": "S001",
+    "question": "「制度が目指す生活」の要点はどれですか？",
+    "choices": [
+      "市町村は審査と支払の事務を国保連に委託できる",
+      "尊厳を保ち能力に応じて自立して暮らす",
+      "市町村と特別区が介護保険を行う",
+      "対象となる介護の自己負担が著しく高額な場合に支給する"
+    ],
+    "answer": 1,
+    "explanation": "【制度が目指す生活】尊厳を保ち能力に応じて自立して暮らす。\n例：車椅子でも自分で食堂へ行きたいという希望を支える。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第1条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_1",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q012",
+    "materialId": "S001",
+    "question": "車椅子でも自分で食堂へ行きたいという希望を支える。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "住所地特例",
+      "保険者の単位",
+      "施設給付と実費",
+      "制度が目指す生活"
+    ],
+    "answer": 3,
+    "explanation": "【制度が目指す生活】尊厳を保ち能力に応じて自立して暮らす。\n例：車椅子でも自分で食堂へ行きたいという希望を支える。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第2条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q013",
+    "materialId": "S002",
+    "question": "「給付と予防」の要点はどれですか？",
+    "choices": [
+      "住所に加えて年齢や医療保険加入を確認する",
+      "市町村が被保険者に代わり施設に給付相当額を支払える",
+      "状態の軽減や悪化防止と医療との連携",
+      "市町村は審査と支払の事務を国保連に委託できる"
+    ],
+    "answer": 2,
+    "explanation": "【給付と予防】状態の軽減や悪化防止と医療との連携。\n例：廃用の進行を防ぐため主治医と支援内容を調整する。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第2条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q014",
+    "materialId": "S002",
+    "question": "廃用の進行を防ぐため主治医と支援内容を調整する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "国民の努力",
+      "高額介護サービス費",
+      "給付と予防",
+      "サービス選択"
+    ],
+    "answer": 2,
+    "explanation": "【給付と予防】状態の軽減や悪化防止と医療との連携。\n例：廃用の進行を防ぐため主治医と支援内容を調整する。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第2条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q015",
+    "materialId": "S003",
+    "question": "「サービス選択」の要点はどれですか？",
+    "choices": [
+      "厚生労働大臣は事前に社会保障審議会の意見を聴く",
+      "介護給付・予防給付・市町村特別給付",
+      "本人の選択に基づく多様な事業者からの総合的な提供",
+      "給付を受ける権利の譲渡や差押え等を禁じる"
+    ],
+    "answer": 2,
+    "explanation": "【サービス選択】本人の選択に基づく多様な事業者からの総合的な提供。\n例：複数の事業者の特色を本人に示して組合せを相談する。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第2条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q016",
+    "materialId": "S003",
+    "question": "複数の事業者の特色を本人に示して組合せを相談する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "サービス選択",
+      "制度が目指す生活",
+      "住所地特例",
+      "高額医療合算介護サービス費"
+    ],
+    "answer": 0,
+    "explanation": "【サービス選択】本人の選択に基づく多様な事業者からの総合的な提供。\n例：複数の事業者の特色を本人に示して組合せを相談する。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第2条第4項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q017",
+    "materialId": "S004",
+    "question": "「居宅生活への配慮」の要点はどれですか？",
+    "choices": [
+      "市町村は審査と支払の事務を国保連に委託できる",
+      "状態の軽減や悪化防止と医療との連携",
+      "可能な限り自宅で自立した生活を送れるようにする",
+      "施設への転居後も従前の市町村が保険者となる場合がある"
+    ],
+    "answer": 2,
+    "explanation": "【居宅生活への配慮】可能な限り自宅で自立した生活を送れるようにする。\n例：自宅での暮らしを続けるために必要な介助を整理する。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第2条第4項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q018",
+    "materialId": "S004",
+    "question": "自宅での暮らしを続けるために必要な介助を整理する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "居宅生活への配慮",
+      "施設報酬の基準",
+      "特定入所者介護サービス費",
+      "所得による給付割合の特例"
+    ],
+    "answer": 0,
+    "explanation": "【居宅生活への配慮】可能な限り自宅で自立した生活を送れるようにする。\n例：自宅での暮らしを続けるために必要な介助を整理する。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第3条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_3",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q019",
+    "materialId": "S005",
+    "question": "「保険者の単位」の要点はどれですか？",
+    "choices": [
+      "市町村が被保険者に代わり施設に給付相当額を支払える",
+      "住所に加えて年齢や医療保険加入を確認する",
+      "厚生労働大臣は事前に社会保障審議会の意見を聴く",
+      "市町村と特別区が介護保険を行う"
+    ],
+    "answer": 3,
+    "explanation": "【保険者の単位】市町村と特別区が介護保険を行う。\n例：保険の運営主体を新人に説明する。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第3条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_3",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q020",
+    "materialId": "S005",
+    "question": "保険の運営主体を新人に説明する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "給付と予防",
+      "保険給付の大分類",
+      "被保険者の区分",
+      "保険者の単位"
+    ],
+    "answer": 3,
+    "explanation": "【保険者の単位】市町村と特別区が介護保険を行う。\n例：保険の運営主体を新人に説明する。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第4条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_4",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q021",
+    "materialId": "S006",
+    "question": "「国民の努力」の要点はどれですか？",
+    "choices": [
+      "市町村と特別区が介護保険を行う",
+      "第1号被保険者で一定以上の所得では給付割合が変わる",
+      "自ら健康の保持増進に努める",
+      "施設への転居後も従前の市町村が保険者となる場合がある"
+    ],
+    "answer": 2,
+    "explanation": "【国民の努力】自ら健康の保持増進に努める。\n例：元気なうちから加齢に伴う変化を自覚して運動する。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第4条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_4",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q022",
+    "materialId": "S006",
+    "question": "元気なうちから加齢に伴う変化を自覚して運動する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "国民の努力",
+      "居宅費用の領収証",
+      "高額医療合算介護サービス費",
+      "特定入所者介護サービス費"
+    ],
+    "answer": 0,
+    "explanation": "【国民の努力】自ら健康の保持増進に努める。\n例：元気なうちから加齢に伴う変化を自覚して運動する。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第9条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_9",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q023",
+    "materialId": "S007",
+    "question": "「被保険者の区分」の要点はどれですか？",
+    "choices": [
+      "食費や居住費等は施設介護サービス費と区別する",
+      "住所に加えて年齢や医療保険加入を確認する",
+      "施設への転居後も従前の市町村が保険者となる場合がある",
+      "可能な限り自宅で自立した生活を送れるようにする"
+    ],
+    "answer": 1,
+    "explanation": "【被保険者の区分】住所に加えて年齢や医療保険加入を確認する。\n例：52歳の相談者が第2号に該当するか調べる。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第9条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_9",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q024",
+    "materialId": "S007",
+    "question": "52歳の相談者が第2号に該当するか調べる。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "保険給付の大分類",
+      "被保険者の区分",
+      "審査支払の委託",
+      "報酬基準の決定手続"
+    ],
+    "answer": 1,
+    "explanation": "【被保険者の区分】住所に加えて年齢や医療保険加入を確認する。\n例：52歳の相談者が第2号に該当するか調べる。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第13条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_13",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q025",
+    "materialId": "S008",
+    "question": "「住所地特例」の要点はどれですか？",
+    "choices": [
+      "施設への転居後も従前の市町村が保険者となる場合がある",
+      "第1号被保険者で一定以上の所得では給付割合が変わる",
+      "住所に加えて年齢や医療保険加入を確認する",
+      "市町村と特別区が介護保険を行う"
+    ],
+    "answer": 0,
+    "explanation": "【住所地特例】施設への転居後も従前の市町村が保険者となる場合がある。\n例：市外の対象施設への入所に伴い住民票を移した。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第13条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_13",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q026",
+    "materialId": "S008",
+    "question": "市外の対象施設への入所に伴い住民票を移した。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "住所地特例",
+      "所得による給付割合の特例",
+      "高額医療合算介護サービス費",
+      "給付と予防"
+    ],
+    "answer": 0,
+    "explanation": "【住所地特例】施設への転居後も従前の市町村が保険者となる場合がある。\n例：市外の対象施設への入所に伴い住民票を移した。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第18条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_18",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q027",
+    "materialId": "S009",
+    "question": "「保険給付の大分類」の要点はどれですか？",
+    "choices": [
+      "状態の軽減や悪化防止と医療との連携",
+      "介護給付・予防給付・市町村特別給付",
+      "本人の選択に基づく多様な事業者からの総合的な提供",
+      "サービスの種類や要介護状態区分等を踏まえた基準で計算する"
+    ],
+    "answer": 1,
+    "explanation": "【保険給付の大分類】介護給付・予防給付・市町村特別給付。\n例：給付の全体像を三つに整理する。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第18条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_18",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q028",
+    "materialId": "S009",
+    "question": "給付の全体像を三つに整理する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "高額介護サービス費",
+      "所得による給付割合の特例",
+      "保険者の単位",
+      "保険給付の大分類"
+    ],
+    "answer": 3,
+    "explanation": "【保険給付の大分類】介護給付・予防給付・市町村特別給付。\n例：給付の全体像を三つに整理する。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第25条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_25",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q029",
+    "materialId": "S010",
+    "question": "「受給権の保護」の要点はどれですか？",
+    "choices": [
+      "対象となる介護の自己負担が著しく高額な場合に支給する",
+      "給付を受ける権利の譲渡や差押え等を禁じる",
+      "支払を受ける際に支払者に領収証を交付する",
+      "所得や資産等の条件に応じて食費や居住費等を補助する"
+    ],
+    "answer": 1,
+    "explanation": "【受給権の保護】給付を受ける権利の譲渡や差押え等を禁じる。\n例：給付を受ける権利を担保にできるか相談を受ける。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第25条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_25",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q030",
+    "materialId": "S010",
+    "question": "給付を受ける権利を担保にできるか相談を受ける。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "国民の努力",
+      "被保険者の区分",
+      "受給権の保護",
+      "住所地特例"
+    ],
+    "answer": 2,
+    "explanation": "【受給権の保護】給付を受ける権利の譲渡や差押え等を禁じる。\n例：給付を受ける権利を担保にできるか相談を受ける。"
+  },
+  {
+    "category": "certification",
+    "source": "介護保険法 第14条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_14",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q031",
+    "materialId": "S011",
+    "question": "「審査機関」の要点はどれですか？",
+    "choices": [
+      "原因疾患などについて原則として主治医の意見を求める",
+      "市町村に介護認定審査会を置く",
+      "新規認定の効力は申請日に遡る",
+      "本人と面接して心身の状況や環境等を調べる"
+    ],
+    "answer": 1,
+    "explanation": "【審査機関】市町村に介護認定審査会を置く。\n例：認定のための審査判定を担う組織を確認する。"
+  },
+  {
+    "category": "certification",
+    "source": "介護保険法 第14条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_14",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q032",
+    "materialId": "S011",
+    "question": "認定のための審査判定を担う組織を確認する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "認定の効力",
+      "申請先",
+      "区分変更",
+      "審査機関"
+    ],
+    "answer": 3,
+    "explanation": "【審査機関】市町村に介護認定審査会を置く。\n例：認定のための審査判定を担う組織を確認する。"
+  },
+  {
+    "category": "certification",
+    "source": "介護保険法 第15条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_15",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q033",
+    "materialId": "S012",
+    "question": "「審査委員の選任」の要点はどれですか？",
+    "choices": [
+      "保健・医療・福祉の学識経験者から市町村長が任命する",
+      "被保険者証を添えて市町村へ申請する",
+      "市町村に介護認定審査会を置く",
+      "審査判定に基づいて市町村が認定し本人に通知する"
+    ],
+    "answer": 0,
+    "explanation": "【審査委員の選任】保健・医療・福祉の学識経験者から市町村長が任命する。\n例：誰が審査会のメンバーを選ぶのかを調べる。"
+  },
+  {
+    "category": "certification",
+    "source": "介護保険法 第15条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_15",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q034",
+    "materialId": "S012",
+    "question": "誰が審査会のメンバーを選ぶのかを調べる。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "認定調査",
+      "審査委員の選任",
+      "認定の効力",
+      "申請先"
+    ],
+    "answer": 1,
+    "explanation": "【審査委員の選任】保健・医療・福祉の学識経験者から市町村長が任命する。\n例：誰が審査会のメンバーを選ぶのかを調べる。"
+  },
+  {
+    "category": "certification",
+    "source": "介護保険法 第19条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_19",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q035",
+    "materialId": "S013",
+    "question": "「要介護認定の位置づけ」の要点はどれですか？",
+    "choices": [
+      "介護給付には市町村による要介護認定が必要",
+      "市町村に介護認定審査会を置く",
+      "新規認定の効力は申請日に遡る",
+      "被保険者証を添えて市町村へ申請する"
+    ],
+    "answer": 0,
+    "explanation": "【要介護認定の位置づけ】介護給付には市町村による要介護認定が必要。\n例：介護給付を希望する未認定者に前提を説明する。"
+  },
+  {
+    "category": "certification",
+    "source": "介護保険法 第19条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_19",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q036",
+    "materialId": "S013",
+    "question": "介護給付を希望する未認定者に前提を説明する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "認定の効力",
+      "要介護認定の位置づけ",
+      "審査委員の選任",
+      "区分変更"
+    ],
+    "answer": 1,
+    "explanation": "【要介護認定の位置づけ】介護給付には市町村による要介護認定が必要。\n例：介護給付を希望する未認定者に前提を説明する。"
+  },
+  {
+    "category": "certification",
+    "source": "介護保険法 第27条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_27",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q037",
+    "materialId": "S014",
+    "question": "「申請先」の要点はどれですか？",
+    "choices": [
+      "被保険者証を添えて市町村へ申請する",
+      "審査判定に基づいて市町村が認定し本人に通知する",
+      "有効期間後も要介護が見込まれるときに更新を申請できる",
+      "原因疾患などについて原則として主治医の意見を求める"
+    ],
+    "answer": 0,
+    "explanation": "【申請先】被保険者証を添えて市町村へ申請する。\n例：初めて要介護認定の申請書を提出したい。"
+  },
+  {
+    "category": "certification",
+    "source": "介護保険法 第27条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_27",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q038",
+    "materialId": "S014",
+    "question": "初めて要介護認定の申請書を提出したい。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "処分の期限",
+      "申請先",
+      "主治医への照会",
+      "更新の申請"
+    ],
+    "answer": 1,
+    "explanation": "【申請先】被保険者証を添えて市町村へ申請する。\n例：初めて要介護認定の申請書を提出したい。"
+  },
+  {
+    "category": "certification",
+    "source": "介護保険法 第27条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_27",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q039",
+    "materialId": "S015",
+    "question": "「認定調査」の要点はどれですか？",
+    "choices": [
+      "申請から原則30日以内で延長時には理由等を通知する",
+      "被保険者証を添えて市町村へ申請する",
+      "本人と面接して心身の状況や環境等を調べる",
+      "保健・医療・福祉の学識経験者から市町村長が任命する"
+    ],
+    "answer": 2,
+    "explanation": "【認定調査】本人と面接して心身の状況や環境等を調べる。\n例：調査員が日常の介助の状況を聞き取る。"
+  },
+  {
+    "category": "certification",
+    "source": "介護保険法 第27条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_27",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q040",
+    "materialId": "S015",
+    "question": "調査員が日常の介助の状況を聞き取る。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "処分の期限",
+      "認定の効力",
+      "審査機関",
+      "認定調査"
+    ],
+    "answer": 3,
+    "explanation": "【認定調査】本人と面接して心身の状況や環境等を調べる。\n例：調査員が日常の介助の状況を聞き取る。"
+  },
+  {
+    "category": "certification",
+    "source": "介護保険法 第27条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_27",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q041",
+    "materialId": "S016",
+    "question": "「主治医への照会」の要点はどれですか？",
+    "choices": [
+      "介護の必要度が現在の区分と異なる場合に変更を申請できる",
+      "原因疾患などについて原則として主治医の意見を求める",
+      "申請から原則30日以内で延長時には理由等を通知する",
+      "新規認定の効力は申請日に遡る"
+    ],
+    "answer": 1,
+    "explanation": "【主治医への照会】原因疾患などについて原則として主治医の意見を求める。\n例：市町村が医学的な見解を得る。"
+  },
+  {
+    "category": "certification",
+    "source": "介護保険法 第27条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_27",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q042",
+    "materialId": "S016",
+    "question": "市町村が医学的な見解を得る。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "審査委員の選任",
+      "主治医への照会",
+      "審査機関",
+      "区分変更"
+    ],
+    "answer": 1,
+    "explanation": "【主治医への照会】原因疾患などについて原則として主治医の意見を求める。\n例：市町村が医学的な見解を得る。"
+  },
+  {
+    "category": "certification",
+    "source": "介護保険法 第27条第7項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_27",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q043",
+    "materialId": "S017",
+    "question": "「判定後の手続」の要点はどれですか？",
+    "choices": [
+      "本人と面接して心身の状況や環境等を調べる",
+      "審査判定に基づいて市町村が認定し本人に通知する",
+      "新規認定の効力は申請日に遡る",
+      "市町村に介護認定審査会を置く"
+    ],
+    "answer": 1,
+    "explanation": "【判定後の手続】審査判定に基づいて市町村が認定し本人に通知する。\n例：審査会が要介護と判定した後の流れを説明する。"
+  },
+  {
+    "category": "certification",
+    "source": "介護保険法 第27条第7項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_27",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q044",
+    "materialId": "S017",
+    "question": "審査会が要介護と判定した後の流れを説明する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "申請先",
+      "判定後の手続",
+      "要介護認定の位置づけ",
+      "処分の期限"
+    ],
+    "answer": 1,
+    "explanation": "【判定後の手続】審査判定に基づいて市町村が認定し本人に通知する。\n例：審査会が要介護と判定した後の流れを説明する。"
+  },
+  {
+    "category": "certification",
+    "source": "介護保険法 第27条第8項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_27",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q045",
+    "materialId": "S018",
+    "question": "「認定の効力」の要点はどれですか？",
+    "choices": [
+      "保健・医療・福祉の学識経験者から市町村長が任命する",
+      "新規認定の効力は申請日に遡る",
+      "介護の必要度が現在の区分と異なる場合に変更を申請できる",
+      "被保険者証を添えて市町村へ申請する"
+    ],
+    "answer": 1,
+    "explanation": "【認定の効力】新規認定の効力は申請日に遡る。\n例：4月に申請して5月に認定された場合の効力の始期を考える。"
+  },
+  {
+    "category": "certification",
+    "source": "介護保険法 第27条第8項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_27",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q046",
+    "materialId": "S018",
+    "question": "4月に申請して5月に認定された場合の効力の始期を考える。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "要介護認定の位置づけ",
+      "審査機関",
+      "認定の効力",
+      "申請先"
+    ],
+    "answer": 2,
+    "explanation": "【認定の効力】新規認定の効力は申請日に遡る。\n例：4月に申請して5月に認定された場合の効力の始期を考える。"
+  },
+  {
+    "category": "certification",
+    "source": "介護保険法 第27条第11項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_27",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q047",
+    "materialId": "S019",
+    "question": "「処分の期限」の要点はどれですか？",
+    "choices": [
+      "有効期間後も要介護が見込まれるときに更新を申請できる",
+      "申請から原則30日以内で延長時には理由等を通知する",
+      "介護の必要度が現在の区分と異なる場合に変更を申請できる",
+      "審査判定に基づいて市町村が認定し本人に通知する"
+    ],
+    "answer": 1,
+    "explanation": "【処分の期限】申請から原則30日以内で延長時には理由等を通知する。\n例：認定に時間がかかる場合の行政の対応を確認する。"
+  },
+  {
+    "category": "certification",
+    "source": "介護保険法 第27条第11項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_27",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q048",
+    "materialId": "S019",
+    "question": "認定に時間がかかる場合の行政の対応を確認する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "審査機関",
+      "認定調査",
+      "処分の期限",
+      "区分変更"
+    ],
+    "answer": 2,
+    "explanation": "【処分の期限】申請から原則30日以内で延長時には理由等を通知する。\n例：認定に時間がかかる場合の行政の対応を確認する。"
+  },
+  {
+    "category": "certification",
+    "source": "介護保険法 第28条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_28",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q049",
+    "materialId": "S020",
+    "question": "「更新の申請」の要点はどれですか？",
+    "choices": [
+      "原因疾患などについて原則として主治医の意見を求める",
+      "有効期間後も要介護が見込まれるときに更新を申請できる",
+      "被保険者証を添えて市町村へ申請する",
+      "保健・医療・福祉の学識経験者から市町村長が任命する"
+    ],
+    "answer": 1,
+    "explanation": "【更新の申請】有効期間後も要介護が見込まれるときに更新を申請できる。\n例：認定の満了日が近く引き続き介護が必要になる。"
+  },
+  {
+    "category": "certification",
+    "source": "介護保険法 第28条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_28",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q050",
+    "materialId": "S020",
+    "question": "認定の満了日が近く引き続き介護が必要になる。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "判定後の手続",
+      "更新の申請",
+      "認定の効力",
+      "区分変更"
+    ],
+    "answer": 1,
+    "explanation": "【更新の申請】有効期間後も要介護が見込まれるときに更新を申請できる。\n例：認定の満了日が近く引き続き介護が必要になる。"
+  },
+  {
+    "category": "certification",
+    "source": "介護保険法 第29条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_29",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q051",
+    "materialId": "S021",
+    "question": "「区分変更」の要点はどれですか？",
+    "choices": [
+      "審査判定に基づいて市町村が認定し本人に通知する",
+      "本人と面接して心身の状況や環境等を調べる",
+      "介護の必要度が現在の区分と異なる場合に変更を申請できる",
+      "被保険者証を添えて市町村へ申請する"
+    ],
+    "answer": 2,
+    "explanation": "【区分変更】介護の必要度が現在の区分と異なる場合に変更を申請できる。\n例：認定期間の途中で介助量が大きく増えた。"
+  },
+  {
+    "category": "certification",
+    "source": "介護保険法 第29条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_29",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q052",
+    "materialId": "S021",
+    "question": "認定期間の途中で介助量が大きく増えた。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "認定の効力",
+      "区分変更",
+      "判定後の手続",
+      "認定調査"
+    ],
+    "answer": 1,
+    "explanation": "【区分変更】介護の必要度が現在の区分と異なる場合に変更を申請できる。\n例：認定期間の途中で介助量が大きく増えた。"
+  },
+  {
+    "category": "services",
+    "source": "介護保険法 第8条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q053",
+    "materialId": "S022",
+    "question": "「訪問入浴介護」の要点はどれですか？",
+    "choices": [
+      "訪問先に浴槽を持ち込んで入浴を支援する",
+      "通い・訪問・宿泊を状況に応じて組み合わせる",
+      "長期療養が必要な人に施設で療養管理や医療等を提供する",
+      "居宅生活への復帰に向け医学的管理下の介護や機能訓練等を提供する"
+    ],
+    "answer": 0,
+    "explanation": "【訪問入浴介護】訪問先に浴槽を持ち込んで入浴を支援する。\n例：自宅の風呂が使えず持参した浴槽で入浴する。"
+  },
+  {
+    "category": "services",
+    "source": "介護保険法 第8条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q054",
+    "materialId": "S022",
+    "question": "自宅の風呂が使えず持参した浴槽で入浴する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "訪問看護",
+      "小規模多機能型居宅介護",
+      "通所介護",
+      "訪問入浴介護"
+    ],
+    "answer": 3,
+    "explanation": "【訪問入浴介護】訪問先に浴槽を持ち込んで入浴を支援する。\n例：自宅の風呂が使えず持参した浴槽で入浴する。"
+  },
+  {
+    "category": "services",
+    "source": "介護保険法 第8条第4項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q055",
+    "materialId": "S023",
+    "question": "「訪問看護」の要点はどれですか？",
+    "choices": [
+      "通い・訪問・宿泊を状況に応じて組み合わせる",
+      "デイサービスセンター等で日常生活の世話や機能訓練を行う",
+      "居宅で看護師等が療養上の世話や診療の補助をする",
+      "老健等に短期間入所して医学的管理下の介護等を受ける"
+    ],
+    "answer": 2,
+    "explanation": "【訪問看護】居宅で看護師等が療養上の世話や診療の補助をする。\n例：自宅で看護師による療養上のケアを受ける。"
+  },
+  {
+    "category": "services",
+    "source": "介護保険法 第8条第4項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q056",
+    "materialId": "S023",
+    "question": "自宅で看護師による療養上のケアを受ける。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "居宅療養管理指導",
+      "訪問看護",
+      "認知症対応型共同生活介護",
+      "短期入所療養介護"
+    ],
+    "answer": 1,
+    "explanation": "【訪問看護】居宅で看護師等が療養上の世話や診療の補助をする。\n例：自宅で看護師による療養上のケアを受ける。"
+  },
+  {
+    "category": "services",
+    "source": "介護保険法 第8条第6項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q057",
+    "materialId": "S024",
+    "question": "「居宅療養管理指導」の要点はどれですか？",
+    "choices": [
+      "通い・訪問・宿泊を状況に応じて組み合わせる",
+      "医師や薬剤師等が訪問して療養上の管理と指導をする",
+      "長期療養が必要な人に施設で療養管理や医療等を提供する",
+      "居宅で看護師等が療養上の世話や診療の補助をする"
+    ],
+    "answer": 1,
+    "explanation": "【居宅療養管理指導】医師や薬剤師等が訪問して療養上の管理と指導をする。\n例：薬剤師が自宅で服薬状況を把握し療養管理を指導する。"
+  },
+  {
+    "category": "services",
+    "source": "介護保険法 第8条第6項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q058",
+    "materialId": "S024",
+    "question": "薬剤師が自宅で服薬状況を把握し療養管理を指導する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "訪問看護",
+      "認知症対応型共同生活介護",
+      "居宅療養管理指導",
+      "通所リハビリテーション"
+    ],
+    "answer": 2,
+    "explanation": "【居宅療養管理指導】医師や薬剤師等が訪問して療養上の管理と指導をする。\n例：薬剤師が自宅で服薬状況を把握し療養管理を指導する。"
+  },
+  {
+    "category": "services",
+    "source": "介護保険法 第8条第7項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q059",
+    "materialId": "S025",
+    "question": "「通所介護」の要点はどれですか？",
+    "choices": [
+      "老健や病院等に通い理学療法等を受ける",
+      "デイサービスセンター等で日常生活の世話や機能訓練を行う",
+      "長期療養が必要な人に施設で療養管理や医療等を提供する",
+      "認知症の人が共同生活する住居で生活支援等を受ける"
+    ],
+    "answer": 1,
+    "explanation": "【通所介護】デイサービスセンター等で日常生活の世話や機能訓練を行う。\n例：老人デイサービスセンターに日帰りで通い入浴介助を受ける。"
+  },
+  {
+    "category": "services",
+    "source": "介護保険法 第8条第7項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q060",
+    "materialId": "S025",
+    "question": "老人デイサービスセンターに日帰りで通い入浴介助を受ける。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "認知症対応型共同生活介護",
+      "老健の法定目的",
+      "居宅療養管理指導",
+      "通所介護"
+    ],
+    "answer": 3,
+    "explanation": "【通所介護】デイサービスセンター等で日常生活の世話や機能訓練を行う。\n例：老人デイサービスセンターに日帰りで通い入浴介助を受ける。"
+  },
+  {
+    "category": "services",
+    "source": "介護保険法 第8条第8項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q061",
+    "materialId": "S026",
+    "question": "「通所リハビリテーション」の要点はどれですか？",
+    "choices": [
+      "老健等に短期間入所して医学的管理下の介護等を受ける",
+      "デイサービスセンター等で日常生活の世話や機能訓練を行う",
+      "老健や病院等に通い理学療法等を受ける",
+      "通い・訪問・宿泊を状況に応じて組み合わせる"
+    ],
+    "answer": 2,
+    "explanation": "【通所リハビリテーション】老健や病院等に通い理学療法等を受ける。\n例：医師が必要性を認め老健のデイケアで歩行練習をする。"
+  },
+  {
+    "category": "services",
+    "source": "介護保険法 第8条第8項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q062",
+    "materialId": "S026",
+    "question": "医師が必要性を認め老健のデイケアで歩行練習をする。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "介護医療院",
+      "短期入所療養介護",
+      "通所介護",
+      "通所リハビリテーション"
+    ],
+    "answer": 3,
+    "explanation": "【通所リハビリテーション】老健や病院等に通い理学療法等を受ける。\n例：医師が必要性を認め老健のデイケアで歩行練習をする。"
+  },
+  {
+    "category": "services",
+    "source": "介護保険法 第8条第10項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q063",
+    "materialId": "S027",
+    "question": "「短期入所療養介護」の要点はどれですか？",
+    "choices": [
+      "老健や病院等に通い理学療法等を受ける",
+      "通い・訪問・宿泊を状況に応じて組み合わせる",
+      "老健等に短期間入所して医学的管理下の介護等を受ける",
+      "長期療養が必要な人に施設で療養管理や医療等を提供する"
+    ],
+    "answer": 2,
+    "explanation": "【短期入所療養介護】老健等に短期間入所して医学的管理下の介護等を受ける。\n例：数日間老健に泊まり看護や機能訓練を受ける。"
+  },
+  {
+    "category": "services",
+    "source": "介護保険法 第8条第10項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q064",
+    "materialId": "S027",
+    "question": "数日間老健に泊まり看護や機能訓練を受ける。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "短期入所療養介護",
+      "認知症対応型共同生活介護",
+      "老健の法定目的",
+      "通所介護"
+    ],
+    "answer": 0,
+    "explanation": "【短期入所療養介護】老健等に短期間入所して医学的管理下の介護等を受ける。\n例：数日間老健に泊まり看護や機能訓練を受ける。"
+  },
+  {
+    "category": "services",
+    "source": "介護保険法 第8条第19項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q065",
+    "materialId": "S028",
+    "question": "「小規模多機能型居宅介護」の要点はどれですか？",
+    "choices": [
+      "通い・訪問・宿泊を状況に応じて組み合わせる",
+      "老健等に短期間入所して医学的管理下の介護等を受ける",
+      "認知症の人が共同生活する住居で生活支援等を受ける",
+      "デイサービスセンター等で日常生活の世話や機能訓練を行う"
+    ],
+    "answer": 0,
+    "explanation": "【小規模多機能型居宅介護】通い・訪問・宿泊を状況に応じて組み合わせる。\n例：一つの拠点で通いを中心に泊まりや訪問も相談する。"
+  },
+  {
+    "category": "services",
+    "source": "介護保険法 第8条第19項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q066",
+    "materialId": "S028",
+    "question": "一つの拠点で通いを中心に泊まりや訪問も相談する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "訪問看護",
+      "小規模多機能型居宅介護",
+      "老健の法定目的",
+      "短期入所療養介護"
+    ],
+    "answer": 1,
+    "explanation": "【小規模多機能型居宅介護】通い・訪問・宿泊を状況に応じて組み合わせる。\n例：一つの拠点で通いを中心に泊まりや訪問も相談する。"
+  },
+  {
+    "category": "services",
+    "source": "介護保険法 第8条第20項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q067",
+    "materialId": "S029",
+    "question": "「認知症対応型共同生活介護」の要点はどれですか？",
+    "choices": [
+      "認知症の人が共同生活する住居で生活支援等を受ける",
+      "居宅で看護師等が療養上の世話や診療の補助をする",
+      "医師や薬剤師等が訪問して療養上の管理と指導をする",
+      "通い・訪問・宿泊を状況に応じて組み合わせる"
+    ],
+    "answer": 0,
+    "explanation": "【認知症対応型共同生活介護】認知症の人が共同生活する住居で生活支援等を受ける。\n例：認知症グループホームで家事を一緒に行う。"
+  },
+  {
+    "category": "services",
+    "source": "介護保険法 第8条第20項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q068",
+    "materialId": "S029",
+    "question": "認知症グループホームで家事を一緒に行う。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "通所リハビリテーション",
+      "小規模多機能型居宅介護",
+      "老健の法定目的",
+      "認知症対応型共同生活介護"
+    ],
+    "answer": 3,
+    "explanation": "【認知症対応型共同生活介護】認知症の人が共同生活する住居で生活支援等を受ける。\n例：認知症グループホームで家事を一緒に行う。"
+  },
+  {
+    "category": "services",
+    "source": "介護保険法 第8条第28項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q069",
+    "materialId": "S030",
+    "question": "「老健の法定目的」の要点はどれですか？",
+    "choices": [
+      "居宅で看護師等が療養上の世話や診療の補助をする",
+      "認知症の人が共同生活する住居で生活支援等を受ける",
+      "居宅生活への復帰に向け医学的管理下の介護や機能訓練等を提供する",
+      "老健等に短期間入所して医学的管理下の介護等を受ける"
+    ],
+    "answer": 2,
+    "explanation": "【老健の法定目的】居宅生活への復帰に向け医学的管理下の介護や機能訓練等を提供する。\n例：退院後に施設で在宅復帰に向けて集中的に生活を立て直す。"
+  },
+  {
+    "category": "services",
+    "source": "介護保険法 第8条第28項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q070",
+    "materialId": "S030",
+    "question": "退院後に施設で在宅復帰に向けて集中的に生活を立て直す。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "老健の法定目的",
+      "通所介護",
+      "通所リハビリテーション",
+      "居宅療養管理指導"
+    ],
+    "answer": 0,
+    "explanation": "【老健の法定目的】居宅生活への復帰に向け医学的管理下の介護や機能訓練等を提供する。\n例：退院後に施設で在宅復帰に向けて集中的に生活を立て直す。"
+  },
+  {
+    "category": "services",
+    "source": "介護保険法 第8条第29項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q071",
+    "materialId": "S031",
+    "question": "「介護医療院」の要点はどれですか？",
+    "choices": [
+      "居宅生活への復帰に向け医学的管理下の介護や機能訓練等を提供する",
+      "長期療養が必要な人に施設で療養管理や医療等を提供する",
+      "居宅で看護師等が療養上の世話や診療の補助をする",
+      "訪問先に浴槽を持ち込んで入浴を支援する"
+    ],
+    "answer": 1,
+    "explanation": "【介護医療院】長期療養が必要な人に施設で療養管理や医療等を提供する。\n例：長期的な療養と生活の場を併せ持つ介護保険施設を探す。"
+  },
+  {
+    "category": "services",
+    "source": "介護保険法 第8条第29項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q072",
+    "materialId": "S031",
+    "question": "長期的な療養と生活の場を併せ持つ介護保険施設を探す。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "小規模多機能型居宅介護",
+      "老健の法定目的",
+      "訪問看護",
+      "介護医療院"
+    ],
+    "answer": 3,
+    "explanation": "【介護医療院】長期療養が必要な人に施設で療養管理や医療等を提供する。\n例：長期的な療養と生活の場を併せ持つ介護保険施設を探す。"
+  },
+  {
+    "category": "visit",
+    "source": "介護保険法 第8条第5項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q073",
+    "materialId": "S032",
+    "question": "「訪問リハビリテーション」の要点はどれですか？",
+    "choices": [
+      "手すりの取付けなど所定の工事が対象となる",
+      "医師が必要と認めた人に居宅で理学療法等を行う",
+      "老健等に短期間入所して医学的管理下の介護等を受ける",
+      "医師や薬剤師等が訪問して療養上の管理と指導をする"
+    ],
+    "answer": 1,
+    "explanation": "【訪問リハビリテーション】医師が必要と認めた人に居宅で理学療法等を行う。\n例：自宅の玄関で理学療法士と段差を練習する。"
+  },
+  {
+    "category": "visit",
+    "source": "介護保険法 第8条第5項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q074",
+    "materialId": "S032",
+    "question": "自宅の玄関で理学療法士と段差を練習する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "短期入所療養介護",
+      "老健の法定目的",
+      "特定福祉用具販売",
+      "訪問リハビリテーション"
+    ],
+    "answer": 3,
+    "explanation": "【訪問リハビリテーション】医師が必要と認めた人に居宅で理学療法等を行う。\n例：自宅の玄関で理学療法士と段差を練習する。"
+  },
+  {
+    "category": "equipment",
+    "source": "介護保険法 第8条第12項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q075",
+    "materialId": "S033",
+    "question": "「福祉用具貸与」の要点はどれですか？",
+    "choices": [
+      "手すりの取付けなど所定の工事が対象となる",
+      "自立の援助等に役立つ所定の用具を貸し出す",
+      "入浴や排泄等に使う所定の用具を販売する",
+      "市町村が必要と認める場合に購入費を支給する"
+    ],
+    "answer": 1,
+    "explanation": "【福祉用具貸与】自立の援助等に役立つ所定の用具を貸し出す。\n例：対象となる車椅子をレンタルする。"
+  },
+  {
+    "category": "equipment",
+    "source": "介護保険法 第8条第12項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q076",
+    "materialId": "S033",
+    "question": "対象となる車椅子をレンタルする。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "福祉用具貸与",
+      "住宅改修の対象",
+      "購入費の必要性",
+      "特定福祉用具販売"
+    ],
+    "answer": 0,
+    "explanation": "【福祉用具貸与】自立の援助等に役立つ所定の用具を貸し出す。\n例：対象となる車椅子をレンタルする。"
+  },
+  {
+    "category": "equipment",
+    "source": "介護保険法 第8条第13項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q077",
+    "materialId": "S034",
+    "question": "「特定福祉用具販売」の要点はどれですか？",
+    "choices": [
+      "市町村が必要と認める場合に購入費を支給する",
+      "手すりの取付けなど所定の工事が対象となる",
+      "自立の援助等に役立つ所定の用具を貸し出す",
+      "入浴や排泄等に使う所定の用具を販売する"
+    ],
+    "answer": 3,
+    "explanation": "【特定福祉用具販売】入浴や排泄等に使う所定の用具を販売する。\n例：対象の入浴用具の販売サービスを調べる。"
+  },
+  {
+    "category": "equipment",
+    "source": "介護保険法 第8条第13項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q078",
+    "materialId": "S034",
+    "question": "対象の入浴用具の販売サービスを調べる。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "購入費の必要性",
+      "特定福祉用具販売",
+      "改修の確認",
+      "福祉用具貸与"
+    ],
+    "answer": 1,
+    "explanation": "【特定福祉用具販売】入浴や排泄等に使う所定の用具を販売する。\n例：対象の入浴用具の販売サービスを調べる。"
+  },
+  {
+    "category": "equipment",
+    "source": "介護保険法 第44条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_44",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q079",
+    "materialId": "S035",
+    "question": "「購入費の必要性」の要点はどれですか？",
+    "choices": [
+      "手すりの取付けなど所定の工事が対象となる",
+      "市町村が必要と認める場合に購入費を支給する",
+      "市町村長が必要に応じ施工者への質問や検査を行える",
+      "入浴や排泄等に使う所定の用具を販売する"
+    ],
+    "answer": 1,
+    "explanation": "【購入費の必要性】市町村が必要と認める場合に購入費を支給する。\n例：特定福祉用具を購入する際に支給の判断主体を確認する。"
+  },
+  {
+    "category": "equipment",
+    "source": "介護保険法 第44条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_44",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q080",
+    "materialId": "S035",
+    "question": "特定福祉用具を購入する際に支給の判断主体を確認する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "購入費の必要性",
+      "改修の確認",
+      "住宅改修の対象",
+      "特定福祉用具販売"
+    ],
+    "answer": 0,
+    "explanation": "【購入費の必要性】市町村が必要と認める場合に購入費を支給する。\n例：特定福祉用具を購入する際に支給の判断主体を確認する。"
+  },
+  {
+    "category": "equipment",
+    "source": "介護保険法 第45条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_45",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q081",
+    "materialId": "S036",
+    "question": "「住宅改修の対象」の要点はどれですか？",
+    "choices": [
+      "入浴や排泄等に使う所定の用具を販売する",
+      "自立の援助等に役立つ所定の用具を貸し出す",
+      "手すりの取付けなど所定の工事が対象となる",
+      "市町村長が必要に応じ施工者への質問や検査を行える"
+    ],
+    "answer": 2,
+    "explanation": "【住宅改修の対象】手すりの取付けなど所定の工事が対象となる。\n例：自宅廊下の壁に手すりを固定する工事を検討する。"
+  },
+  {
+    "category": "equipment",
+    "source": "介護保険法 第45条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_45",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q082",
+    "materialId": "S036",
+    "question": "自宅廊下の壁に手すりを固定する工事を検討する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "住宅改修の対象",
+      "福祉用具貸与",
+      "特定福祉用具販売",
+      "購入費の必要性"
+    ],
+    "answer": 0,
+    "explanation": "【住宅改修の対象】手すりの取付けなど所定の工事が対象となる。\n例：自宅廊下の壁に手すりを固定する工事を検討する。"
+  },
+  {
+    "category": "equipment",
+    "source": "介護保険法 第45条第8項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_45",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q083",
+    "materialId": "S037",
+    "question": "「改修の確認」の要点はどれですか？",
+    "choices": [
+      "市町村が必要と認める場合に購入費を支給する",
+      "自立の援助等に役立つ所定の用具を貸し出す",
+      "市町村長が必要に応じ施工者への質問や検査を行える",
+      "入浴や排泄等に使う所定の用具を販売する"
+    ],
+    "answer": 2,
+    "explanation": "【改修の確認】市町村長が必要に応じ施工者への質問や検査を行える。\n例：改修費の支給に関して行政が工事業者の帳簿を確認する。"
+  },
+  {
+    "category": "equipment",
+    "source": "介護保険法 第45条第8項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_45",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q084",
+    "materialId": "S037",
+    "question": "改修費の支給に関して行政が工事業者の帳簿を確認する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "特定福祉用具販売",
+      "住宅改修の対象",
+      "改修の確認",
+      "福祉用具貸与"
+    ],
+    "answer": 2,
+    "explanation": "【改修の確認】市町村長が必要に応じ施工者への質問や検査を行える。\n例：改修費の支給に関して行政が工事業者の帳簿を確認する。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第41条第8項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_41",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q085",
+    "materialId": "S038",
+    "question": "「居宅費用の領収証」の要点はどれですか？",
+    "choices": [
+      "支払を受ける際に支払者に領収証を交付する",
+      "状態の軽減や悪化防止と医療との連携",
+      "サービスの種類や要介護状態区分等を踏まえた基準で計算する",
+      "所得や資産等の条件に応じて食費や居住費等を補助する"
+    ],
+    "answer": 0,
+    "explanation": "【居宅費用の領収証】支払を受ける際に支払者に領収証を交付する。\n例：訪問サービスの支払を証明する書類を渡す。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第41条第8項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_41",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q086",
+    "materialId": "S038",
+    "question": "訪問サービスの支払を証明する書類を渡す。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "住所地特例",
+      "施設給付と実費",
+      "保険者の単位",
+      "居宅費用の領収証"
+    ],
+    "answer": 3,
+    "explanation": "【居宅費用の領収証】支払を受ける際に支払者に領収証を交付する。\n例：訪問サービスの支払を証明する書類を渡す。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第41条第10項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_41",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q087",
+    "materialId": "S039",
+    "question": "「審査支払の委託」の要点はどれですか？",
+    "choices": [
+      "給付を受ける権利の譲渡や差押え等を禁じる",
+      "住所に加えて年齢や医療保険加入を確認する",
+      "医療と介護を合わせた負担を考慮する",
+      "市町村は審査と支払の事務を国保連に委託できる"
+    ],
+    "answer": 3,
+    "explanation": "【審査支払の委託】市町村は審査と支払の事務を国保連に委託できる。\n例：居宅介護サービス費の請求処理を外部に委ねる。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第41条第10項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_41",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q088",
+    "materialId": "S039",
+    "question": "居宅介護サービス費の請求処理を外部に委ねる。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "被保険者の区分",
+      "給付と予防",
+      "居宅費用の領収証",
+      "審査支払の委託"
+    ],
+    "answer": 3,
+    "explanation": "【審査支払の委託】市町村は審査と支払の事務を国保連に委託できる。\n例：居宅介護サービス費の請求処理を外部に委ねる。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第48条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_48",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q089",
+    "materialId": "S040",
+    "question": "「施設給付と実費」の要点はどれですか？",
+    "choices": [
+      "食費や居住費等は施設介護サービス費と区別する",
+      "支払を受ける際に支払者に領収証を交付する",
+      "サービスの種類や要介護状態区分等を踏まえた基準で計算する",
+      "可能な限り自宅で自立した生活を送れるようにする"
+    ],
+    "answer": 0,
+    "explanation": "【施設給付と実費】食費や居住費等は施設介護サービス費と区別する。\n例：老健の請求書で食事代と保険給付の範囲を見分ける。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第48条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_48",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q090",
+    "materialId": "S040",
+    "question": "老健の請求書で食事代と保険給付の範囲を見分ける。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "施設への代理支払",
+      "所得による給付割合の特例",
+      "施設給付と実費",
+      "高額医療合算介護サービス費"
+    ],
+    "answer": 2,
+    "explanation": "【施設給付と実費】食費や居住費等は施設介護サービス費と区別する。\n例：老健の請求書で食事代と保険給付の範囲を見分ける。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第48条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_48",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q091",
+    "materialId": "S041",
+    "question": "「施設報酬の基準」の要点はどれですか？",
+    "choices": [
+      "支払を受ける際に支払者に領収証を交付する",
+      "対象となる介護の自己負担が著しく高額な場合に支給する",
+      "サービスの種類や要介護状態区分等を踏まえた基準で計算する",
+      "市町村は審査と支払の事務を国保連に委託できる"
+    ],
+    "answer": 2,
+    "explanation": "【施設報酬の基準】サービスの種類や要介護状態区分等を踏まえた基準で計算する。\n例：介護度によって施設給付の基礎額が変わる理由を調べる。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第48条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_48",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q092",
+    "materialId": "S041",
+    "question": "介護度によって施設給付の基礎額が変わる理由を調べる。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "施設給付と実費",
+      "施設報酬の基準",
+      "被保険者の区分",
+      "保険者の単位"
+    ],
+    "answer": 1,
+    "explanation": "【施設報酬の基準】サービスの種類や要介護状態区分等を踏まえた基準で計算する。\n例：介護度によって施設給付の基礎額が変わる理由を調べる。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第48条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_48",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q093",
+    "materialId": "S042",
+    "question": "「報酬基準の決定手続」の要点はどれですか？",
+    "choices": [
+      "所得や資産等の条件に応じて食費や居住費等を補助する",
+      "食費や居住費等は施設介護サービス費と区別する",
+      "厚生労働大臣は事前に社会保障審議会の意見を聴く",
+      "第1号被保険者で一定以上の所得では給付割合が変わる"
+    ],
+    "answer": 2,
+    "explanation": "【報酬基準の決定手続】厚生労働大臣は事前に社会保障審議会の意見を聴く。\n例：国が施設給付額の基準を定める際の諮問先を確認する。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第48条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_48",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q094",
+    "materialId": "S042",
+    "question": "国が施設給付額の基準を定める際の諮問先を確認する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "サービス選択",
+      "保険給付の大分類",
+      "報酬基準の決定手続",
+      "受給権の保護"
+    ],
+    "answer": 2,
+    "explanation": "【報酬基準の決定手続】厚生労働大臣は事前に社会保障審議会の意見を聴く。\n例：国が施設給付額の基準を定める際の諮問先を確認する。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第48条第4項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_48",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q095",
+    "materialId": "S043",
+    "question": "「施設への代理支払」の要点はどれですか？",
+    "choices": [
+      "食費や居住費等は施設介護サービス費と区別する",
+      "第1号被保険者で一定以上の所得では給付割合が変わる",
+      "施設への転居後も従前の市町村が保険者となる場合がある",
+      "市町村が被保険者に代わり施設に給付相当額を支払える"
+    ],
+    "answer": 3,
+    "explanation": "【施設への代理支払】市町村が被保険者に代わり施設に給付相当額を支払える。\n例：入所者が保険給付分まで立て替えずに済む仕組みを説明する。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第48条第4項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_48",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q096",
+    "materialId": "S043",
+    "question": "入所者が保険給付分まで立て替えずに済む仕組みを説明する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "施設への代理支払",
+      "給付と予防",
+      "高額医療合算介護サービス費",
+      "制度が目指す生活"
+    ],
+    "answer": 0,
+    "explanation": "【施設への代理支払】市町村が被保険者に代わり施設に給付相当額を支払える。\n例：入所者が保険給付分まで立て替えずに済む仕組みを説明する。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第49条の2第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_49_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q097",
+    "materialId": "S044",
+    "question": "「所得による給付割合の特例」の要点はどれですか？",
+    "choices": [
+      "介護給付・予防給付・市町村特別給付",
+      "住所に加えて年齢や医療保険加入を確認する",
+      "状態の軽減や悪化防止と医療との連携",
+      "第1号被保険者で一定以上の所得では給付割合が変わる"
+    ],
+    "answer": 3,
+    "explanation": "【所得による給付割合の特例】第1号被保険者で一定以上の所得では給付割合が変わる。\n例：同じ施設サービスでも負担割合証の表示が異なる理由を調べる。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第49条の2第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_49_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q098",
+    "materialId": "S044",
+    "question": "同じ施設サービスでも負担割合証の表示が異なる理由を調べる。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "サービス選択",
+      "審査支払の委託",
+      "住所地特例",
+      "所得による給付割合の特例"
+    ],
+    "answer": 3,
+    "explanation": "【所得による給付割合の特例】第1号被保険者で一定以上の所得では給付割合が変わる。\n例：同じ施設サービスでも負担割合証の表示が異なる理由を調べる。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第51条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_51",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q099",
+    "materialId": "S045",
+    "question": "「高額介護サービス費」の要点はどれですか？",
+    "choices": [
+      "医療と介護を合わせた負担を考慮する",
+      "第1号被保険者で一定以上の所得では給付割合が変わる",
+      "住所に加えて年齢や医療保険加入を確認する",
+      "対象となる介護の自己負担が著しく高額な場合に支給する"
+    ],
+    "answer": 3,
+    "explanation": "【高額介護サービス費】対象となる介護の自己負担が著しく高額な場合に支給する。\n例：介護の月々の自己負担が重く上限の相談をする。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第51条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_51",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q100",
+    "materialId": "S045",
+    "question": "介護の月々の自己負担が重く上限の相談をする。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "居宅生活への配慮",
+      "高額介護サービス費",
+      "受給権の保護",
+      "施設への代理支払"
+    ],
+    "answer": 1,
+    "explanation": "【高額介護サービス費】対象となる介護の自己負担が著しく高額な場合に支給する。\n例：介護の月々の自己負担が重く上限の相談をする。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第51条の2第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_51_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q101",
+    "materialId": "S046",
+    "question": "「高額医療合算介護サービス費」の要点はどれですか？",
+    "choices": [
+      "自ら健康の保持増進に努める",
+      "可能な限り自宅で自立した生活を送れるようにする",
+      "対象となる介護の自己負担が著しく高額な場合に支給する",
+      "医療と介護を合わせた負担を考慮する"
+    ],
+    "answer": 3,
+    "explanation": "【高額医療合算介護サービス費】医療と介護を合わせた負担を考慮する。\n例：医療保険と介護保険の両方の自己負担が重い。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第51条の2第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_51_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q102",
+    "materialId": "S046",
+    "question": "医療保険と介護保険の両方の自己負担が重い。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "居宅費用の領収証",
+      "被保険者の区分",
+      "施設給付と実費",
+      "高額医療合算介護サービス費"
+    ],
+    "answer": 3,
+    "explanation": "【高額医療合算介護サービス費】医療と介護を合わせた負担を考慮する。\n例：医療保険と介護保険の両方の自己負担が重い。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第51条の3第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_51_3",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q103",
+    "materialId": "S047",
+    "question": "「特定入所者介護サービス費」の要点はどれですか？",
+    "choices": [
+      "医療と介護を合わせた負担を考慮する",
+      "所得や資産等の条件に応じて食費や居住費等を補助する",
+      "サービスの種類や要介護状態区分等を踏まえた基準で計算する",
+      "厚生労働大臣は事前に社会保障審議会の意見を聴く"
+    ],
+    "answer": 1,
+    "explanation": "【特定入所者介護サービス費】所得や資産等の条件に応じて食費や居住費等を補助する。\n例：預貯金等を確認して施設の食費の負担軽減を申請する。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第51条の3第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_51_3",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q104",
+    "materialId": "S047",
+    "question": "預貯金等を確認して施設の食費の負担軽減を申請する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "施設報酬の基準",
+      "施設給付と実費",
+      "居宅費用の領収証",
+      "特定入所者介護サービス費"
+    ],
+    "answer": 3,
+    "explanation": "【特定入所者介護サービス費】所得や資産等の条件に応じて食費や居住費等を補助する。\n例：預貯金等を確認して施設の食費の負担軽減を申請する。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第2条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q105",
+    "materialId": "S048",
+    "question": "「医師の配置」の要点はどれですか？",
+    "choices": [
+      "正当な理由のないサービス提供拒否は禁止",
+      "被保険者証で資格や認定の有効期間等を確認する",
+      "原則は常勤換算で入所者数を100で割った数以上",
+      "前年度平均を使い新規許可時は推定数を使う"
+    ],
+    "answer": 2,
+    "explanation": "【医師の配置】原則は常勤換算で入所者数を100で割った数以上。\n例：一般の老健で入所者数150人に対して医師の必要数を計算する。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第2条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q106",
+    "materialId": "S048",
+    "question": "一般の老健で入所者数150人に対して医師の必要数を計算する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "ユニットケアの理念",
+      "定員管理",
+      "会計区分",
+      "医師の配置"
+    ],
+    "answer": 3,
+    "explanation": "【医師の配置】原則は常勤換算で入所者数を100で割った数以上。\n例：一般の老健で入所者数150人に対して医師の必要数を計算する。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第2条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q107",
+    "materialId": "S049",
+    "question": "「人員算定の母数」の要点はどれですか？",
+    "choices": [
+      "適切な病院や診療所の紹介等を速やかに行う",
+      "原則として入所定員と療養室の定員を守る",
+      "前年度平均を使い新規許可時は推定数を使う",
+      "医学的管理下の介護や機能訓練等の必要性を考慮する"
+    ],
+    "answer": 2,
+    "explanation": "【人員算定の母数】前年度平均を使い新規許可時は推定数を使う。\n例：開設初年度で前年の入所実績がない。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第2条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q108",
+    "materialId": "S049",
+    "question": "開設初年度で前年の入所実績がない。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "常勤換算",
+      "介護支援専門員の専従",
+      "優先入所",
+      "人員算定の母数"
+    ],
+    "answer": 3,
+    "explanation": "【人員算定の母数】前年度平均を使い新規許可時は推定数を使う。\n例：開設初年度で前年の入所実績がない。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第2条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q109",
+    "materialId": "S050",
+    "question": "「常勤換算」の要点はどれですか？",
+    "choices": [
+      "原則として入所定員と療養室の定員を守る",
+      "被保険者証で資格や認定の有効期間等を確認する",
+      "各従業者の勤務延時間数の合計を常勤の勤務時間数で割る",
+      "前年度平均を使い新規許可時は推定数を使う"
+    ],
+    "answer": 2,
+    "explanation": "【常勤換算】各従業者の勤務延時間数の合計を常勤の勤務時間数で割る。\n例：短時間勤務者を含む配置を常勤人数に換算する。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第2条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q110",
+    "materialId": "S050",
+    "question": "短時間勤務者を含む配置を常勤人数に換算する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "提供拒否",
+      "ユニットの職員配置",
+      "優先入所",
+      "常勤換算"
+    ],
+    "answer": 3,
+    "explanation": "【常勤換算】各従業者の勤務延時間数の合計を常勤の勤務時間数で割る。\n例：短時間勤務者を含む配置を常勤人数に換算する。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第2条第5項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q111",
+    "materialId": "S051",
+    "question": "「介護支援専門員の専従」の要点はどれですか？",
+    "choices": [
+      "適切な病院や診療所の紹介等を速やかに行う",
+      "被保険者証で資格や認定の有効期間等を確認する",
+      "原則常勤専従で入所者の処遇に支障がない場合に例外がある",
+      "開始前に重要事項の文書を渡して説明し同意を得る"
+    ],
+    "answer": 2,
+    "explanation": "【介護支援専門員の専従】原則常勤専従で入所者の処遇に支障がない場合に例外がある。\n例：施設ケアマネに他の業務を兼ねてもらえるか検討する。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第2条第5項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q112",
+    "materialId": "S051",
+    "question": "施設ケアマネに他の業務を兼ねてもらえるか検討する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "介護支援専門員の専従",
+      "医師の配置",
+      "提供困難時",
+      "ユニットの職員配置"
+    ],
+    "answer": 0,
+    "explanation": "【介護支援専門員の専従】原則常勤専従で入所者の処遇に支障がない場合に例外がある。\n例：施設ケアマネに他の業務を兼ねてもらえるか検討する。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第5条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_5",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q113",
+    "materialId": "S052",
+    "question": "「重要事項の説明」の要点はどれですか？",
+    "choices": [
+      "開始前に重要事項の文書を渡して説明し同意を得る",
+      "昼間は各ユニットに介護職員か看護職員を常時1人以上配置する",
+      "施設の目的や運営方針などの重要事項を定める",
+      "被保険者証で資格や認定の有効期間等を確認する"
+    ],
+    "answer": 0,
+    "explanation": "【重要事項の説明】開始前に重要事項の文書を渡して説明し同意を得る。\n例：入所契約時に職員の勤務体制などを伝える。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第5条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_5",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q114",
+    "materialId": "S052",
+    "question": "入所契約時に職員の勤務体制などを伝える。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "定員管理",
+      "常勤換算",
+      "重要事項の説明",
+      "医師の配置"
+    ],
+    "answer": 2,
+    "explanation": "【重要事項の説明】開始前に重要事項の文書を渡して説明し同意を得る。\n例：入所契約時に職員の勤務体制などを伝える。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第5条の2第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_5_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q115",
+    "materialId": "S053",
+    "question": "「提供拒否」の要点はどれですか？",
+    "choices": [
+      "被保険者証で資格や認定の有効期間等を確認する",
+      "正当な理由のないサービス提供拒否は禁止",
+      "施設の目的や運営方針などの重要事項を定める",
+      "昼間は各ユニットに介護職員か看護職員を常時1人以上配置する"
+    ],
+    "answer": 1,
+    "explanation": "【提供拒否】正当な理由のないサービス提供拒否は禁止。\n例：一律の受入拒否が適切か点検する。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第5条の2第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_5_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q116",
+    "materialId": "S053",
+    "question": "一律の受入拒否が適切か点検する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "人員算定の母数",
+      "医師の配置",
+      "提供拒否",
+      "介護支援専門員の専従"
+    ],
+    "answer": 2,
+    "explanation": "【提供拒否】正当な理由のないサービス提供拒否は禁止。\n例：一律の受入拒否が適切か点検する。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第5条の3第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_5_3",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q117",
+    "materialId": "S054",
+    "question": "「提供困難時」の要点はどれですか？",
+    "choices": [
+      "開始前に重要事項の文書を渡して説明し同意を得る",
+      "施設の目的や運営方針などの重要事項を定める",
+      "介護保健施設サービスと他の事業の会計を分ける",
+      "適切な病院や診療所の紹介等を速やかに行う"
+    ],
+    "answer": 3,
+    "explanation": "【提供困難時】適切な病院や診療所の紹介等を速やかに行う。\n例：自施設では必要なサービスを提供できない。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第5条の3第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_5_3",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q118",
+    "materialId": "S054",
+    "question": "自施設では必要なサービスを提供できない。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "人員算定の母数",
+      "提供困難時",
+      "運営規程",
+      "提供拒否"
+    ],
+    "answer": 1,
+    "explanation": "【提供困難時】適切な病院や診療所の紹介等を速やかに行う。\n例：自施設では必要なサービスを提供できない。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第6条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_6",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q119",
+    "materialId": "S055",
+    "question": "「受給資格の確認」の要点はどれですか？",
+    "choices": [
+      "適切な病院や診療所の紹介等を速やかに行う",
+      "正当な理由のないサービス提供拒否は禁止",
+      "被保険者証で資格や認定の有効期間等を確認する",
+      "原則として入所定員と療養室の定員を守る"
+    ],
+    "answer": 2,
+    "explanation": "【受給資格の確認】被保険者証で資格や認定の有効期間等を確認する。\n例：入所希望者の認定期限を確かめる。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第6条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_6",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q120",
+    "materialId": "S055",
+    "question": "入所希望者の認定期限を確かめる。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "受給資格の確認",
+      "重要事項の説明",
+      "運営規程",
+      "会計区分"
+    ],
+    "answer": 0,
+    "explanation": "【受給資格の確認】被保険者証で資格や認定の有効期間等を確認する。\n例：入所希望者の認定期限を確かめる。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第8条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q121",
+    "materialId": "S056",
+    "question": "「優先入所」の要点はどれですか？",
+    "choices": [
+      "医学的管理下の介護や機能訓練等の必要性を考慮する",
+      "開始前に重要事項の文書を渡して説明し同意を得る",
+      "昼間は各ユニットに介護職員か看護職員を常時1人以上配置する",
+      "被保険者証で資格や認定の有効期間等を確認する"
+    ],
+    "answer": 0,
+    "explanation": "【優先入所】医学的管理下の介護や機能訓練等の必要性を考慮する。\n例：申込者が空床数を上回り受入順を検討する。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第8条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q122",
+    "materialId": "S056",
+    "question": "申込者が空床数を上回り受入順を検討する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "ユニットの職員配置",
+      "介護支援専門員の専従",
+      "優先入所",
+      "定員管理"
+    ],
+    "answer": 2,
+    "explanation": "【優先入所】医学的管理下の介護や機能訓練等の必要性を考慮する。\n例：申込者が空床数を上回り受入順を検討する。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第25条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_25",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q123",
+    "materialId": "S057",
+    "question": "「運営規程」の要点はどれですか？",
+    "choices": [
+      "被保険者証で資格や認定の有効期間等を確認する",
+      "施設の目的や運営方針などの重要事項を定める",
+      "介護保健施設サービスと他の事業の会計を分ける",
+      "原則常勤専従で入所者の処遇に支障がない場合に例外がある"
+    ],
+    "answer": 1,
+    "explanation": "【運営規程】施設の目的や運営方針などの重要事項を定める。\n例：開設準備で施設運営の基本ルールを文書化する。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第25条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_25",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q124",
+    "materialId": "S057",
+    "question": "開設準備で施設運営の基本ルールを文書化する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "医師の配置",
+      "介護支援専門員の専従",
+      "運営規程",
+      "優先入所"
+    ],
+    "answer": 2,
+    "explanation": "【運営規程】施設の目的や運営方針などの重要事項を定める。\n例：開設準備で施設運営の基本ルールを文書化する。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第27条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_27",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q125",
+    "materialId": "S058",
+    "question": "「定員管理」の要点はどれですか？",
+    "choices": [
+      "原則として入所定員と療養室の定員を守る",
+      "原則常勤専従で入所者の処遇に支障がない場合に例外がある",
+      "各従業者の勤務延時間数の合計を常勤の勤務時間数で割る",
+      "居宅での生活との連続性や入居者同士の社会的関係を大切にする"
+    ],
+    "answer": 0,
+    "explanation": "【定員管理】原則として入所定員と療養室の定員を守る。\n例：空きスペースにベッドを増やせるか検討する。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第27条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_27",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q126",
+    "materialId": "S058",
+    "question": "空きスペースにベッドを増やせるか検討する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "提供拒否",
+      "会計区分",
+      "定員管理",
+      "医師の配置"
+    ],
+    "answer": 2,
+    "explanation": "【定員管理】原則として入所定員と療養室の定員を守る。\n例：空きスペースにベッドを増やせるか検討する。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第37条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_37",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q127",
+    "materialId": "S059",
+    "question": "「会計区分」の要点はどれですか？",
+    "choices": [
+      "施設の目的や運営方針などの重要事項を定める",
+      "原則として入所定員と療養室の定員を守る",
+      "昼間は各ユニットに介護職員か看護職員を常時1人以上配置する",
+      "介護保健施設サービスと他の事業の会計を分ける"
+    ],
+    "answer": 3,
+    "explanation": "【会計区分】介護保健施設サービスと他の事業の会計を分ける。\n例：併設事業の収支を整理する。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第37条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_37",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q128",
+    "materialId": "S059",
+    "question": "併設事業の収支を整理する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "優先入所",
+      "重要事項の説明",
+      "会計区分",
+      "提供困難時"
+    ],
+    "answer": 2,
+    "explanation": "【会計区分】介護保健施設サービスと他の事業の会計を分ける。\n例：併設事業の収支を整理する。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第40条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_40",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q129",
+    "materialId": "S060",
+    "question": "「ユニットケアの理念」の要点はどれですか？",
+    "choices": [
+      "正当な理由のないサービス提供拒否は禁止",
+      "開始前に重要事項の文書を渡して説明し同意を得る",
+      "各従業者の勤務延時間数の合計を常勤の勤務時間数で割る",
+      "居宅での生活との連続性や入居者同士の社会的関係を大切にする"
+    ],
+    "answer": 3,
+    "explanation": "【ユニットケアの理念】居宅での生活との連続性や入居者同士の社会的関係を大切にする。\n例：少人数の生活単位で以前の暮らし方を尊重する。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第40条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_40",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q130",
+    "materialId": "S060",
+    "question": "少人数の生活単位で以前の暮らし方を尊重する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "ユニットケアの理念",
+      "優先入所",
+      "医師の配置",
+      "人員算定の母数"
+    ],
+    "answer": 0,
+    "explanation": "【ユニットケアの理念】居宅での生活との連続性や入居者同士の社会的関係を大切にする。\n例：少人数の生活単位で以前の暮らし方を尊重する。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第48条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_48",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q131",
+    "materialId": "S061",
+    "question": "「ユニットの職員配置」の要点はどれですか？",
+    "choices": [
+      "正当な理由のないサービス提供拒否は禁止",
+      "適切な病院や診療所の紹介等を速やかに行う",
+      "各従業者の勤務延時間数の合計を常勤の勤務時間数で割る",
+      "昼間は各ユニットに介護職員か看護職員を常時1人以上配置する"
+    ],
+    "answer": 3,
+    "explanation": "【ユニットの職員配置】昼間は各ユニットに介護職員か看護職員を常時1人以上配置する。\n例：ユニット型の日中のシフトを確認する。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第48条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_48",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q132",
+    "materialId": "S061",
+    "question": "ユニット型の日中のシフトを確認する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "介護支援専門員の専従",
+      "ユニットの職員配置",
+      "受給資格の確認",
+      "優先入所"
+    ],
+    "answer": 1,
+    "explanation": "【ユニットの職員配置】昼間は各ユニットに介護職員か看護職員を常時1人以上配置する。\n例：ユニット型の日中のシフトを確認する。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第8条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q133",
+    "materialId": "S062",
+    "question": "「入所前情報」の要点はどれですか？",
+    "choices": [
+      "週2回以上適切な方法で入浴または清拭を行う",
+      "居宅介護支援事業者等への照会などで生活歴や病歴等の把握に努める",
+      "本人や家族に理解しやすい方法で説明する",
+      "居宅生活が可能か定期的に検討して記録する"
+    ],
+    "answer": 1,
+    "explanation": "【入所前情報】居宅介護支援事業者等への照会などで生活歴や病歴等の把握に努める。\n例：入所前にどんな家事をしていたか担当ケアマネに聞く。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第8条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q134",
+    "materialId": "S062",
+    "question": "入所前にどんな家事をしていたか担当ケアマネに聞く。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "画一化の防止",
+      "説明の工夫",
+      "入所前情報",
+      "在宅復帰の再評価"
+    ],
+    "answer": 2,
+    "explanation": "【入所前情報】居宅介護支援事業者等への照会などで生活歴や病歴等の把握に努める。\n例：入所前にどんな家事をしていたか担当ケアマネに聞く。"
+  },
+  {
+    "category": "cases",
+    "source": "老健の人員・施設設備・運営基準省令 第8条第4項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q135",
+    "materialId": "S063",
+    "question": "「在宅復帰の再評価」の要点はどれですか？",
+    "choices": [
+      "本人や家族に理解しやすい方法で説明する",
+      "居宅生活が可能か定期的に検討して記録する",
+      "褥瘡が生じないよう適切に介護し予防体制を整える",
+      "漫然と一律のサービスを提供しない"
+    ],
+    "answer": 1,
+    "explanation": "【在宅復帰の再評価】居宅生活が可能か定期的に検討して記録する。\n例：階段昇降が改善した時点で自宅に戻れるか再検討し経過に残す。"
+  },
+  {
+    "category": "cases",
+    "source": "老健の人員・施設設備・運営基準省令 第8条第4項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q136",
+    "materialId": "S063",
+    "question": "階段昇降が改善した時点で自宅に戻れるか再検討し経過に残す。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "おむつ交換",
+      "在宅復帰の再評価",
+      "身支度の支援",
+      "褥瘡の予防"
+    ],
+    "answer": 1,
+    "explanation": "【在宅復帰の再評価】居宅生活が可能か定期的に検討して記録する。\n例：階段昇降が改善した時点で自宅に戻れるか再検討し経過に残す。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第8条第5項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q137",
+    "materialId": "S064",
+    "question": "「退所検討の参加者」の要点はどれですか？",
+    "choices": [
+      "医師や薬剤師、看護・介護職員など関係職種で協議する",
+      "週2回以上適切な方法で入浴または清拭を行う",
+      "心身機能の維持回復と生活の自立に向け計画的に訓練する",
+      "居宅生活が可能か定期的に検討して記録する"
+    ],
+    "answer": 0,
+    "explanation": "【退所検討の参加者】医師や薬剤師、看護・介護職員など関係職種で協議する。\n例：在宅生活の可否を一職種だけで決めないよう参加者を選ぶ。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第8条第5項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q138",
+    "materialId": "S064",
+    "question": "在宅生活の可否を一職種だけで決めないよう参加者を選ぶ。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "排泄の自立",
+      "退所検討の参加者",
+      "サービスの質",
+      "画一化の防止"
+    ],
+    "answer": 1,
+    "explanation": "【退所検討の参加者】医師や薬剤師、看護・介護職員など関係職種で協議する。\n例：在宅生活の可否を一職種だけで決めないよう参加者を選ぶ。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第8条第6項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q139",
+    "materialId": "S065",
+    "question": "「退所時の連携」の要点はどれですか？",
+    "choices": [
+      "病状や心身の状況に応じて排泄の自立に必要な援助を行う",
+      "漫然と一律のサービスを提供しない",
+      "週2回以上適切な方法で入浴または清拭を行う",
+      "本人または家族を指導し退所後の関係者との連携に努める"
+    ],
+    "answer": 3,
+    "explanation": "【退所時の連携】本人または家族を指導し退所後の関係者との連携に努める。\n例：退所前に家族に移乗を教えて在宅支援者と調整する。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第8条第6項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q140",
+    "materialId": "S065",
+    "question": "退所前に家族に移乗を教えて在宅支援者と調整する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "退所検討の参加者",
+      "清潔の保持",
+      "おむつ交換",
+      "退所時の連携"
+    ],
+    "answer": 3,
+    "explanation": "【退所時の連携】本人または家族を指導し退所後の関係者との連携に努める。\n例：退所前に家族に移乗を教えて在宅支援者と調整する。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第13条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_13",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q141",
+    "materialId": "S066",
+    "question": "「画一化の防止」の要点はどれですか？",
+    "choices": [
+      "褥瘡が生じないよう適切に介護し予防体制を整える",
+      "病状や心身の状況に応じて排泄の自立に必要な援助を行う",
+      "離床や着替えや整容など生活上の世話を適切に行う",
+      "漫然と一律のサービスを提供しない"
+    ],
+    "answer": 3,
+    "explanation": "【画一化の防止】漫然と一律のサービスを提供しない。\n例：全員同じ運動メニューになっていないか点検する。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第13条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_13",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q142",
+    "materialId": "S066",
+    "question": "全員同じ運動メニューになっていないか点検する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "説明の工夫",
+      "退所時の連携",
+      "入所前情報",
+      "画一化の防止"
+    ],
+    "answer": 3,
+    "explanation": "【画一化の防止】漫然と一律のサービスを提供しない。\n例：全員同じ運動メニューになっていないか点検する。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第13条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_13",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q143",
+    "materialId": "S067",
+    "question": "「説明の工夫」の要点はどれですか？",
+    "choices": [
+      "褥瘡が生じないよう適切に介護し予防体制を整える",
+      "漫然と一律のサービスを提供しない",
+      "本人や家族に理解しやすい方法で説明する",
+      "離床や着替えや整容など生活上の世話を適切に行う"
+    ],
+    "answer": 2,
+    "explanation": "【説明の工夫】本人や家族に理解しやすい方法で説明する。\n例：専門用語を避けて訓練の目的を図で伝える。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第13条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_13",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q144",
+    "materialId": "S067",
+    "question": "専門用語を避けて訓練の目的を図で伝える。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "褥瘡の予防",
+      "在宅復帰の再評価",
+      "説明の工夫",
+      "画一化の防止"
+    ],
+    "answer": 2,
+    "explanation": "【説明の工夫】本人や家族に理解しやすい方法で説明する。\n例：専門用語を避けて訓練の目的を図で伝える。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第13条第7項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_13",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q145",
+    "materialId": "S068",
+    "question": "「サービスの質」の要点はどれですか？",
+    "choices": [
+      "離床や着替えや整容など生活上の世話を適切に行う",
+      "週2回以上適切な方法で入浴または清拭を行う",
+      "医師や薬剤師、看護・介護職員など関係職種で協議する",
+      "自ら提供内容の質を評価し改善を図る"
+    ],
+    "answer": 3,
+    "explanation": "【サービスの質】自ら提供内容の質を評価し改善を図る。\n例：部署で支援の成果を振り返り次年度の実践を改善する。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第13条第7項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_13",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q146",
+    "materialId": "S068",
+    "question": "部署で支援の成果を振り返り次年度の実践を改善する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "サービスの質",
+      "説明の工夫",
+      "排泄の自立",
+      "おむつ交換"
+    ],
+    "answer": 0,
+    "explanation": "【サービスの質】自ら提供内容の質を評価し改善を図る。\n例：部署で支援の成果を振り返り次年度の実践を改善する。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第17条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_17",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q147",
+    "materialId": "S069",
+    "question": "「機能訓練の目的」の要点はどれですか？",
+    "choices": [
+      "自ら提供内容の質を評価し改善を図る",
+      "医師や薬剤師、看護・介護職員など関係職種で協議する",
+      "本人または家族を指導し退所後の関係者との連携に努める",
+      "心身機能の維持回復と生活の自立に向け計画的に訓練する"
+    ],
+    "answer": 3,
+    "explanation": "【機能訓練の目的】心身機能の維持回復と生活の自立に向け計画的に訓練する。\n例：トイレで立つ目標から逆算して起立練習を組む。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第17条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_17",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q148",
+    "materialId": "S069",
+    "question": "トイレで立つ目標から逆算して起立練習を組む。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "説明の工夫",
+      "機能訓練の目的",
+      "画一化の防止",
+      "入所前情報"
+    ],
+    "answer": 1,
+    "explanation": "【機能訓練の目的】心身機能の維持回復と生活の自立に向け計画的に訓練する。\n例：トイレで立つ目標から逆算して起立練習を組む。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第18条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_18",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q149",
+    "materialId": "S070",
+    "question": "「清潔の保持」の要点はどれですか？",
+    "choices": [
+      "病状や心身の状況に応じて排泄の自立に必要な援助を行う",
+      "居宅生活が可能か定期的に検討して記録する",
+      "自ら提供内容の質を評価し改善を図る",
+      "週2回以上適切な方法で入浴または清拭を行う"
+    ],
+    "answer": 3,
+    "explanation": "【清潔の保持】週2回以上適切な方法で入浴または清拭を行う。\n例：浴槽に入れない時期の清拭の頻度を確認する。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第18条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_18",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q150",
+    "materialId": "S070",
+    "question": "浴槽に入れない時期の清拭の頻度を確認する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "褥瘡の予防",
+      "サービスの質",
+      "説明の工夫",
+      "清潔の保持"
+    ],
+    "answer": 3,
+    "explanation": "【清潔の保持】週2回以上適切な方法で入浴または清拭を行う。\n例：浴槽に入れない時期の清拭の頻度を確認する。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第18条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_18",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q151",
+    "materialId": "S071",
+    "question": "「排泄の自立」の要点はどれですか？",
+    "choices": [
+      "週2回以上適切な方法で入浴または清拭を行う",
+      "医師や薬剤師、看護・介護職員など関係職種で協議する",
+      "心身機能の維持回復と生活の自立に向け計画的に訓練する",
+      "病状や心身の状況に応じて排泄の自立に必要な援助を行う"
+    ],
+    "answer": 3,
+    "explanation": "【排泄の自立】病状や心身の状況に応じて排泄の自立に必要な援助を行う。\n例：トイレまでの移動と衣服操作の介助量を見直す。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第18条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_18",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q152",
+    "materialId": "S071",
+    "question": "トイレまでの移動と衣服操作の介助量を見直す。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "機能訓練の目的",
+      "身支度の支援",
+      "排泄の自立",
+      "褥瘡の予防"
+    ],
+    "answer": 2,
+    "explanation": "【排泄の自立】病状や心身の状況に応じて排泄の自立に必要な援助を行う。\n例：トイレまでの移動と衣服操作の介助量を見直す。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第18条第4項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_18",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q153",
+    "materialId": "S072",
+    "question": "「おむつ交換」の要点はどれですか？",
+    "choices": [
+      "居宅生活が可能か定期的に検討して記録する",
+      "本人または家族を指導し退所後の関係者との連携に努める",
+      "居宅介護支援事業者等への照会などで生活歴や病歴等の把握に努める",
+      "やむを得ず使用する人には適切に交換する"
+    ],
+    "answer": 3,
+    "explanation": "【おむつ交換】やむを得ず使用する人には適切に交換する。\n例：おむつが必要な期間の交換方法を検討する。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第18条第4項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_18",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q154",
+    "materialId": "S072",
+    "question": "おむつが必要な期間の交換方法を検討する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "おむつ交換",
+      "説明の工夫",
+      "入所前情報",
+      "在宅復帰の再評価"
+    ],
+    "answer": 0,
+    "explanation": "【おむつ交換】やむを得ず使用する人には適切に交換する。\n例：おむつが必要な期間の交換方法を検討する。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第18条第5項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_18",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q155",
+    "materialId": "S073",
+    "question": "「褥瘡の予防」の要点はどれですか？",
+    "choices": [
+      "離床や着替えや整容など生活上の世話を適切に行う",
+      "自ら提供内容の質を評価し改善を図る",
+      "褥瘡が生じないよう適切に介護し予防体制を整える",
+      "病状や心身の状況に応じて排泄の自立に必要な援助を行う"
+    ],
+    "answer": 2,
+    "explanation": "【褥瘡の予防】褥瘡が生じないよう適切に介護し予防体制を整える。\n例：長時間臥床する人の皮膚への圧迫を減らす体制を考える。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第18条第5項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_18",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q156",
+    "materialId": "S073",
+    "question": "長時間臥床する人の皮膚への圧迫を減らす体制を考える。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "機能訓練の目的",
+      "褥瘡の予防",
+      "おむつ交換",
+      "排泄の自立"
+    ],
+    "answer": 1,
+    "explanation": "【褥瘡の予防】褥瘡が生じないよう適切に介護し予防体制を整える。\n例：長時間臥床する人の皮膚への圧迫を減らす体制を考える。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第18条第6項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_18",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q157",
+    "materialId": "S074",
+    "question": "「身支度の支援」の要点はどれですか？",
+    "choices": [
+      "週2回以上適切な方法で入浴または清拭を行う",
+      "漫然と一律のサービスを提供しない",
+      "離床や着替えや整容など生活上の世話を適切に行う",
+      "本人または家族を指導し退所後の関係者との連携に努める"
+    ],
+    "answer": 2,
+    "explanation": "【身支度の支援】離床や着替えや整容など生活上の世話を適切に行う。\n例：朝ベッドを離れ自分で袖を通せるよう介助する。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第18条第6項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_18",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q158",
+    "materialId": "S074",
+    "question": "朝ベッドを離れ自分で袖を通せるよう介助する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "在宅復帰の再評価",
+      "退所時の連携",
+      "身支度の支援",
+      "説明の工夫"
+    ],
+    "answer": 2,
+    "explanation": "【身支度の支援】離床や着替えや整容など生活上の世話を適切に行う。\n例：朝ベッドを離れ自分で袖を通せるよう介助する。"
+  },
+  {
+    "category": "life",
+    "source": "老健の人員・施設設備・運営基準省令 第17条の2第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_17_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q159",
+    "materialId": "S075",
+    "question": "「栄養管理」の要点はどれですか？",
+    "choices": [
+      "自立に配慮しできるだけ離床して食堂で食べられるよう努める",
+      "個別の状態に応じた計画的な口腔衛生管理を行う",
+      "栄養や身体状況と嗜好を考慮して食事を提供する",
+      "一人ずつの状態に応じて計画的に栄養を管理する"
+    ],
+    "answer": 3,
+    "explanation": "【栄養管理】一人ずつの状態に応じて計画的に栄養を管理する。\n例：体重や食事摂取量の変化を栄養計画に反映する。"
+  },
+  {
+    "category": "life",
+    "source": "老健の人員・施設設備・運営基準省令 第17条の2第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_17_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q160",
+    "materialId": "S075",
+    "question": "体重や食事摂取量の変化を栄養計画に反映する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "栄養管理",
+      "口腔衛生",
+      "食事の場",
+      "食事の個別性"
+    ],
+    "answer": 0,
+    "explanation": "【栄養管理】一人ずつの状態に応じて計画的に栄養を管理する。\n例：体重や食事摂取量の変化を栄養計画に反映する。"
+  },
+  {
+    "category": "life",
+    "source": "老健の人員・施設設備・運営基準省令 第17条の3第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_17_3",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q161",
+    "materialId": "S076",
+    "question": "「口腔衛生」の要点はどれですか？",
+    "choices": [
+      "自立に配慮しできるだけ離床して食堂で食べられるよう努める",
+      "一人ずつの状態に応じて計画的に栄養を管理する",
+      "栄養や身体状況と嗜好を考慮して食事を提供する",
+      "個別の状態に応じた計画的な口腔衛生管理を行う"
+    ],
+    "answer": 3,
+    "explanation": "【口腔衛生】個別の状態に応じた計画的な口腔衛生管理を行う。\n例：義歯の状態に応じて口の清掃計画を見直す。"
+  },
+  {
+    "category": "life",
+    "source": "老健の人員・施設設備・運営基準省令 第17条の3第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_17_3",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q162",
+    "materialId": "S076",
+    "question": "義歯の状態に応じて口の清掃計画を見直す。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "口腔衛生",
+      "栄養管理",
+      "食事の場",
+      "食事の個別性"
+    ],
+    "answer": 0,
+    "explanation": "【口腔衛生】個別の状態に応じた計画的な口腔衛生管理を行う。\n例：義歯の状態に応じて口の清掃計画を見直す。"
+  },
+  {
+    "category": "life",
+    "source": "老健の人員・施設設備・運営基準省令 第19条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_19",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q163",
+    "materialId": "S077",
+    "question": "「食事の個別性」の要点はどれですか？",
+    "choices": [
+      "個別の状態に応じた計画的な口腔衛生管理を行う",
+      "一人ずつの状態に応じて計画的に栄養を管理する",
+      "自立に配慮しできるだけ離床して食堂で食べられるよう努める",
+      "栄養や身体状況と嗜好を考慮して食事を提供する"
+    ],
+    "answer": 3,
+    "explanation": "【食事の個別性】栄養や身体状況と嗜好を考慮して食事を提供する。\n例：好みを聞き身体状況に合わせて献立を調整する。"
+  },
+  {
+    "category": "life",
+    "source": "老健の人員・施設設備・運営基準省令 第19条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_19",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q164",
+    "materialId": "S077",
+    "question": "好みを聞き身体状況に合わせて献立を調整する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "栄養管理",
+      "口腔衛生",
+      "食事の個別性",
+      "食事の場"
+    ],
+    "answer": 2,
+    "explanation": "【食事の個別性】栄養や身体状況と嗜好を考慮して食事を提供する。\n例：好みを聞き身体状況に合わせて献立を調整する。"
+  },
+  {
+    "category": "life",
+    "source": "老健の人員・施設設備・運営基準省令 第19条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_19",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q165",
+    "materialId": "S078",
+    "question": "「食事の場」の要点はどれですか？",
+    "choices": [
+      "自立に配慮しできるだけ離床して食堂で食べられるよう努める",
+      "栄養や身体状況と嗜好を考慮して食事を提供する",
+      "一人ずつの状態に応じて計画的に栄養を管理する",
+      "個別の状態に応じた計画的な口腔衛生管理を行う"
+    ],
+    "answer": 0,
+    "explanation": "【食事の場】自立に配慮しできるだけ離床して食堂で食べられるよう努める。\n例：体調を確認し昼食をベッドから食堂に移せるか考える。"
+  },
+  {
+    "category": "life",
+    "source": "老健の人員・施設設備・運営基準省令 第19条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_19",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q166",
+    "materialId": "S078",
+    "question": "体調を確認し昼食をベッドから食堂に移せるか考える。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "栄養管理",
+      "食事の場",
+      "食事の個別性",
+      "口腔衛生"
+    ],
+    "answer": 1,
+    "explanation": "【食事の場】自立に配慮しできるだけ離床して食堂で食べられるよう努める。\n例：体調を確認し昼食をベッドから食堂に移せるか考える。"
+  },
+  {
+    "category": "caremanager",
+    "source": "老健の人員・施設設備・運営基準省令 第14条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_14",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q167",
+    "materialId": "S079",
+    "question": "「計画作成の担当」の要点はどれですか？",
+    "choices": [
+      "能力や環境を評価し解決すべき課題を把握する",
+      "原則として定期的に本人に面接し結果を記録する",
+      "管理者が介護支援専門員に計画作成業務を担当させる",
+      "本人と家族に面接し趣旨を説明して理解を得る"
+    ],
+    "answer": 2,
+    "explanation": "【計画作成の担当】管理者が介護支援専門員に計画作成業務を担当させる。\n例：施設サービス計画の担当職種を決める。"
+  },
+  {
+    "category": "caremanager",
+    "source": "老健の人員・施設設備・運営基準省令 第14条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_14",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q168",
+    "materialId": "S079",
+    "question": "施設サービス計画の担当職種を決める。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "計画の交付",
+      "モニタリング",
+      "計画作成の担当",
+      "専門的意見の聴取"
+    ],
+    "answer": 2,
+    "explanation": "【計画作成の担当】管理者が介護支援専門員に計画作成業務を担当させる。\n例：施設サービス計画の担当職種を決める。"
+  },
+  {
+    "category": "clinical",
+    "source": "老健の人員・施設設備・運営基準省令 第14条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_14",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q169",
+    "materialId": "S080",
+    "question": "「アセスメント」の要点はどれですか？",
+    "choices": [
+      "能力や環境を評価し解決すべき課題を把握する",
+      "原則として定期的に本人に面接し結果を記録する",
+      "サービス担当者会議や照会等で担当者の意見を求める",
+      "本人と家族に面接し趣旨を説明して理解を得る"
+    ],
+    "answer": 0,
+    "explanation": "【アセスメント】能力や環境を評価し解決すべき課題を把握する。\n例：歩行能力と自宅の段差から生活上の障壁を抽出する。"
+  },
+  {
+    "category": "clinical",
+    "source": "老健の人員・施設設備・運営基準省令 第14条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_14",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q170",
+    "materialId": "S080",
+    "question": "歩行能力と自宅の段差から生活上の障壁を抽出する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "計画作成の担当",
+      "面接の手順",
+      "専門的意見の聴取",
+      "アセスメント"
+    ],
+    "answer": 3,
+    "explanation": "【アセスメント】能力や環境を評価し解決すべき課題を把握する。\n例：歩行能力と自宅の段差から生活上の障壁を抽出する。"
+  },
+  {
+    "category": "caremanager",
+    "source": "老健の人員・施設設備・運営基準省令 第14条第4項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_14",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q171",
+    "materialId": "S081",
+    "question": "「面接の手順」の要点はどれですか？",
+    "choices": [
+      "サービス担当者会議や照会等で担当者の意見を求める",
+      "能力や環境を評価し解決すべき課題を把握する",
+      "内容を説明し入所者の文書による同意を得る",
+      "本人と家族に面接し趣旨を説明して理解を得る"
+    ],
+    "answer": 3,
+    "explanation": "【面接の手順】本人と家族に面接し趣旨を説明して理解を得る。\n例：課題分析のために本人と家族から話を聞く準備をする。"
+  },
+  {
+    "category": "caremanager",
+    "source": "老健の人員・施設設備・運営基準省令 第14条第4項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_14",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q172",
+    "materialId": "S081",
+    "question": "課題分析のために本人と家族から話を聞く準備をする。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "面接の手順",
+      "アセスメント",
+      "計画の交付",
+      "計画原案"
+    ],
+    "answer": 0,
+    "explanation": "【面接の手順】本人と家族に面接し趣旨を説明して理解を得る。\n例：課題分析のために本人と家族から話を聞く準備をする。"
+  },
+  {
+    "category": "caremanager",
+    "source": "老健の人員・施設設備・運営基準省令 第14条第5項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_14",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q173",
+    "materialId": "S082",
+    "question": "「計画原案」の要点はどれですか？",
+    "choices": [
+      "管理者が介護支援専門員に計画作成業務を担当させる",
+      "本人と家族に面接し趣旨を説明して理解を得る",
+      "能力や環境を評価し解決すべき課題を把握する",
+      "希望を踏まえ目標や達成時期と具体的な支援内容を盛り込む"
+    ],
+    "answer": 3,
+    "explanation": "【計画原案】希望を踏まえ目標や達成時期と具体的な支援内容を盛り込む。\n例：いつまでにどこまで歩くかを原案に書き込む。"
+  },
+  {
+    "category": "caremanager",
+    "source": "老健の人員・施設設備・運営基準省令 第14条第5項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_14",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q174",
+    "materialId": "S082",
+    "question": "いつまでにどこまで歩くかを原案に書き込む。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "原案への同意",
+      "計画原案",
+      "専門的意見の聴取",
+      "計画作成の担当"
+    ],
+    "answer": 1,
+    "explanation": "【計画原案】希望を踏まえ目標や達成時期と具体的な支援内容を盛り込む。\n例：いつまでにどこまで歩くかを原案に書き込む。"
+  },
+  {
+    "category": "caremanager",
+    "source": "老健の人員・施設設備・運営基準省令 第14条第6項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_14",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q175",
+    "materialId": "S083",
+    "question": "「専門的意見の聴取」の要点はどれですか？",
+    "choices": [
+      "希望を踏まえ目標や達成時期と具体的な支援内容を盛り込む",
+      "能力や環境を評価し解決すべき課題を把握する",
+      "管理者が介護支援専門員に計画作成業務を担当させる",
+      "サービス担当者会議や照会等で担当者の意見を求める"
+    ],
+    "answer": 3,
+    "explanation": "【専門的意見の聴取】サービス担当者会議や照会等で担当者の意見を求める。\n例：原案の妥当性についてリハ職や看護職に意見を聞く。"
+  },
+  {
+    "category": "caremanager",
+    "source": "老健の人員・施設設備・運営基準省令 第14条第6項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_14",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q176",
+    "materialId": "S083",
+    "question": "原案の妥当性についてリハ職や看護職に意見を聞く。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "専門的意見の聴取",
+      "モニタリング",
+      "計画の交付",
+      "面接の手順"
+    ],
+    "answer": 0,
+    "explanation": "【専門的意見の聴取】サービス担当者会議や照会等で担当者の意見を求める。\n例：原案の妥当性についてリハ職や看護職に意見を聞く。"
+  },
+  {
+    "category": "caremanager",
+    "source": "老健の人員・施設設備・運営基準省令 第14条第7項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_14",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q177",
+    "materialId": "S084",
+    "question": "「原案への同意」の要点はどれですか？",
+    "choices": [
+      "内容を説明し入所者の文書による同意を得る",
+      "本人と家族に面接し趣旨を説明して理解を得る",
+      "管理者が介護支援専門員に計画作成業務を担当させる",
+      "希望を踏まえ目標や達成時期と具体的な支援内容を盛り込む"
+    ],
+    "answer": 0,
+    "explanation": "【原案への同意】内容を説明し入所者の文書による同意を得る。\n例：計画原案を説明した後の意思確認の方法を調べる。"
+  },
+  {
+    "category": "caremanager",
+    "source": "老健の人員・施設設備・運営基準省令 第14条第7項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_14",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q178",
+    "materialId": "S084",
+    "question": "計画原案を説明した後の意思確認の方法を調べる。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "原案への同意",
+      "計画作成の担当",
+      "面接の手順",
+      "専門的意見の聴取"
+    ],
+    "answer": 0,
+    "explanation": "【原案への同意】内容を説明し入所者の文書による同意を得る。\n例：計画原案を説明した後の意思確認の方法を調べる。"
+  },
+  {
+    "category": "caremanager",
+    "source": "老健の人員・施設設備・運営基準省令 第14条第8項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_14",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q179",
+    "materialId": "S085",
+    "question": "「計画の交付」の要点はどれですか？",
+    "choices": [
+      "希望を踏まえ目標や達成時期と具体的な支援内容を盛り込む",
+      "作成した施設サービス計画を入所者に渡す",
+      "原則として定期的に本人に面接し結果を記録する",
+      "内容を説明し入所者の文書による同意を得る"
+    ],
+    "answer": 1,
+    "explanation": "【計画の交付】作成した施設サービス計画を入所者に渡す。\n例：完成した計画書を本人に届ける。"
+  },
+  {
+    "category": "caremanager",
+    "source": "老健の人員・施設設備・運営基準省令 第14条第8項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_14",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q180",
+    "materialId": "S085",
+    "question": "完成した計画書を本人に届ける。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "計画原案",
+      "アセスメント",
+      "計画の交付",
+      "計画作成の担当"
+    ],
+    "answer": 2,
+    "explanation": "【計画の交付】作成した施設サービス計画を入所者に渡す。\n例：完成した計画書を本人に届ける。"
+  },
+  {
+    "category": "caremanager",
+    "source": "老健の人員・施設設備・運営基準省令 第14条第10項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_14",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q181",
+    "materialId": "S086",
+    "question": "「モニタリング」の要点はどれですか？",
+    "choices": [
+      "管理者が介護支援専門員に計画作成業務を担当させる",
+      "原則として定期的に本人に面接し結果を記録する",
+      "作成した施設サービス計画を入所者に渡す",
+      "希望を踏まえ目標や達成時期と具体的な支援内容を盛り込む"
+    ],
+    "answer": 1,
+    "explanation": "【モニタリング】原則として定期的に本人に面接し結果を記録する。\n例：計画どおり生活が改善したか本人と定期的に振り返る。"
+  },
+  {
+    "category": "caremanager",
+    "source": "老健の人員・施設設備・運営基準省令 第14条第10項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_14",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q182",
+    "materialId": "S086",
+    "question": "計画どおり生活が改善したか本人と定期的に振り返る。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "計画作成の担当",
+      "モニタリング",
+      "原案への同意",
+      "面接の手順"
+    ],
+    "answer": 1,
+    "explanation": "【モニタリング】原則として定期的に本人に面接し結果を記録する。\n例：計画どおり生活が改善したか本人と定期的に振り返る。"
+  },
+  {
+    "category": "record",
+    "source": "老健の人員・施設設備・運営基準省令 第9条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_9",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q183",
+    "materialId": "S087",
+    "question": "「入退所の記載」の要点はどれですか？",
+    "choices": [
+      "提供した具体的なサービス内容等を記録する",
+      "入退所の年月日等を被保険者証に記載する",
+      "居宅介護支援事業者等への情報提供前に本人の書面同意を得る",
+      "受け付けた苦情の内容等を記録する"
+    ],
+    "answer": 1,
+    "explanation": "【入退所の記載】入退所の年月日等を被保険者証に記載する。\n例：退所時に被保険者証への記入事項を確かめる。"
+  },
+  {
+    "category": "record",
+    "source": "老健の人員・施設設備・運営基準省令 第9条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_9",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q184",
+    "materialId": "S087",
+    "question": "退所時に被保険者証への記入事項を確かめる。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "入退所の記載",
+      "苦情の記録",
+      "事故記録",
+      "外部への情報提供"
+    ],
+    "answer": 0,
+    "explanation": "【入退所の記載】入退所の年月日等を被保険者証に記載する。\n例：退所時に被保険者証への記入事項を確かめる。"
+  },
+  {
+    "category": "record",
+    "source": "老健の人員・施設設備・運営基準省令 第9条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_9",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q185",
+    "materialId": "S088",
+    "question": "「サービス実施記録」の要点はどれですか？",
+    "choices": [
+      "受け付けた苦情の内容等を記録する",
+      "居宅介護支援事業者等への情報提供前に本人の書面同意を得る",
+      "入退所の年月日等を被保険者証に記載する",
+      "提供した具体的なサービス内容等を記録する"
+    ],
+    "answer": 3,
+    "explanation": "【サービス実施記録】提供した具体的なサービス内容等を記録する。\n例：歩行練習の距離や実際に必要だった介助を残す。"
+  },
+  {
+    "category": "record",
+    "source": "老健の人員・施設設備・運営基準省令 第9条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_9",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q186",
+    "materialId": "S088",
+    "question": "歩行練習の距離や実際に必要だった介助を残す。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "苦情の記録",
+      "事故記録",
+      "サービス実施記録",
+      "入退所の記載"
+    ],
+    "answer": 2,
+    "explanation": "【サービス実施記録】提供した具体的なサービス内容等を記録する。\n例：歩行練習の距離や実際に必要だった介助を残す。"
+  },
+  {
+    "category": "record",
+    "source": "老健の人員・施設設備・運営基準省令 第32条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_32",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q187",
+    "materialId": "S089",
+    "question": "「外部への情報提供」の要点はどれですか？",
+    "choices": [
+      "受け付けた苦情の内容等を記録する",
+      "居宅介護支援事業者等への情報提供前に本人の書面同意を得る",
+      "提供した具体的なサービス内容等を記録する",
+      "事故の状況と採った処置を記録する"
+    ],
+    "answer": 1,
+    "explanation": "【外部への情報提供】居宅介護支援事業者等への情報提供前に本人の書面同意を得る。\n例：居宅ケアマネに入所者情報を送る前に同意を確認する。"
+  },
+  {
+    "category": "record",
+    "source": "老健の人員・施設設備・運営基準省令 第32条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_32",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q188",
+    "materialId": "S089",
+    "question": "居宅ケアマネに入所者情報を送る前に同意を確認する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "事故記録",
+      "サービス実施記録",
+      "苦情の記録",
+      "外部への情報提供"
+    ],
+    "answer": 3,
+    "explanation": "【外部への情報提供】居宅介護支援事業者等への情報提供前に本人の書面同意を得る。\n例：居宅ケアマネに入所者情報を送る前に同意を確認する。"
+  },
+  {
+    "category": "record",
+    "source": "老健の人員・施設設備・運営基準省令 第34条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_34",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q189",
+    "materialId": "S090",
+    "question": "「苦情の記録」の要点はどれですか？",
+    "choices": [
+      "提供した具体的なサービス内容等を記録する",
+      "事故の状況と採った処置を記録する",
+      "居宅介護支援事業者等への情報提供前に本人の書面同意を得る",
+      "受け付けた苦情の内容等を記録する"
+    ],
+    "answer": 3,
+    "explanation": "【苦情の記録】受け付けた苦情の内容等を記録する。\n例：家族から寄せられたサービスへの不満を記録に残す。"
+  },
+  {
+    "category": "record",
+    "source": "老健の人員・施設設備・運営基準省令 第34条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_34",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q190",
+    "materialId": "S090",
+    "question": "家族から寄せられたサービスへの不満を記録に残す。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "サービス実施記録",
+      "事故記録",
+      "苦情の記録",
+      "外部への情報提供"
+    ],
+    "answer": 2,
+    "explanation": "【苦情の記録】受け付けた苦情の内容等を記録する。\n例：家族から寄せられたサービスへの不満を記録に残す。"
+  },
+  {
+    "category": "record",
+    "source": "老健の人員・施設設備・運営基準省令 第36条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_36",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q191",
+    "materialId": "S091",
+    "question": "「事故記録」の要点はどれですか？",
+    "choices": [
+      "入退所の年月日等を被保険者証に記載する",
+      "受け付けた苦情の内容等を記録する",
+      "居宅介護支援事業者等への情報提供前に本人の書面同意を得る",
+      "事故の状況と採った処置を記録する"
+    ],
+    "answer": 3,
+    "explanation": "【事故記録】事故の状況と採った処置を記録する。\n例：転倒の経緯と発生後に講じた対応を書き残す。"
+  },
+  {
+    "category": "record",
+    "source": "老健の人員・施設設備・運営基準省令 第36条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_36",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q192",
+    "materialId": "S091",
+    "question": "転倒の経緯と発生後に講じた対応を書き残す。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "苦情の記録",
+      "外部への情報提供",
+      "事故記録",
+      "サービス実施記録"
+    ],
+    "answer": 2,
+    "explanation": "【事故記録】事故の状況と採った処置を記録する。\n例：転倒の経緯と発生後に講じた対応を書き残す。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第13条第4項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_13",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q193",
+    "materialId": "S092",
+    "question": "「身体的拘束の原則」の要点はどれですか？",
+    "choices": [
+      "あらかじめ協力歯科医療機関を定めるよう努める",
+      "計画を周知し定期的に研修と訓練を行う",
+      "生命や身体の保護のため緊急やむを得ない場合を除き禁止する",
+      "態様・時間・心身の状況・緊急やむを得ない理由を残す"
+    ],
+    "answer": 2,
+    "explanation": "【身体的拘束の原則】生命や身体の保護のため緊急やむを得ない場合を除き禁止する。\n例：職員の都合だけで自由な動きを制限してよいか判断する。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第13条第4項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_13",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q194",
+    "materialId": "S092",
+    "question": "職員の都合だけで自由な動きを制限してよいか判断する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "継続計画の実践",
+      "身体的拘束の原則",
+      "退職後の秘密保持",
+      "拘束時の記録"
+    ],
+    "answer": 1,
+    "explanation": "【身体的拘束の原則】生命や身体の保護のため緊急やむを得ない場合を除き禁止する。\n例：職員の都合だけで自由な動きを制限してよいか判断する。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第13条第5項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_13",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q195",
+    "materialId": "S093",
+    "question": "「拘束時の記録」の要点はどれですか？",
+    "choices": [
+      "あらかじめ協力歯科医療機関を定めるよう努める",
+      "態様・時間・心身の状況・緊急やむを得ない理由を残す",
+      "年1回以上協力医療機関と急変時の対応を確認し所定の届出を行う",
+      "市町村や家族等に速やかに連絡し必要な措置を講じる"
+    ],
+    "answer": 1,
+    "explanation": "【拘束時の記録】態様・時間・心身の状況・緊急やむを得ない理由を残す。\n例：例外的な身体拘束を実施した際の記載事項を調べる。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第13条第5項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_13",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q196",
+    "materialId": "S093",
+    "question": "例外的な身体拘束を実施した際の記載事項を調べる。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "拘束時の記録",
+      "歯科との連携",
+      "身体的拘束の原則",
+      "虐待防止"
+    ],
+    "answer": 0,
+    "explanation": "【拘束時の記録】態様・時間・心身の状況・緊急やむを得ない理由を残す。\n例：例外的な身体拘束を実施した際の記載事項を調べる。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第13条第6項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_13",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q197",
+    "materialId": "S094",
+    "question": "「拘束適正化の体制」の要点はどれですか？",
+    "choices": [
+      "計画を周知し定期的に研修と訓練を行う",
+      "委員会や指針の整備と定期的な研修を行う",
+      "非常災害訓練に地域住民の参加を得られるよう連携に努める",
+      "年1回以上協力医療機関と急変時の対応を確認し所定の届出を行う"
+    ],
+    "answer": 1,
+    "explanation": "【拘束適正化の体制】委員会や指針の整備と定期的な研修を行う。\n例：身体的拘束を減らす組織的な取組を点検する。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第13条第6項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_13",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q198",
+    "materialId": "S094",
+    "question": "身体的拘束を減らす組織的な取組を点検する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "退職後の秘密保持",
+      "地域参加",
+      "歯科との連携",
+      "拘束適正化の体制"
+    ],
+    "answer": 3,
+    "explanation": "【拘束適正化の体制】委員会や指針の整備と定期的な研修を行う。\n例：身体的拘束を減らす組織的な取組を点検する。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第26条の2第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_26_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q199",
+    "materialId": "S095",
+    "question": "「業務継続計画」の要点はどれですか？",
+    "choices": [
+      "感染症や災害時のサービス継続と早期再開に備える",
+      "設備や食器や飲用水の衛生管理等に努める",
+      "元従業者が正当な理由なく秘密を漏らさないよう措置する",
+      "市町村や家族等に速やかに連絡し必要な措置を講じる"
+    ],
+    "answer": 0,
+    "explanation": "【業務継続計画】感染症や災害時のサービス継続と早期再開に備える。\n例：大規模災害で通常業務が止まる場合の復旧手順を作る。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第26条の2第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_26_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q200",
+    "materialId": "S095",
+    "question": "大規模災害で通常業務が止まる場合の復旧手順を作る。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "事故時の連絡",
+      "身体的拘束の原則",
+      "業務継続計画",
+      "歯科との連携"
+    ],
+    "answer": 2,
+    "explanation": "【業務継続計画】感染症や災害時のサービス継続と早期再開に備える。\n例：大規模災害で通常業務が止まる場合の復旧手順を作る。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第26条の2第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_26_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q201",
+    "materialId": "S096",
+    "question": "「継続計画の実践」の要点はどれですか？",
+    "choices": [
+      "態様・時間・心身の状況・緊急やむを得ない理由を残す",
+      "生命や身体の保護のため緊急やむを得ない場合を除き禁止する",
+      "年1回以上協力医療機関と急変時の対応を確認し所定の届出を行う",
+      "計画を周知し定期的に研修と訓練を行う"
+    ],
+    "answer": 3,
+    "explanation": "【継続計画の実践】計画を周知し定期的に研修と訓練を行う。\n例：策定したBCPを職員が実行できるよう演習する。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第26条の2第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_26_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q202",
+    "materialId": "S096",
+    "question": "策定したBCPを職員が実行できるよう演習する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "歯科との連携",
+      "継続計画の実践",
+      "地域参加",
+      "拘束適正化の体制"
+    ],
+    "answer": 1,
+    "explanation": "【継続計画の実践】計画を周知し定期的に研修と訓練を行う。\n例：策定したBCPを職員が実行できるよう演習する。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第28条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_28",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q203",
+    "materialId": "S097",
+    "question": "「地域参加」の要点はどれですか？",
+    "choices": [
+      "あらかじめ協力歯科医療機関を定めるよう努める",
+      "非常災害訓練に地域住民の参加を得られるよう連携に努める",
+      "感染症や災害時のサービス継続と早期再開に備える",
+      "市町村や家族等に速やかに連絡し必要な措置を講じる"
+    ],
+    "answer": 1,
+    "explanation": "【地域参加】非常災害訓練に地域住民の参加を得られるよう連携に努める。\n例：避難訓練に近隣住民を招く。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第28条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_28",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q204",
+    "materialId": "S097",
+    "question": "避難訓練に近隣住民を招く。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "歯科との連携",
+      "継続計画の実践",
+      "地域参加",
+      "衛生管理"
+    ],
+    "answer": 2,
+    "explanation": "【地域参加】非常災害訓練に地域住民の参加を得られるよう連携に努める。\n例：避難訓練に近隣住民を招く。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第29条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_29",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q205",
+    "materialId": "S098",
+    "question": "「衛生管理」の要点はどれですか？",
+    "choices": [
+      "市町村や家族等に速やかに連絡し必要な措置を講じる",
+      "年1回以上協力医療機関と急変時の対応を確認し所定の届出を行う",
+      "設備や食器や飲用水の衛生管理等に努める",
+      "感染症や災害時のサービス継続と早期再開に備える"
+    ],
+    "answer": 2,
+    "explanation": "【衛生管理】設備や食器や飲用水の衛生管理等に努める。\n例：共用食器の衛生状態や飲み水の管理を点検する。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第29条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_29",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q206",
+    "materialId": "S098",
+    "question": "共用食器の衛生状態や飲み水の管理を点検する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "歯科との連携",
+      "継続計画の実践",
+      "退職後の秘密保持",
+      "衛生管理"
+    ],
+    "answer": 3,
+    "explanation": "【衛生管理】設備や食器や飲用水の衛生管理等に努める。\n例：共用食器の衛生状態や飲み水の管理を点検する。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第30条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_30",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q207",
+    "materialId": "S099",
+    "question": "「急変対応の確認」の要点はどれですか？",
+    "choices": [
+      "態様・時間・心身の状況・緊急やむを得ない理由を残す",
+      "市町村や家族等に速やかに連絡し必要な措置を講じる",
+      "元従業者が正当な理由なく秘密を漏らさないよう措置する",
+      "年1回以上協力医療機関と急変時の対応を確認し所定の届出を行う"
+    ],
+    "answer": 3,
+    "explanation": "【急変対応の確認】年1回以上協力医療機関と急変時の対応を確認し所定の届出を行う。\n例：協力先の病院と急変時の連絡体制を定期確認する。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第30条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_30",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q208",
+    "materialId": "S099",
+    "question": "協力先の病院と急変時の連絡体制を定期確認する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "急変対応の確認",
+      "退職後の秘密保持",
+      "衛生管理",
+      "拘束適正化の体制"
+    ],
+    "answer": 0,
+    "explanation": "【急変対応の確認】年1回以上協力医療機関と急変時の対応を確認し所定の届出を行う。\n例：協力先の病院と急変時の連絡体制を定期確認する。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第30条第6項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_30",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q209",
+    "materialId": "S100",
+    "question": "「歯科との連携」の要点はどれですか？",
+    "choices": [
+      "態様・時間・心身の状況・緊急やむを得ない理由を残す",
+      "設備や食器や飲用水の衛生管理等に努める",
+      "非常災害訓練に地域住民の参加を得られるよう連携に努める",
+      "あらかじめ協力歯科医療機関を定めるよう努める"
+    ],
+    "answer": 3,
+    "explanation": "【歯科との連携】あらかじめ協力歯科医療機関を定めるよう努める。\n例：歯科治療が必要な場合に備えて連携先を探す。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第30条第6項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_30",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q210",
+    "materialId": "S100",
+    "question": "歯科治療が必要な場合に備えて連携先を探す。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "継続計画の実践",
+      "歯科との連携",
+      "身体的拘束の原則",
+      "拘束適正化の体制"
+    ],
+    "answer": 1,
+    "explanation": "【歯科との連携】あらかじめ協力歯科医療機関を定めるよう努める。\n例：歯科治療が必要な場合に備えて連携先を探す。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第32条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_32",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q211",
+    "materialId": "S101",
+    "question": "「退職後の秘密保持」の要点はどれですか？",
+    "choices": [
+      "あらかじめ協力歯科医療機関を定めるよう努める",
+      "生命や身体の保護のため緊急やむを得ない場合を除き禁止する",
+      "委員会・指針・研修に加えて担当者を置く",
+      "元従業者が正当な理由なく秘密を漏らさないよう措置する"
+    ],
+    "answer": 3,
+    "explanation": "【退職後の秘密保持】元従業者が正当な理由なく秘密を漏らさないよう措置する。\n例：退職後も利用者情報を保護するための取決めを整える。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第32条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_32",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q212",
+    "materialId": "S101",
+    "question": "退職後も利用者情報を保護するための取決めを整える。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "業務継続計画",
+      "虐待防止",
+      "事故時の連絡",
+      "退職後の秘密保持"
+    ],
+    "answer": 3,
+    "explanation": "【退職後の秘密保持】元従業者が正当な理由なく秘密を漏らさないよう措置する。\n例：退職後も利用者情報を保護するための取決めを整える。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第36条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_36",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q213",
+    "materialId": "S102",
+    "question": "「事故時の連絡」の要点はどれですか？",
+    "choices": [
+      "市町村や家族等に速やかに連絡し必要な措置を講じる",
+      "計画を周知し定期的に研修と訓練を行う",
+      "態様・時間・心身の状況・緊急やむを得ない理由を残す",
+      "感染症や災害時のサービス継続と早期再開に備える"
+    ],
+    "answer": 0,
+    "explanation": "【事故時の連絡】市町村や家族等に速やかに連絡し必要な措置を講じる。\n例：サービス中の事故後に誰に知らせるべきか確認する。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第36条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_36",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q214",
+    "materialId": "S102",
+    "question": "サービス中の事故後に誰に知らせるべきか確認する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "虐待防止",
+      "歯科との連携",
+      "身体的拘束の原則",
+      "事故時の連絡"
+    ],
+    "answer": 3,
+    "explanation": "【事故時の連絡】市町村や家族等に速やかに連絡し必要な措置を講じる。\n例：サービス中の事故後に誰に知らせるべきか確認する。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第36条の2第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_36_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q215",
+    "materialId": "S103",
+    "question": "「虐待防止」の要点はどれですか？",
+    "choices": [
+      "委員会や指針の整備と定期的な研修を行う",
+      "感染症や災害時のサービス継続と早期再開に備える",
+      "委員会・指針・研修に加えて担当者を置く",
+      "年1回以上協力医療機関と急変時の対応を確認し所定の届出を行う"
+    ],
+    "answer": 2,
+    "explanation": "【虐待防止】委員会・指針・研修に加えて担当者を置く。\n例：虐待の発生や再発を防ぐ責任体制を整備する。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第36条の2第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_36_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q216",
+    "materialId": "S103",
+    "question": "虐待の発生や再発を防ぐ責任体制を整備する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "業務継続計画",
+      "拘束時の記録",
+      "衛生管理",
+      "虐待防止"
+    ],
+    "answer": 3,
+    "explanation": "【虐待防止】委員会・指針・研修に加えて担当者を置く。\n例：虐待の発生や再発を防ぐ責任体制を整備する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（14）⑤",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q217",
+    "materialId": "S104",
+    "question": "令和6年度改定の通知で確認　「短期集中リハ実施加算Ⅰの評価」の要点はどれですか？",
+    "choices": [
+      "居宅等への退所で事前に主治医と調整し別紙様式2と13を使う",
+      "同一月に再度同じ医療機関へ入院する場合は再算定できない",
+      "急性期医療を担う医療機関の一般病棟からの受入れで入院日から起算して30日以内の退院を確認する",
+      "原則として入所時と月1回以上ADL等を評価する"
+    ],
+    "answer": 3,
+    "explanation": "【短期集中リハ実施加算Ⅰの評価】原則として入所時と月1回以上ADL等を評価する。\n例：入所時だけで評価が終わらないよう再評価日を決める。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（14）⑤",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q218",
+    "materialId": "S104",
+    "question": "令和6年度改定の通知で確認　入所時だけで評価が終わらないよう再評価日を決める。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "認知症短期集中リハ実施加算Ⅰの訪問時期",
+      "認知症短期集中リハと訪問指導",
+      "短期集中リハ実施加算Ⅰの評価",
+      "初期加算Ⅰの退院時期"
+    ],
+    "answer": 2,
+    "explanation": "【短期集中リハ実施加算Ⅰの評価】原則として入所時と月1回以上ADL等を評価する。\n例：入所時だけで評価が終わらないよう再評価日を決める。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（14）⑤",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q219",
+    "materialId": "S105",
+    "question": "令和6年度改定の通知で確認　「短期集中リハ実施加算Ⅰの計画」の要点はどれですか？",
+    "choices": [
+      "頓服薬は内服薬の種類数から除外する",
+      "居宅等への退所で事前に主治医と調整し別紙様式2と13を使う",
+      "評価結果に応じ必要ならリハ計画を見直す",
+      "入所から30日以内でも外泊中は初期加算を算定できない"
+    ],
+    "answer": 2,
+    "explanation": "【短期集中リハ実施加算Ⅰの計画】評価結果に応じ必要ならリハ計画を見直す。\n例：ADLの変化を踏まえて訓練目標を修正する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（14）⑤",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q220",
+    "materialId": "S105",
+    "question": "令和6年度改定の通知で確認　ADLの変化を踏まえて訓練目標を修正する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "短期集中リハ実施加算Ⅰの計画",
+      "退所時情報提供加算Ⅱの再入院",
+      "初期加算Ⅰの退院時期",
+      "初期加算Ⅰのウェブ公表方式"
+    ],
+    "answer": 0,
+    "explanation": "【短期集中リハ実施加算Ⅰの計画】評価結果に応じ必要ならリハ計画を見直す。\n例：ADLの変化を踏まえて訓練目標を修正する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（14）⑥",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q221",
+    "materialId": "S106",
+    "question": "令和6年度改定の通知で確認　「短期集中リハ実施加算Ⅰの提出」の要点はどれですか？",
+    "choices": [
+      "LIFEを使って厚労省へ情報を提出する",
+      "施設生活への適応を支えるため入所日から30日間に限る",
+      "入所後8日以降に訪問した場合は訪問日以降のみ算定可能",
+      "評価結果に応じ必要ならリハ計画を見直す"
+    ],
+    "answer": 0,
+    "explanation": "【短期集中リハ実施加算Ⅰの提出】LIFEを使って厚労省へ情報を提出する。\n例：短期集中リハの評価結果を国に送る手段を調べる。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（14）⑥",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q222",
+    "materialId": "S106",
+    "question": "令和6年度改定の通知で確認　短期集中リハの評価結果を国に送る手段を調べる。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "初期加算の期間",
+      "短期集中リハ実施加算Ⅰの提出",
+      "初期加算Ⅰの電子的共有",
+      "認知症短期集中リハ実施加算Ⅰの訪問先"
+    ],
+    "answer": 1,
+    "explanation": "【短期集中リハ実施加算Ⅰの提出】LIFEを使って厚労省へ情報を提出する。\n例：短期集中リハの評価結果を国に送る手段を調べる。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（14）⑥",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q223",
+    "materialId": "S107",
+    "question": "令和6年度改定の通知で確認　「短期集中リハの質管理」の要点はどれですか？",
+    "choices": [
+      "施設生活への適応を支えるため入所日から30日間に限る",
+      "提出情報とフィードバックを活用してPDCAを回す",
+      "電子的システムで地域の医療機関に空床情報を共有し定期更新する",
+      "退所後に生活すると想定される居宅や他の社会福祉施設等を訪れる"
+    ],
+    "answer": 1,
+    "explanation": "【短期集中リハの質管理】提出情報とフィードバックを活用してPDCAを回す。\n例：LIFEの還元情報を使って支援の質を継続的に改善する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（14）⑥",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q224",
+    "materialId": "S107",
+    "question": "令和6年度改定の通知で確認　LIFEの還元情報を使って支援の質を継続的に改善する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "初期加算Ⅰの更新目安",
+      "短期集中リハの質管理",
+      "認知症短期集中リハ実施加算Ⅰの訪問遅延",
+      "初期加算と外泊"
+    ],
+    "answer": 1,
+    "explanation": "【短期集中リハの質管理】提出情報とフィードバックを活用してPDCAを回す。\n例：LIFEの還元情報を使って支援の質を継続的に改善する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（15）⑩",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q225",
+    "materialId": "S108",
+    "question": "令和6年度改定の通知で確認　「認知症短期集中リハ実施加算Ⅰの訪問先」の要点はどれですか？",
+    "choices": [
+      "提出情報とフィードバックを活用してPDCAを回す",
+      "退所後に生活すると想定される居宅や他の社会福祉施設等を訪れる",
+      "入所前後訪問指導加算に係る訪問で把握した生活環境も計画に活用できる",
+      "居宅等への退所で事前に主治医と調整し別紙様式2と13を使う"
+    ],
+    "answer": 1,
+    "explanation": "【認知症短期集中リハ実施加算Ⅰの訪問先】退所後に生活すると想定される居宅や他の社会福祉施設等を訪れる。\n例：退所先が自宅以外になる場合の環境確認先を検討する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（15）⑩",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q226",
+    "materialId": "S108",
+    "question": "令和6年度改定の通知で確認　退所先が自宅以外になる場合の環境確認先を検討する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "かかりつけ医連携薬剤調整加算Ⅰの除外",
+      "初期加算Ⅰの更新目安",
+      "認知症短期集中リハ実施加算Ⅰの訪問先",
+      "認知症短期集中リハと訪問指導"
+    ],
+    "answer": 2,
+    "explanation": "【認知症短期集中リハ実施加算Ⅰの訪問先】退所後に生活すると想定される居宅や他の社会福祉施設等を訪れる。\n例：退所先が自宅以外になる場合の環境確認先を検討する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（15）⑩",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q227",
+    "materialId": "S109",
+    "question": "令和6年度改定の通知で確認　「認知症短期集中リハ実施加算Ⅰの訪問時期」の要点はどれですか？",
+    "choices": [
+      "同一月に再度同じ医療機関へ入院する場合は再算定できない",
+      "原則として入所時と月1回以上ADL等を評価する",
+      "入所予定日前30日以内または入所後7日以内の訪問を基本に計画する",
+      "入所前に6種類以上の内服薬がある人の処方を総合評価し調整と必要な指導を行う"
+    ],
+    "answer": 2,
+    "explanation": "【認知症短期集中リハ実施加算Ⅰの訪問時期】入所予定日前30日以内または入所後7日以内の訪問を基本に計画する。\n例：入所前後の生活環境調査を通常の期間内に組む。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（15）⑩",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q228",
+    "materialId": "S109",
+    "question": "令和6年度改定の通知で確認　入所前後の生活環境調査を通常の期間内に組む。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "短期集中リハ実施加算Ⅰの計画",
+      "初期加算Ⅰの電子的共有",
+      "認知症短期集中リハ実施加算Ⅰの訪問時期",
+      "短期集中リハ実施加算Ⅰの提出"
+    ],
+    "answer": 2,
+    "explanation": "【認知症短期集中リハ実施加算Ⅰの訪問時期】入所予定日前30日以内または入所後7日以内の訪問を基本に計画する。\n例：入所前後の生活環境調査を通常の期間内に組む。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（15）⑩",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q229",
+    "materialId": "S110",
+    "question": "令和6年度改定の通知で確認　「認知症短期集中リハ実施加算Ⅰの訪問遅延」の要点はどれですか？",
+    "choices": [
+      "退所後に生活すると想定される居宅や他の社会福祉施設等を訪れる",
+      "評価結果に応じ必要ならリハ計画を見直す",
+      "入所後8日以降に訪問した場合は訪問日以降のみ算定可能",
+      "入院先に別紙様式13を交付し写しを診療録に添付する"
+    ],
+    "answer": 2,
+    "explanation": "【認知症短期集中リハ実施加算Ⅰの訪問遅延】入所後8日以降に訪問した場合は訪問日以降のみ算定可能。\n例：入所10日目に初めて退所先を訪問し算定開始日を確認する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（15）⑩",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q230",
+    "materialId": "S110",
+    "question": "令和6年度改定の通知で確認　入所10日目に初めて退所先を訪問し算定開始日を確認する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "認知症短期集中リハ実施加算Ⅰの訪問遅延",
+      "認知症短期集中リハ実施加算Ⅰの訪問時期",
+      "初期加算Ⅰの更新目安",
+      "認知症短期集中リハ実施加算Ⅰの訪問先"
+    ],
+    "answer": 0,
+    "explanation": "【認知症短期集中リハ実施加算Ⅰの訪問遅延】入所後8日以降に訪問した場合は訪問日以降のみ算定可能。\n例：入所10日目に初めて退所先を訪問し算定開始日を確認する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（15）⑪",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q231",
+    "materialId": "S111",
+    "question": "令和6年度改定の通知で確認　「認知症短期集中リハと訪問指導」の要点はどれですか？",
+    "choices": [
+      "入所前に6種類以上の内服薬がある人の処方を総合評価し調整と必要な指導を行う",
+      "施設生活への適応を支えるため入所日から30日間に限る",
+      "提出情報とフィードバックを活用してPDCAを回す",
+      "入所前後訪問指導加算に係る訪問で把握した生活環境も計画に活用できる"
+    ],
+    "answer": 3,
+    "explanation": "【認知症短期集中リハと訪問指導】入所前後訪問指導加算に係る訪問で把握した生活環境も計画に活用できる。\n例：別の訪問指導で調べた家屋情報を認知症リハの計画に生かす。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（15）⑪",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q232",
+    "materialId": "S111",
+    "question": "令和6年度改定の通知で確認　別の訪問指導で調べた家屋情報を認知症リハの計画に生かす。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "初期加算Ⅰの更新目安",
+      "認知症短期集中リハ実施加算Ⅰの訪問時期",
+      "認知症短期集中リハと訪問指導",
+      "短期集中リハ実施加算Ⅰの計画"
+    ],
+    "answer": 2,
+    "explanation": "【認知症短期集中リハと訪問指導】入所前後訪問指導加算に係る訪問で把握した生活環境も計画に活用できる。\n例：別の訪問指導で調べた家屋情報を認知症リハの計画に生かす。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（21）①",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q233",
+    "materialId": "S112",
+    "question": "令和6年度改定の通知で確認　「初期加算の期間」の要点はどれですか？",
+    "choices": [
+      "ウェブで空床を公表・定期更新し複数の急性期医療機関の入退院支援部門とも定期共有する",
+      "同一月に再度同じ医療機関へ入院する場合は再算定できない",
+      "入院先に別紙様式13を交付し写しを診療録に添付する",
+      "施設生活への適応を支えるため入所日から30日間に限る"
+    ],
+    "answer": 3,
+    "explanation": "【初期加算の期間】施設生活への適応を支えるため入所日から30日間に限る。\n例：初めて老健で暮らす人の初期支援の算定期間を数える。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（21）①",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q234",
+    "materialId": "S112",
+    "question": "令和6年度改定の通知で確認　初めて老健で暮らす人の初期支援の算定期間を数える。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "初期加算の期間",
+      "認知症短期集中リハ実施加算Ⅰの訪問時期",
+      "初期加算Ⅰの更新目安",
+      "短期集中リハの質管理"
+    ],
+    "answer": 0,
+    "explanation": "【初期加算の期間】施設生活への適応を支えるため入所日から30日間に限る。\n例：初めて老健で暮らす人の初期支援の算定期間を数える。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（21）②",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q235",
+    "materialId": "S113",
+    "question": "令和6年度改定の通知で確認　「初期加算と外泊」の要点はどれですか？",
+    "choices": [
+      "入所から30日以内でも外泊中は初期加算を算定できない",
+      "施設生活への適応を支えるため入所日から30日間に限る",
+      "提出情報とフィードバックを活用してPDCAを回す",
+      "ウェブで空床を公表・定期更新し複数の急性期医療機関の入退院支援部門とも定期共有する"
+    ],
+    "answer": 0,
+    "explanation": "【初期加算と外泊】入所から30日以内でも外泊中は初期加算を算定できない。\n例：入所直後に自宅へ試験外泊した期間の請求を点検する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（21）②",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q236",
+    "materialId": "S113",
+    "question": "令和6年度改定の通知で確認　入所直後に自宅へ試験外泊した期間の請求を点検する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "初期加算Ⅰの電子的共有",
+      "認知症短期集中リハ実施加算Ⅰの訪問先",
+      "初期加算と外泊",
+      "かかりつけ医連携薬剤調整加算Ⅰの目的"
+    ],
+    "answer": 2,
+    "explanation": "【初期加算と外泊】入所から30日以内でも外泊中は初期加算を算定できない。\n例：入所直後に自宅へ試験外泊した期間の請求を点検する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（21）④",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q237",
+    "materialId": "S114",
+    "question": "令和6年度改定の通知で確認　「初期加算Ⅰの退院時期」の要点はどれですか？",
+    "choices": [
+      "入所から30日以内でも外泊中は初期加算を算定できない",
+      "同一月に再度同じ医療機関へ入院する場合は再算定できない",
+      "急性期医療を担う医療機関の一般病棟からの受入れで入院日から起算して30日以内の退院を確認する",
+      "原則として入所時と月1回以上ADL等を評価する"
+    ],
+    "answer": 2,
+    "explanation": "【初期加算Ⅰの退院時期】急性期医療を担う医療機関の一般病棟からの受入れで入院日から起算して30日以内の退院を確認する。\n例：急性期病院での入院期間を照合する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（21）④",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q238",
+    "materialId": "S114",
+    "question": "令和6年度改定の通知で確認　急性期病院での入院期間を照合する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "初期加算Ⅰのウェブ公表方式",
+      "初期加算Ⅰの退院時期",
+      "認知症短期集中リハ実施加算Ⅰの訪問時期",
+      "初期加算の期間"
+    ],
+    "answer": 1,
+    "explanation": "【初期加算Ⅰの退院時期】急性期医療を担う医療機関の一般病棟からの受入れで入院日から起算して30日以内の退院を確認する。\n例：急性期病院での入院期間を照合する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（21）⑤イ",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q239",
+    "materialId": "S115",
+    "question": "令和6年度改定の通知で確認　「初期加算Ⅰの電子的共有」の要点はどれですか？",
+    "choices": [
+      "電子的システムで地域の医療機関に空床情報を共有し定期更新する",
+      "LIFEを使って厚労省へ情報を提出する",
+      "評価結果に応じ必要ならリハ計画を見直す",
+      "急性期医療を担う医療機関の一般病棟からの受入れで入院日から起算して30日以内の退院を確認する"
+    ],
+    "answer": 0,
+    "explanation": "【初期加算Ⅰの電子的共有】電子的システムで地域の医療機関に空床情報を共有し定期更新する。\n例：地域医療情報連携ネットワークに空きベッド情報を載せる。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（21）⑤イ",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q240",
+    "materialId": "S115",
+    "question": "令和6年度改定の通知で確認　地域医療情報連携ネットワークに空きベッド情報を載せる。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "短期集中リハ実施加算Ⅰの計画",
+      "初期加算Ⅰの電子的共有",
+      "初期加算の期間",
+      "認知症短期集中リハ実施加算Ⅰの訪問先"
+    ],
+    "answer": 1,
+    "explanation": "【初期加算Ⅰの電子的共有】電子的システムで地域の医療機関に空床情報を共有し定期更新する。\n例：地域医療情報連携ネットワークに空きベッド情報を載せる。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（21）⑤ロ",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q241",
+    "materialId": "S116",
+    "question": "令和6年度改定の通知で確認　「初期加算Ⅰのウェブ公表方式」の要点はどれですか？",
+    "choices": [
+      "退所後に生活すると想定される居宅や他の社会福祉施設等を訪れる",
+      "電子的システムで地域の医療機関に空床情報を共有し定期更新する",
+      "ウェブで空床を公表・定期更新し複数の急性期医療機関の入退院支援部門とも定期共有する",
+      "提出情報とフィードバックを活用してPDCAを回す"
+    ],
+    "answer": 2,
+    "explanation": "【初期加算Ⅰのウェブ公表方式】ウェブで空床を公表・定期更新し複数の急性期医療機関の入退院支援部門とも定期共有する。\n例：ホームページ掲載方式で追加の連絡先を確認する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（21）⑤ロ",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q242",
+    "materialId": "S116",
+    "question": "令和6年度改定の通知で確認　ホームページ掲載方式で追加の連絡先を確認する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "認知症短期集中リハと訪問指導",
+      "初期加算Ⅰのウェブ公表方式",
+      "認知症短期集中リハ実施加算Ⅰの訪問遅延",
+      "初期加算の期間"
+    ],
+    "answer": 1,
+    "explanation": "【初期加算Ⅰのウェブ公表方式】ウェブで空床を公表・定期更新し複数の急性期医療機関の入退院支援部門とも定期共有する。\n例：ホームページ掲載方式で追加の連絡先を確認する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（21）⑤",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q243",
+    "materialId": "S117",
+    "question": "令和6年度改定の通知で確認　「初期加算Ⅰの更新目安」の要点はどれですか？",
+    "choices": [
+      "入所から30日以内でも外泊中は初期加算を算定できない",
+      "入所前後訪問指導加算に係る訪問で把握した生活環境も計画に活用できる",
+      "同一月に再度同じ医療機関へ入院する場合は再算定できない",
+      "空床情報の定期更新等はおおむね月2回以上が目安"
+    ],
+    "answer": 3,
+    "explanation": "【初期加算Ⅰの更新目安】空床情報の定期更新等はおおむね月2回以上が目安。\n例：空床の公表情報を見直す頻度を決める。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（21）⑤",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q244",
+    "materialId": "S117",
+    "question": "令和6年度改定の通知で確認　空床の公表情報を見直す頻度を決める。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "初期加算Ⅰの更新目安",
+      "短期集中リハ実施加算Ⅰの評価",
+      "認知症短期集中リハ実施加算Ⅰの訪問遅延",
+      "初期加算と外泊"
+    ],
+    "answer": 0,
+    "explanation": "【初期加算Ⅰの更新目安】空床情報の定期更新等はおおむね月2回以上が目安。\n例：空床の公表情報を見直す頻度を決める。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（25）②",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q245",
+    "materialId": "S118",
+    "question": "令和6年度改定の通知で確認　「退所時情報提供加算Ⅰの紹介」の要点はどれですか？",
+    "choices": [
+      "入院先に別紙様式13を交付し写しを診療録に添付する",
+      "居宅等への退所で事前に主治医と調整し別紙様式2と13を使う",
+      "評価結果に応じ必要ならリハ計画を見直す",
+      "提出情報とフィードバックを活用してPDCAを回す"
+    ],
+    "answer": 1,
+    "explanation": "【退所時情報提供加算Ⅰの紹介】居宅等への退所で事前に主治医と調整し別紙様式2と13を使う。\n例：在宅の主治医へ紹介するときに必要な様式をそろえる。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（25）②",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q246",
+    "materialId": "S118",
+    "question": "令和6年度改定の通知で確認　在宅の主治医へ紹介するときに必要な様式をそろえる。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "かかりつけ医連携薬剤調整加算Ⅰの除外",
+      "退所時情報提供加算Ⅰの紹介",
+      "初期加算と外泊",
+      "初期加算Ⅰの退院時期"
+    ],
+    "answer": 1,
+    "explanation": "【退所時情報提供加算Ⅰの紹介】居宅等への退所で事前に主治医と調整し別紙様式2と13を使う。\n例：在宅の主治医へ紹介するときに必要な様式をそろえる。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（25）②",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q247",
+    "materialId": "S119",
+    "question": "令和6年度改定の通知で確認　「退所時情報提供加算Ⅰの添付」の要点はどれですか？",
+    "choices": [
+      "頓服薬は内服薬の種類数から除外する",
+      "入所前に6種類以上の内服薬がある人の処方を総合評価し調整と必要な指導を行う",
+      "提出情報とフィードバックを活用してPDCAを回す",
+      "検査結果や薬歴や退所後の治療計画等の資料を添付する"
+    ],
+    "answer": 3,
+    "explanation": "【退所時情報提供加算Ⅰの添付】検査結果や薬歴や退所後の治療計画等の資料を添付する。\n例：居宅へ戻る人の紹介文書に付ける補足資料を準備する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（25）②",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q248",
+    "materialId": "S119",
+    "question": "令和6年度改定の通知で確認　居宅へ戻る人の紹介文書に付ける補足資料を準備する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "かかりつけ医連携薬剤調整加算Ⅰの除外",
+      "退所時情報提供加算Ⅰの添付",
+      "退所時情報提供加算Ⅰの紹介",
+      "認知症短期集中リハ実施加算Ⅰの訪問遅延"
+    ],
+    "answer": 1,
+    "explanation": "【退所時情報提供加算Ⅰの添付】検査結果や薬歴や退所後の治療計画等の資料を添付する。\n例：居宅へ戻る人の紹介文書に付ける補足資料を準備する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（25）③イ",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q249",
+    "materialId": "S120",
+    "question": "令和6年度改定の通知で確認　「退所時情報提供加算Ⅱの交付」の要点はどれですか？",
+    "choices": [
+      "LIFEを使って厚労省へ情報を提出する",
+      "入院先に別紙様式13を交付し写しを診療録に添付する",
+      "検査結果や薬歴や退所後の治療計画等の資料を添付する",
+      "入所前に6種類以上の内服薬がある人の処方を総合評価し調整と必要な指導を行う"
+    ],
+    "answer": 1,
+    "explanation": "【退所時情報提供加算Ⅱの交付】入院先に別紙様式13を交付し写しを診療録に添付する。\n例：退所して病院へ入院する人の情報提供文書を管理する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（25）③イ",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q250",
+    "materialId": "S120",
+    "question": "令和6年度改定の通知で確認　退所して病院へ入院する人の情報提供文書を管理する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "退所時情報提供加算Ⅱの交付",
+      "かかりつけ医連携薬剤調整加算Ⅰの除外",
+      "認知症短期集中リハ実施加算Ⅰの訪問時期",
+      "かかりつけ医連携薬剤調整加算Ⅰの目的"
+    ],
+    "answer": 0,
+    "explanation": "【退所時情報提供加算Ⅱの交付】入院先に別紙様式13を交付し写しを診療録に添付する。\n例：退所して病院へ入院する人の情報提供文書を管理する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（25）③ロ",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q251",
+    "materialId": "S121",
+    "question": "令和6年度改定の通知で確認　「退所時情報提供加算Ⅱの再入院」の要点はどれですか？",
+    "choices": [
+      "入所後8日以降に訪問した場合は訪問日以降のみ算定可能",
+      "同一月に再度同じ医療機関へ入院する場合は再算定できない",
+      "空床情報の定期更新等はおおむね月2回以上が目安",
+      "電子的システムで地域の医療機関に空床情報を共有し定期更新する"
+    ],
+    "answer": 1,
+    "explanation": "【退所時情報提供加算Ⅱの再入院】同一月に再度同じ医療機関へ入院する場合は再算定できない。\n例：同じ月の同じ病院への再入院で二度目の請求を検討する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（25）③ロ",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q252",
+    "materialId": "S121",
+    "question": "令和6年度改定の通知で確認　同じ月の同じ病院への再入院で二度目の請求を検討する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "初期加算Ⅰの退院時期",
+      "認知症短期集中リハ実施加算Ⅰの訪問先",
+      "退所時情報提供加算Ⅱの再入院",
+      "初期加算Ⅰの電子的共有"
+    ],
+    "answer": 2,
+    "explanation": "【退所時情報提供加算Ⅱの再入院】同一月に再度同じ医療機関へ入院する場合は再算定できない。\n例：同じ月の同じ病院への再入院で二度目の請求を検討する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（34）①",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q253",
+    "materialId": "S122",
+    "question": "令和6年度改定の通知で確認　「かかりつけ医連携薬剤調整加算Ⅰの目的」の要点はどれですか？",
+    "choices": [
+      "提出情報とフィードバックを活用してPDCAを回す",
+      "入所前に6種類以上の内服薬がある人の処方を総合評価し調整と必要な指導を行う",
+      "ウェブで空床を公表・定期更新し複数の急性期医療機関の入退院支援部門とも定期共有する",
+      "入所前後訪問指導加算に係る訪問で把握した生活環境も計画に活用できる"
+    ],
+    "answer": 1,
+    "explanation": "【かかりつけ医連携薬剤調整加算Ⅰの目的】入所前に6種類以上の内服薬がある人の処方を総合評価し調整と必要な指導を行う。\n例：多剤処方の見直しと療養指導を一体で進める。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（34）①",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q254",
+    "materialId": "S122",
+    "question": "令和6年度改定の通知で確認　多剤処方の見直しと療養指導を一体で進める。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "かかりつけ医連携薬剤調整加算Ⅰの目的",
+      "短期集中リハ実施加算Ⅰの提出",
+      "認知症短期集中リハと訪問指導",
+      "退所時情報提供加算Ⅰの添付"
+    ],
+    "answer": 0,
+    "explanation": "【かかりつけ医連携薬剤調整加算Ⅰの目的】入所前に6種類以上の内服薬がある人の処方を総合評価し調整と必要な指導を行う。\n例：多剤処方の見直しと療養指導を一体で進める。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（34）②",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q255",
+    "materialId": "S123",
+    "question": "令和6年度改定の通知で確認　「かかりつけ医連携薬剤調整加算Ⅰの除外」の要点はどれですか？",
+    "choices": [
+      "電子的システムで地域の医療機関に空床情報を共有し定期更新する",
+      "入所から30日以内でも外泊中は初期加算を算定できない",
+      "頓服薬は内服薬の種類数から除外する",
+      "急性期医療を担う医療機関の一般病棟からの受入れで入院日から起算して30日以内の退院を確認する"
+    ],
+    "answer": 2,
+    "explanation": "【かかりつけ医連携薬剤調整加算Ⅰの除外】頓服薬は内服薬の種類数から除外する。\n例：定期薬と頓服薬が混在する処方の種類数を数える。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（34）②",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q256",
+    "materialId": "S123",
+    "question": "令和6年度改定の通知で確認　定期薬と頓服薬が混在する処方の種類数を数える。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "かかりつけ医連携薬剤調整加算Ⅰの除外",
+      "初期加算Ⅰの電子的共有",
+      "初期加算の期間",
+      "認知症短期集中リハ実施加算Ⅰの訪問先"
+    ],
+    "answer": 0,
+    "explanation": "【かかりつけ医連携薬剤調整加算Ⅰの除外】頓服薬は内服薬の種類数から除外する。\n例：定期薬と頓服薬が混在する処方の種類数を数える。"
+  },
+  {
+    "category": "visitfee",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）訪問リハ 5（1）④",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227887.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q257",
+    "materialId": "S124",
+    "question": "令和6年度改定の通知で確認　「訪問リハ計画の原則」の要点はどれですか？",
+    "choices": [
+      "事業所の医師の診療に基づいて計画を作成し実施する",
+      "一体運営する介護予防訪問リハの利用者も人数に含める",
+      "同一敷地内建物等を除き日々の利用者数の合計を暦月の日数で割り小数点以下を切り捨てる",
+      "医療機関から別紙様式2―2―1で情報提供を受け事業所医師が診療と内容確認を行い開始可能と判断した場合等に代用できる"
+    ],
+    "answer": 0,
+    "explanation": "【訪問リハ計画の原則】事業所の医師の診療に基づいて計画を作成し実施する。\n例：訪問リハ開始時に原則として誰の診療が必要か確かめる。"
+  },
+  {
+    "category": "visitfee",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）訪問リハ 5（1）④",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227887.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q258",
+    "materialId": "S124",
+    "question": "令和6年度改定の通知で確認　訪問リハ開始時に原則として誰の診療が必要か確かめる。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "同一建物20人基準と予防",
+      "訪問リハ計画書の例外",
+      "訪問リハ計画の原則",
+      "同一建物20人基準の平均"
+    ],
+    "answer": 2,
+    "explanation": "【訪問リハ計画の原則】事業所の医師の診療に基づいて計画を作成し実施する。\n例：訪問リハ開始時に原則として誰の診療が必要か確かめる。"
+  },
+  {
+    "category": "visitfee",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）訪問リハ 5（1）④",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227887.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q259",
+    "materialId": "S125",
+    "question": "令和6年度改定の通知で確認　「訪問リハ計画書の例外」の要点はどれですか？",
+    "choices": [
+      "一体運営する介護予防訪問リハの利用者も人数に含める",
+      "事業所の医師の診療に基づいて計画を作成し実施する",
+      "医療機関から別紙様式2―2―1で情報提供を受け事業所医師が診療と内容確認を行い開始可能と判断した場合等に代用できる",
+      "同一敷地内建物等を除き日々の利用者数の合計を暦月の日数で割り小数点以下を切り捨てる"
+    ],
+    "answer": 2,
+    "explanation": "【訪問リハ計画書の例外】医療機関から別紙様式2―2―1で情報提供を受け事業所医師が診療と内容確認を行い開始可能と判断した場合等に代用できる。\n例：医療機関で診療とリハを受けた人の情報提供書を初回計画書として使いたい。"
+  },
+  {
+    "category": "visitfee",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）訪問リハ 5（1）④",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227887.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q260",
+    "materialId": "S125",
+    "question": "令和6年度改定の通知で確認　医療機関で診療とリハを受けた人の情報提供書を初回計画書として使いたい。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "訪問リハ計画書の例外",
+      "同一建物20人基準と予防",
+      "訪問リハ計画の原則",
+      "同一建物20人基準の平均"
+    ],
+    "answer": 0,
+    "explanation": "【訪問リハ計画書の例外】医療機関から別紙様式2―2―1で情報提供を受け事業所医師が診療と内容確認を行い開始可能と判断した場合等に代用できる。\n例：医療機関で診療とリハを受けた人の情報提供書を初回計画書として使いたい。"
+  },
+  {
+    "category": "visitfee",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）訪問リハ 5（2）②ロ",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227887.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q261",
+    "materialId": "S126",
+    "question": "令和6年度改定の通知で確認　「同一建物20人基準の平均」の要点はどれですか？",
+    "choices": [
+      "一体運営する介護予防訪問リハの利用者も人数に含める",
+      "同一敷地内建物等を除き日々の利用者数の合計を暦月の日数で割り小数点以下を切り捨てる",
+      "事業所の医師の診療に基づいて計画を作成し実施する",
+      "医療機関から別紙様式2―2―1で情報提供を受け事業所医師が診療と内容確認を行い開始可能と判断した場合等に代用できる"
+    ],
+    "answer": 1,
+    "explanation": "【同一建物20人基準の平均】同一敷地内建物等を除き日々の利用者数の合計を暦月の日数で割り小数点以下を切り捨てる。\n例：建物の平均利用者数が19.9人になった際の端数処理を確認する。"
+  },
+  {
+    "category": "visitfee",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）訪問リハ 5（2）②ロ",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227887.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q262",
+    "materialId": "S126",
+    "question": "令和6年度改定の通知で確認　建物の平均利用者数が19.9人になった際の端数処理を確認する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "同一建物20人基準と予防",
+      "訪問リハ計画書の例外",
+      "訪問リハ計画の原則",
+      "同一建物20人基準の平均"
+    ],
+    "answer": 3,
+    "explanation": "【同一建物20人基準の平均】同一敷地内建物等を除き日々の利用者数の合計を暦月の日数で割り小数点以下を切り捨てる。\n例：建物の平均利用者数が19.9人になった際の端数処理を確認する。"
+  },
+  {
+    "category": "visitfee",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）訪問リハ 5（2）②ロ",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227887.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q263",
+    "materialId": "S127",
+    "question": "令和6年度改定の通知で確認　「同一建物20人基準と予防」の要点はどれですか？",
+    "choices": [
+      "医療機関から別紙様式2―2―1で情報提供を受け事業所医師が診療と内容確認を行い開始可能と判断した場合等に代用できる",
+      "一体運営する介護予防訪問リハの利用者も人数に含める",
+      "事業所の医師の診療に基づいて計画を作成し実施する",
+      "同一敷地内建物等を除き日々の利用者数の合計を暦月の日数で割り小数点以下を切り捨てる"
+    ],
+    "answer": 1,
+    "explanation": "【同一建物20人基準と予防】一体運営する介護予防訪問リハの利用者も人数に含める。\n例：同一敷地内建物等を除く建物で予防サービス利用者を含めるか判断する。"
+  },
+  {
+    "category": "visitfee",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）訪問リハ 5（2）②ロ",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227887.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q264",
+    "materialId": "S127",
+    "question": "令和6年度改定の通知で確認　同一敷地内建物等を除く建物で予防サービス利用者を含めるか判断する。この場面に最も直接関係する項目はどれですか？",
+    "choices": [
+      "訪問リハ計画の原則",
+      "同一建物20人基準の平均",
+      "訪問リハ計画書の例外",
+      "同一建物20人基準と予防"
+    ],
+    "answer": 3,
+    "explanation": "【同一建物20人基準と予防】一体運営する介護予防訪問リハの利用者も人数に含める。\n例：同一敷地内建物等を除く建物で予防サービス利用者を含めるか判断する。"
+  },
+  {
+    "source": "老健の人員・施設設備・運営基準省令 第14条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_14",
+    "category": "clinical",
+    "verification": "law",
+    "status": "current",
+    "checkedAt": "2026-12-15",
+    "id": "Q265",
+    "materialId": "S080",
+    "question": "骨折後の人が平地を歩けるようになりました。施設サービス計画の課題分析で、玄関の出入りの可否を検討するために最も役立つ追加情報は？",
+    "choices": [
+      "病名の正式名称",
+      "段差の高さと本人の昇降能力",
+      "訓練室の利用者数",
+      "同年代の平均歩行速度"
+    ],
+    "answer": 1,
+    "explanation": "平地歩行の結果だけでは段差への対応は分かりません。本人の能力を実際の生活環境と照らし合わせて課題を整理します。"
+  },
+  {
+    "source": "老健の人員・施設設備・運営基準省令 第8条第4項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_8",
+    "category": "cases",
+    "verification": "law",
+    "status": "current",
+    "checkedAt": "2026-12-15",
+    "id": "Q266",
+    "materialId": "S063",
+    "question": "退所前に家族の介助が難しくなりました。老健での居宅生活の可否の検討として適切な対応は？",
+    "choices": [
+      "入所時の判定をそのまま使う",
+      "歩行距離だけで決める",
+      "環境の変化を含めて再検討し内容を記録する",
+      "退所後まで検討を延期する"
+    ],
+    "answer": 2,
+    "explanation": "居宅で生活できるかは心身の状態と環境の両方に左右されます。介助者の状況の変化も踏まえ、定期的に検討して記録します。"
+  },
+  {
+    "category": "insurance",
+    "source": "介護保険法 第13条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_13",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q267",
+    "materialId": "S008",
+    "question": "施設所在地と保険者の市町村が異なることがある。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 1,
+    "explanation": "【住所地特例】施設への転居後も従前の市町村が保険者となる場合がある。\n例：市外の対象施設への入所に伴い住民票を移した。"
+  },
+  {
+    "category": "certification",
+    "source": "介護保険法 第15条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_15",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q268",
+    "materialId": "S012",
+    "question": "審査会の委員は施設長が任命する。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 0,
+    "explanation": "【審査委員の選任】保健・医療・福祉の学識経験者から市町村長が任命する。\n例：誰が審査会のメンバーを選ぶのかを調べる。"
+  },
+  {
+    "category": "certification",
+    "source": "介護保険法 第27条第8項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_27",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q269",
+    "materialId": "S018",
+    "question": "6月1日申請で同月25日に新規認定された場合は6月1日から効力がある。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 1,
+    "explanation": "【認定の効力】新規認定の効力は申請日に遡る。\n例：4月に申請して5月に認定された場合の効力の始期を考える。"
+  },
+  {
+    "category": "certification",
+    "source": "介護保険法 第27条第11項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_27",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q270",
+    "materialId": "S019",
+    "question": "特別な事情があれば申請者に知らせず認定処分を延期できる。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 0,
+    "explanation": "【処分の期限】申請から原則30日以内で延長時には理由等を通知する。\n例：認定に時間がかかる場合の行政の対応を確認する。"
+  },
+  {
+    "category": "certification",
+    "source": "介護保険法 第29条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/409AC0000000123#Mp-At_29",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q271",
+    "materialId": "S021",
+    "question": "区分変更の申請には有効期間の満了を待つ必要がある。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 0,
+    "explanation": "【区分変更】介護の必要度が現在の区分と異なる場合に変更を申請できる。\n例：認定期間の途中で介助量が大きく増えた。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第2条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q272",
+    "materialId": "S048",
+    "question": "一般の老健で基準上の入所者数が150人なら医師は常勤換算1.5人以上が原則である。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 1,
+    "explanation": "【医師の配置】原則は常勤換算で入所者数を100で割った数以上。\n例：一般の老健で入所者数150人に対して医師の必要数を計算する。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第2条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q273",
+    "materialId": "S049",
+    "question": "新規許可時には前年度実績がないので入所者数をゼロとして計算する。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 0,
+    "explanation": "【人員算定の母数】前年度平均を使い新規許可時は推定数を使う。\n例：開設初年度で前年の入所実績がない。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第2条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q274",
+    "materialId": "S050",
+    "question": "常勤週40時間の施設で対象業務を週20時間ずつ行う2人は合計で常勤換算1人になる。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 1,
+    "explanation": "【常勤換算】各従業者の勤務延時間数の合計を常勤の勤務時間数で割る。\n例：短時間勤務者を含む配置を常勤人数に換算する。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第5条の2第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_5_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q275",
+    "materialId": "S053",
+    "question": "正当な理由がなくても老健はサービスを断れる。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 0,
+    "explanation": "【提供拒否】正当な理由のないサービス提供拒否は禁止。\n例：一律の受入拒否が適切か点検する。"
+  },
+  {
+    "category": "facility",
+    "source": "老健の人員・施設設備・運営基準省令 第48条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_48",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q276",
+    "materialId": "S061",
+    "question": "昼間も介護・看護職員は2ユニットに1人で足りる。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 0,
+    "explanation": "【ユニットの職員配置】昼間は各ユニットに介護職員か看護職員を常時1人以上配置する。\n例：ユニット型の日中のシフトを確認する。"
+  },
+  {
+    "category": "cases",
+    "source": "老健の人員・施設設備・運営基準省令 第8条第4項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_8",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q277",
+    "materialId": "S063",
+    "question": "在宅復帰の可否を定期的に話し合えば内容の記録は省略できる。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 0,
+    "explanation": "【在宅復帰の再評価】居宅生活が可能か定期的に検討して記録する。\n例：階段昇降が改善した時点で自宅に戻れるか再検討し経過に残す。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第13条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_13",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q278",
+    "materialId": "S066",
+    "question": "計画を作成しても支援が画一的にならないよう配慮する。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 1,
+    "explanation": "【画一化の防止】漫然と一律のサービスを提供しない。\n例：全員同じ運動メニューになっていないか点検する。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第17条第1項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_17",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q279",
+    "materialId": "S069",
+    "question": "生活の自立を目指す作業療法も老健の機能訓練に含まれる。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 1,
+    "explanation": "【機能訓練の目的】心身機能の維持回復と生活の自立に向け計画的に訓練する。\n例：トイレで立つ目標から逆算して起立練習を組む。"
+  },
+  {
+    "category": "rehab",
+    "source": "老健の人員・施設設備・運営基準省令 第18条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_18",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q280",
+    "materialId": "S070",
+    "question": "週2回の清潔保持には必ず浴槽を使用する。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 0,
+    "explanation": "【清潔の保持】週2回以上適切な方法で入浴または清拭を行う。\n例：浴槽に入れない時期の清拭の頻度を確認する。"
+  },
+  {
+    "category": "life",
+    "source": "老健の人員・施設設備・運営基準省令 第19条第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_19",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q281",
+    "materialId": "S078",
+    "question": "食堂での食事は自立支援に配慮した努力義務である。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 1,
+    "explanation": "【食事の場】自立に配慮しできるだけ離床して食堂で食べられるよう努める。\n例：体調を確認し昼食をベッドから食堂に移せるか考える。"
+  },
+  {
+    "category": "caremanager",
+    "source": "老健の人員・施設設備・運営基準省令 第14条第7項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_14",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q282",
+    "materialId": "S084",
+    "question": "施設サービス計画の原案は本人の口頭同意だけでよい。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 0,
+    "explanation": "【原案への同意】内容を説明し入所者の文書による同意を得る。\n例：計画原案を説明した後の意思確認の方法を調べる。"
+  },
+  {
+    "category": "caremanager",
+    "source": "老健の人員・施設設備・運営基準省令 第14条第10項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_14",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q283",
+    "materialId": "S086",
+    "question": "特段の事情がない場合は定期的な面接と結果の記録が必要である。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 1,
+    "explanation": "【モニタリング】原則として定期的に本人に面接し結果を記録する。\n例：計画どおり生活が改善したか本人と定期的に振り返る。"
+  },
+  {
+    "category": "record",
+    "source": "老健の人員・施設設備・運営基準省令 第32条第3項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_32",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q284",
+    "materialId": "S089",
+    "question": "居宅介護支援事業者への情報提供後に初めて同意を求めればよい。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 0,
+    "explanation": "【外部への情報提供】居宅介護支援事業者等への情報提供前に本人の書面同意を得る。\n例：居宅ケアマネに入所者情報を送る前に同意を確認する。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第13条第4項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_13",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q285",
+    "materialId": "S092",
+    "question": "夜勤の業務量を減らすことだけを理由に身体拘束できる。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 0,
+    "explanation": "【身体的拘束の原則】生命や身体の保護のため緊急やむを得ない場合を除き禁止する。\n例：職員の都合だけで自由な動きを制限してよいか判断する。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第26条の2第2項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_26_2",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q286",
+    "materialId": "S096",
+    "question": "BCPを配布した後も定期的な訓練が必要である。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 1,
+    "explanation": "【継続計画の実践】計画を周知し定期的に研修と訓練を行う。\n例：策定したBCPを職員が実行できるよう演習する。"
+  },
+  {
+    "category": "safety",
+    "source": "老健の人員・施設設備・運営基準省令 第30条第6項",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/411M50000100040#Mp-At_30",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "law",
+    "id": "Q287",
+    "materialId": "S100",
+    "question": "協力歯科医療機関を事前に定めることは努力義務である。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 1,
+    "explanation": "【歯科との連携】あらかじめ協力歯科医療機関を定めるよう努める。\n例：歯科治療が必要な場合に備えて連携先を探す。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（14）⑤",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q288",
+    "materialId": "S104",
+    "question": "令和6年度改定の通知で確認　短期集中リハ実施加算ⅠのADL評価は原則として入所時のみで足りる。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 0,
+    "explanation": "【短期集中リハ実施加算Ⅰの評価】原則として入所時と月1回以上ADL等を評価する。\n例：入所時だけで評価が終わらないよう再評価日を決める。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（14）⑥",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q289",
+    "materialId": "S106",
+    "question": "令和6年度改定の通知で確認　短期集中リハ実施加算Ⅰの評価情報の提出にLIFEを使う。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 1,
+    "explanation": "【短期集中リハ実施加算Ⅰの提出】LIFEを使って厚労省へ情報を提出する。\n例：短期集中リハの評価結果を国に送る手段を調べる。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（15）⑩",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q290",
+    "materialId": "S109",
+    "question": "令和6年度改定の通知で確認　認知症短期集中リハ実施加算Ⅰで入所予定日の20日前の訪問は所定の時期に含まれる。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 1,
+    "explanation": "【認知症短期集中リハ実施加算Ⅰの訪問時期】入所予定日前30日以内または入所後7日以内の訪問を基本に計画する。\n例：入所前後の生活環境調査を通常の期間内に組む。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（15）⑩",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q291",
+    "materialId": "S110",
+    "question": "令和6年度改定の通知で確認　認知症短期集中リハ実施加算Ⅰで入所後12日目に初訪問した場合は入所日に遡れる。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 0,
+    "explanation": "【認知症短期集中リハ実施加算Ⅰの訪問遅延】入所後8日以降に訪問した場合は訪問日以降のみ算定可能。\n例：入所10日目に初めて退所先を訪問し算定開始日を確認する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（21）②",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q292",
+    "materialId": "S113",
+    "question": "令和6年度改定の通知で確認　初期加算の対象期間中なら外泊中も算定できる。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 0,
+    "explanation": "【初期加算と外泊】入所から30日以内でも外泊中は初期加算を算定できない。\n例：入所直後に自宅へ試験外泊した期間の請求を点検する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（21）④",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q293",
+    "materialId": "S114",
+    "question": "令和6年度改定の通知で確認　初期加算Ⅰで急性期病院の入院から退院までの期間は問われない。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 0,
+    "explanation": "【初期加算Ⅰの退院時期】急性期医療を担う医療機関の一般病棟からの受入れで入院日から起算して30日以内の退院を確認する。\n例：急性期病院での入院期間を照合する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（21）⑤ロ",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q294",
+    "materialId": "S116",
+    "question": "令和6年度改定の通知で確認　初期加算Ⅰのウェブ公表方式では空床の公開と更新だけで情報共有要件を満たす。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 0,
+    "explanation": "【初期加算Ⅰのウェブ公表方式】ウェブで空床を公表・定期更新し複数の急性期医療機関の入退院支援部門とも定期共有する。\n例：ホームページ掲載方式で追加の連絡先を確認する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（21）⑤",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q295",
+    "materialId": "S117",
+    "question": "令和6年度改定の通知で確認　初期加算Ⅰの空床情報の定期更新は月2回程度以上が目安である。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 1,
+    "explanation": "【初期加算Ⅰの更新目安】空床情報の定期更新等はおおむね月2回以上が目安。\n例：空床の公表情報を見直す頻度を決める。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（25）③イ",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q296",
+    "materialId": "S120",
+    "question": "令和6年度改定の通知で確認　退所時情報提供加算Ⅱでは交付した文書の写しを診療録に添付する。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 1,
+    "explanation": "【退所時情報提供加算Ⅱの交付】入院先に別紙様式13を交付し写しを診療録に添付する。\n例：退所して病院へ入院する人の情報提供文書を管理する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（25）③ロ",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q297",
+    "materialId": "S121",
+    "question": "令和6年度改定の通知で確認　同じ月に同じ病院へ再入院した場合にも退所時情報提供加算Ⅱを再算定できる。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 0,
+    "explanation": "【退所時情報提供加算Ⅱの再入院】同一月に再度同じ医療機関へ入院する場合は再算定できない。\n例：同じ月の同じ病院への再入院で二度目の請求を検討する。"
+  },
+  {
+    "category": "addition",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）介護保健施設サービス 6（34）②",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227894.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q298",
+    "materialId": "S123",
+    "question": "令和6年度改定の通知で確認　かかりつけ医連携薬剤調整加算Ⅰで定期内服5種類と頓服1種類を合わせて6種類と数える。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 0,
+    "explanation": "【かかりつけ医連携薬剤調整加算Ⅰの除外】頓服薬は内服薬の種類数から除外する。\n例：定期薬と頓服薬が混在する処方の種類数を数える。"
+  },
+  {
+    "category": "visitfee",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）訪問リハ 5（2）②ロ",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227887.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q299",
+    "materialId": "S126",
+    "question": "令和6年度改定の通知で確認　同一敷地内建物等以外の訪問リハの同一建物判定で月平均19.9人は19人として扱う。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 1,
+    "explanation": "【同一建物20人基準の平均】同一敷地内建物等を除き日々の利用者数の合計を暦月の日数で割り小数点以下を切り捨てる。\n例：建物の平均利用者数が19.9人になった際の端数処理を確認する。"
+  },
+  {
+    "category": "visitfee",
+    "source": "厚労省 令和6年度改定 留意事項（新欄）訪問リハ 5（2）②ロ",
+    "sourceUrl": "https://www.mhlw.go.jp/content/12300000/001227887.pdf",
+    "checkedAt": "2026-12-15",
+    "status": "current",
+    "verification": "r6",
+    "id": "Q300",
+    "materialId": "S127",
+    "question": "令和6年度改定の通知で確認　訪問リハの同一建物20人基準では一体運営の介護予防訪問リハ利用者も含める。正しいですか？",
+    "choices": [
+      "誤り",
+      "正しい"
+    ],
+    "answer": 1,
+    "explanation": "【同一建物20人基準と予防】一体運営する介護予防訪問リハの利用者も人数に含める。\n例：同一敷地内建物等を除く建物で予防サービス利用者を含めるか判断する。"
   }
 ]
